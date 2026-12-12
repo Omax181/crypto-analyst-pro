@@ -1,7 +1,7 @@
 {
   "header": {
-    "date": "vendredi 11 décembre 2026 · 19:01 Casablanca",
-    "time_casablanca": "vendredi 11 décembre 2026 · 19:01 Casablanca",
+    "date": "samedi 12 décembre 2026 · 19:01 Casablanca",
+    "time_casablanca": "samedi 12 décembre 2026 · 19:01 Casablanca",
     "hours_since_morning": 11,
     "morning_time_label": "07h36",
     "since_morning_label": "il y a 11h",
@@ -14,103 +14,103 @@
     "closing_greeting": "Bonne soirée.",
     "levels_window_label": "Niveaux à surveiller cette nuit",
     "checklist_title": "Demain matin · check list",
-    "us_market_open": true,
-    "us_session_label": "fin de séance (en cours)",
-    "ptf_value_delta_since_morning": 7.1,
-    "ptf_value_pct_since_morning": 0.35
+    "us_market_open": false,
+    "us_session_label": null,
+    "ptf_value_delta_since_morning": -11.63,
+    "ptf_value_pct_since_morning": -0.56
   },
   "portfolio_snapshot": {
-    "value_usd": 2053.26,
-    "change_since_morning_pct": 0.35
+    "value_usd": 2063.53,
+    "change_since_morning_pct": -0.56
   },
-  "delta_summary": [
-    {
-      "icon": "⚠",
-      "text": "Stabilité sous tension : le BTC stagne à 46 766 $ (-1,3% sur 24h) et l'ETH à 1 445 $ (-1,2%), maintenus sous pression par un Indice de Peur & Greed ancré à 5 (Peur extrême) et un DXY résilient à 105,54 points."
-    }
-  ],
   "market_changes": [
+    {
+      "status": "new",
+      "tag": "Macro",
+      "importance": 4,
+      "description": "Les ETF Bitcoin enregistrent 571 millions de dollars d'entrées nettes hebdomadaires, rompant une série de six semaines de sorties de capitaux malgré la faiblesse de la séance de vendredi (The Block). [chiffre ETF non recoupé — la source structurée (Farside / CoinGlass) était indisponible sur ce run]",
+      "source": "The Block"
+    },
     {
       "status": "unchanged",
       "tag": "Macro",
-      "importance": 2,
-      "description": "Le DXY affiche une quasi-stabilité à 105,54 points (+0,1% depuis le matin), maintenant la pression sur les actifs de durée comme les L1.",
+      "importance": 3,
+      "description": "Le dollar reste ancré à 105,49 points sur l'indice ICE, maintenant une pression de duration sur le segment des cryptoactifs sur fond de probabilité de resserrement Fed à 75,4% pour janvier 2027.",
       "source": "Yahoo Finance"
     },
     {
-      "status": "new",
+      "status": "confirmed",
       "tag": "Risque",
       "importance": 3,
-      "description": "La volatilité implicite (VIX) se détend à 22,73 points (-3,5 points depuis le matin), offrant un répit relatif aux marchés boursiers US en séance.",
-      "source": "Yahoo Finance 18h45"
+      "description": "L'indice de Peur et Greffe stagne à 7 points (Peur Extrême), traduisant une absence de capitulation vendeuse mais un manque total de relais acheteur au comptant.",
+      "source": "Fear & Greed Index"
+    },
+    {
+      "status": "new",
+      "tag": "Info",
+      "importance": 2,
+      "description": "Le protocole Solana Hylo subit un piratage de 5,2 millions de dollars en 12 secondes, sans contamination directe mesurée sur les ponts inter-chaînes du portefeuille.",
+      "source": "The Block"
     }
   ],
   "news_today": [
     {
-      "title": "Goldman Sachs scraps Bitcoin income ETF after acquisitions change the playbook",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "17:05",
-      "impact": "Retrait d'un produit d'accès institutionnel, illustrant le recentrage de la banque après des acquisitions stratégiques, sans impact immédiat sur le spot.",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow",
+      "source": "The Block",
+      "time": "19:01",
+      "impact": "Valide un retour des flux institutionnels sous-jacents en dépit de la correction de fin de semaine.",
       "status": "intégré"
     },
     {
-      "title": "White House to proceed with hearing for Fed’s Cook despite lawyer’s objections",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/white-house-to-proceed-with-hearing-for-feds-cook-despite-lawyers-objections-5082516",
-      "time": "18:54",
-      "impact": "Tensions institutionnelles autour de la gouvernance de la Fed, pesant sur la visibilité monétaire à court terme.",
+      "title": "Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "source": "The Block",
+      "time": "16:12",
+      "impact": "Soulone la persistance du risque de smart contracts sur l'écosystème Solana, sans impact direct sur le portefeuille.",
       "status": "intégré"
     }
   ],
   "levels_tonight": [
     {
       "asset": "BTC",
-      "level": "46 000 $",
+      "level": "47 000 $",
       "type": "support",
-      "trigger": "Seuil rond psychologique ; sous 46 000 $, risque d'accélération vers le pivot de 43 042 $ (-8,0%)."
+      "trigger": "sous 47 000 $ → test du pivot à 43 042 $ et risque d'accélération vers la borne basse de Bollinger à 40 664 $."
     },
     {
       "asset": "BTC",
-      "level": "47 000 $",
+      "level": "48 000 $",
       "type": "resistance",
-      "trigger": "Barrière immédiate à 0,5% du spot ; un refranchissement validerait une tentative de stabilisation technique."
+      "trigger": "au-dessus de 48 000 $ → levée de la congestion immédiate vers la résistance pivot à 50 425 $."
     },
     {
       "asset": "ETH",
       "level": "1 400 $",
       "type": "support",
-      "trigger": "Seuil rond et plancher de court terme ; une cassure expose directement le pivot de 1 329 $."
+      "trigger": "sous 1 400 $ → glissade vers la zone pivot et Bollinger de 1 329 $."
     },
     {
       "asset": "ETH",
-      "level": "1 500 $",
+      "level": "1 510 $",
       "type": "resistance",
-      "trigger": "Première résistance majeure à 3,8% du cours actuel sous RSI neutre (33)."
+      "trigger": "au-dessus de 1 510 $ → validation d'un rebond technique vers la résistance à 1 620 $."
     },
     {
       "asset": "DXY",
-      "level": "105,54 $",
-      "type": "threshold",
-      "trigger": "Maintien au-dessus de 105 points confirmant la contrainte de liquidité globale."
-    },
-    {
-      "asset": "CKB",
-      "level": "0,001303 $",
-      "type": "support",
-      "trigger": "Pivot et seuil rond testé après une correction intrajournalière de -13,2%."
+      "level": "106,00 points",
+      "type": "critical",
+      "trigger": "cassure haussière de 106,00 points → accentuation de la fuite vers le dollar et pression additionnelle sur les altcoins."
     }
   ],
   "actions_tonight": [],
   "tomorrow_checklist": {
     "calendar": "Pas d'événement macro majeur dans les 48h.",
-    "checks": "Vérifier la tenue du support des 46 000 $ sur BTC face à la persistance du sentiment de Peur extrême (F&G à 5) · Surveiller la persistance du repli du VIX sous 23 points.",
-    "scenario": "Consolidation latérale entre 46 000 $ et 47 000 $ sur BTC en l'absence de catalyseur macro additionnel ce soir.",
-    "invalidation": "Clôture de Bitcoin sous 46 000 $ combinée à un rebond du VIX au-dessus de 25 points."
+    "checks": "BTC parvient-il à se maintenir au-dessus du support rond de 47 000 $ en clôture de week-end ? · L'indice DXY reste-t-il confiné sous le seuil critique des 106,00 points ?",
+    "scenario": "Consolidation horizontale de Bitcoin entre 47 000 $ et 48 000 $ sous l'effet de l'aversion au risque.",
+    "invalidation": "Clôture de Bitcoin sous le support des 47 000 $ avec un DXY franchissant les 106,00 points."
   },
-  "blind_spots": "Données de flux ETF indisponibles sur ce run suite à des erreurs de passerelle (403/404), limitant la visibilité sur les flux institutionnels nets.",
+  "blind_spots": "Flux ETF institutionnels directs indisponibles en temps réel (données relayées par canaux tiers).",
   "footer": {
-    "next_morning_time": "samedi 12 décembre 2026 · 07:36 Casablanca",
+    "next_morning_time": "dimanche 13 décembre 2026 · 07:36 Casablanca",
     "sources_down": [
       "ETF flows"
     ],
@@ -122,40 +122,40 @@
     "reason": "Espérance mathématique disponible dès 5 recos clôturées avec niveaux (actuellement 0)."
   },
   "daily_pnl": {
-    "value_usd": 2053.26,
-    "day_change_usd": 7.1,
-    "day_change_pct": 0.35,
+    "value_usd": 2063.53,
+    "day_change_usd": -11.63,
+    "day_change_pct": -0.56,
     "day_change_label": null,
     "top_movers": [
       {
         "symbol": "BTC",
-        "change": -1.3,
-        "pnl_usd": -11.13,
-        "value_usd": 847.4
+        "change": 1.9,
+        "pnl_usd": 16.18,
+        "value_usd": 863.64
       },
       {
         "symbol": "CKB",
-        "change": -13.2,
-        "pnl_usd": -8.79,
-        "value_usd": 66.44
+        "change": -7.4,
+        "pnl_usd": -4.54,
+        "value_usd": 61.59
       },
       {
         "symbol": "ETH",
-        "change": -1.2,
-        "pnl_usd": -5.32,
-        "value_usd": 434.01
+        "change": 0.9,
+        "pnl_usd": 3.79,
+        "value_usd": 438.03
+      },
+      {
+        "symbol": "LINK",
+        "change": -1.4,
+        "pnl_usd": -0.8,
+        "value_usd": 56.89
       },
       {
         "symbol": "INJ",
-        "change": -3.9,
-        "pnl_usd": -1.95,
-        "value_usd": 49.34
-      },
-      {
-        "symbol": "STX",
-        "change": -3.2,
-        "pnl_usd": -1.47,
-        "value_usd": 46.34
+        "change": -1.5,
+        "pnl_usd": -0.73,
+        "value_usd": 48.54
       }
     ]
   },
@@ -164,10 +164,10 @@
       "asset": "BTC",
       "action": "RENFORCER",
       "confidence": null,
-      "entry": 46824.0,
-      "target": 52143.206399999995,
-      "current": 46766.0,
-      "delta_pct": -0.12,
+      "entry": 47595.0,
+      "target": 53001.791999999994,
+      "current": 47662.0,
+      "delta_pct": 0.14,
       "status": "stable",
       "reason": "proche de l'entrée (bruit court terme) · pas de niveau d'invalidation"
     },
@@ -175,62 +175,68 @@
       "asset": "ETH",
       "action": "RENFORCER",
       "confidence": null,
-      "entry": 1449.21,
-      "target": 1659.490371,
-      "current": 1444.79,
+      "entry": 1462.53,
+      "target": 1675.474368,
+      "current": 1458.17,
       "delta_pct": -0.3,
       "status": "stable",
       "reason": "proche de l'entrée (bruit court terme) · pas de niveau d'invalidation"
     }
   ],
   "polymarket_facts": {
-    "fed_bars": {},
+    "fed_bars": {
+      "cut_pct": 0.8,
+      "hold_pct": 23.8,
+      "hike_pct": 75.4,
+      "dominant": "hausse",
+      "dominant_pct": 75.4,
+      "meeting_hint": "réunion janvier 2027"
+    },
     "extra_markets": [
       {
-        "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "probability_pct": 38,
-        "volume_usd": 6953105,
+        "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "probability_pct": 14,
+        "volume_usd": 585213,
+        "end_date": "2027-07-01T03:59:00Z"
+      },
+      {
+        "question": "Will Bitcoin dip to $44,000 December 7-13?",
+        "probability_pct": 4,
+        "volume_usd": 234031,
+        "end_date": "2026-12-14T05:00:00Z"
+      },
+      {
+        "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+        "probability_pct": 68,
+        "volume_usd": 127883,
         "end_date": "2027-01-01T05:00:00Z"
       },
       {
-        "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "probability_pct": 15,
-        "volume_usd": 6829659,
-        "end_date": "2027-01-01T05:00:00Z"
-      },
-      {
-        "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-        "probability_pct": 3,
-        "volume_usd": 2589172,
-        "end_date": "2027-01-01T05:00:00Z"
-      },
-      {
-        "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-        "probability_pct": 7,
-        "volume_usd": 2468124,
-        "end_date": "2027-01-01T05:00:00Z"
+        "question": "Will the price of Ethereum be above $1,500 on December 13?",
+        "probability_pct": 10,
+        "volume_usd": 111048,
+        "end_date": "2026-12-13T17:00:00Z"
       }
     ]
   },
   "since_morning_facts": {
     "available": true,
     "window_label": "depuis le matin (07h36)",
-    "line": "BTC 46 824 $ → 46 766 $ (−0,1%) · ETH 1 449 $ → 1 445 $ (−0,3%) · F&G 5 → 5 (stable) · DXY 105,47 → 105,54 (+0,1%)"
+    "line": "BTC 47 595 $ → 47 662 $ (+0,1%) · ETH 1 463 $ → 1 458 $ (−0,3%) · F&G 7 → 7 (stable) · DXY 105,49 → 105,49 (+0,0%) · Fed hausse 75,2% → 75,4% (+0,2 pts)"
   },
-  "derivatives_flows_line": "Funding BTC −4,5%/an · L/S 2,15",
+  "derivatives_flows_line": "Funding BTC −2,1%/an · L/S 1,97",
   "levels_readout": {
-    "BTC": "RSI 30 (neutre) · MACD baissier · Bollinger médiane · ATR 4,5% (≈2 109 $/j) · −28,8% vs MM50 · volume 7j +9% vs 30j",
-    "ETH": "RSI 33 (neutre) · MACD haussier · Bollinger médiane · ATR 3,2% (≈45,94 $/j) · −23,7% vs MM50 · volume 7j +11% vs 30j",
-    "CKB": "RSI 56 (neutre) · MACD haussier · Bollinger médiane · ATR 12,5% (≈0,00 $/j) · +24,3% vs MM50 · volume 7j +227% vs 30j"
+    "BTC": "RSI 32 (neutre) · MACD haussier · Bollinger médiane · ATR 4,4% (≈2 116 $/j) · −26,7% vs MM50 · volume 7j −14% vs 30j",
+    "ETH": "RSI 35 (neutre) · MACD haussier · Bollinger médiane · ATR 3,1% (≈45,35 $/j) · −22,2% vs MM50 · volume 7j −20% vs 30j"
   },
   "risk_score": {
-    "score": 6.9,
+    "score": 6.8,
     "level": "modéré",
     "level_color": "#BA7517",
     "factors": [
-      "drawdown 7j -18,9%",
+      "drawdown 7j -17,7%",
       "concentration L1 70%",
-      "sentiment Peur Extrême (F&G 5)"
+      "sentiment Peur Extrême (F&G 7)"
     ],
     "components": [
       {
@@ -245,7 +251,7 @@
       },
       {
         "label": "Volatilité 24h",
-        "pts": 0.4,
+        "pts": 0.3,
         "max": 2.0
       },
       {
@@ -304,6 +310,11 @@
     "reco": "Surveiller les supports clés des positions en perte récente.",
     "caveat": "Note indicative et déterministe (concentration, drawdown, volatilité, sentiment) : elle ne capte ni le risque spécifique projet ni les corrélations cachées ou chocs exogènes."
   },
+  "risk_unchanged_since_morning": {
+    "active": true,
+    "morning_score": 6.8,
+    "note": "Risque stable depuis ce matin (6.8/10 → 6.8/10) — composition du portefeuille non modifiée à ce jour."
+  },
   "health_score": {
     "score": 3.3,
     "level": "à risque",
@@ -311,60 +322,60 @@
     "axes": [
       {
         "label": "Diversification",
-        "score": 1.0,
+        "score": 0.9,
         "max": 10.0,
         "detail": "top secteur 70% du PTF"
       },
       {
         "label": "Momentum vs BTC",
-        "score": 6.9,
+        "score": 6.8,
         "max": 10.0,
-        "detail": "+3,8 pts vs BTC 7j"
+        "detail": "+3,7 pts vs BTC 7j"
       },
       {
         "label": "Solidité (vs ATH)",
-        "score": 2.1,
+        "score": 2.2,
         "max": 10.0,
-        "detail": "drawdown -75% vs ATH"
+        "detail": "drawdown -74% vs ATH"
       }
     ],
-    "driver": "Portée par Momentum vs BTC (6,9/10), pénalisée par Diversification (1,0/10).",
-    "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 1,0/10 ce jour)."
+    "driver": "Portée par Momentum vs BTC (6,8/10), pénalisée par Diversification (0,9/10).",
+    "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 0,9/10 ce jour)."
   },
   "health_unchanged_since_morning": {
     "active": true,
     "note": "Santé stable depuis ce matin (3.3/10 → 3.3/10) — composition du portefeuille non modifiée à ce jour."
   },
   "evening_macro": {
-    "btc_price": 46766,
-    "btc_change_24h": -1.31351,
-    "eth_price": 1444.79,
-    "eth_change_24h": -1.22485,
-    "fear_greed": 5,
+    "btc_price": 47662,
+    "btc_change_24h": 1.87327,
+    "eth_price": 1458.17,
+    "eth_change_24h": 0.86486,
+    "fear_greed": 7,
     "fear_greed_label": "Peur extrême",
     "fear_greed_delta": 0,
-    "gold_usd": 3746.4,
-    "gold_delta": 0.599999999999909,
-    "sp500": 7097.3,
-    "sp500_delta": 50.73000000000047,
-    "nasdaq": 23638.865,
-    "nasdaq_delta": 304.52500000000146,
-    "vix": 22.73,
-    "vix_delta": -3.5,
-    "brent_usd": 83.46,
-    "brent_delta": -4.710000000000008,
-    "dxy": 105.54,
+    "gold_usd": 3743.7,
+    "gold_delta": -2.100000000000364,
+    "sp500": 7066.17,
+    "sp500_delta": 19.600000000000364,
+    "nasdaq": 23587.96,
+    "nasdaq_delta": 253.65999999999985,
+    "vix": 23.25,
+    "vix_delta": -2.9800000000000004,
+    "brent_usd": 83.04,
+    "brent_delta": -5.1299999999999955,
+    "dxy": 105.493,
     "dxy_broad": 124.5892,
     "dxy_broad_as_of": "2026-12-04",
     "dxy_broad_freshness": " · au 04/12",
-    "dxy_ice": 105.54,
-    "dxy_delta": -0.12999999999999545,
+    "dxy_ice": 105.493,
+    "dxy_delta": -0.01300000000000523,
     "nikkei": 57564.61,
-    "nikkei_delta": -2249.4300000000003,
+    "nikkei_delta": -2249.3899999999994,
     "stoxx50": 6075.43,
     "stoxx50_delta": -45.529999999999745,
-    "eur_usd": 1.0784,
-    "usd_jpy": 161.388,
+    "eur_usd": 1.0791,
+    "usd_jpy": 161.37,
     "ecb_deposit_rate": 2.5,
     "boj_rate": 1.227
   },
@@ -386,44 +397,31 @@
     "ecb_deposit_rate": "single",
     "boj_rate": "single"
   },
-  "tomorrow_macro_events": [
-    {
-      "label": "Inflation US (CPI) (estimé)",
-      "date": "2026-12-11",
-      "when": "ce soir",
-      "days_ahead": 0,
-      "source": "récurrence",
-      "importance": "high",
-      "weekday_label": "vendredi",
-      "date_label": "vendredi 11 décembre",
-      "time": null
-    }
-  ],
   "intraday_news": [
     {
-      "title": "White House to proceed with hearing for Fed’s Cook despite lawyer’s objections",
-      "source": "Investing.com",
-      "timestamp": "18h54"
-    },
-    {
-      "title": "Dine Brands at KeyBanc Capital Markets Consumer Conference: dual-brand push",
-      "source": "Investing.com",
-      "timestamp": "18h46"
-    },
-    {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
       "source": "The Block",
-      "timestamp": "18h39"
+      "timestamp": "19h01"
     },
     {
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "source": "MarketWatch",
-      "timestamp": "18h01"
+      "title": "US calls Mexico’s manufacturing practices unreasonable, but defers new tariffs",
+      "source": "Investing.com",
+      "timestamp": "18h00"
     },
     {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation",
+      "source": "Seeking Alpha",
+      "timestamp": "17h00"
+    },
+    {
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
       "source": "The Block",
-      "timestamp": "17h51"
+      "timestamp": "16h12"
+    },
+    {
+      "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
+      "source": "CryptoSlate",
+      "timestamp": "16h00"
     }
   ],
   "market_regime": {
@@ -431,17 +429,17 @@
     "regime": "transition",
     "label_fr": "TRANSITION",
     "reasons": [
-      "prix −33,3% vs MM200",
-      "MM50 −5,4% vs MM200",
-      "pente MM50 14j −11,2%",
+      "prix −31,9% vs MM200",
+      "MM50 −6,1% vs MM200",
+      "pente MM50 14j −11,5%",
       "croisement MM50/MM200 ≤ 14 j"
     ],
-    "price_vs_ma200_pct": -33.3,
-    "ma50_vs_ma200_pct": -5.4,
-    "ma50_slope_14d_pct": -11.2,
+    "price_vs_ma200_pct": -31.9,
+    "ma50_vs_ma200_pct": -6.1,
+    "ma50_slope_14d_pct": -11.5,
     "since": "2026-12-05",
     "changed": false,
-    "days_in_regime": 6
+    "days_in_regime": 7
   },
-  "_saved_at": "2026-12-11T19:01:59.403625+00:00"
+  "_saved_at": "2026-12-12T19:01:57.655822+00:00"
 }
