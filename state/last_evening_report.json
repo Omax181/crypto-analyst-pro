@@ -1,27 +1,27 @@
 {
   "header": {
-    "date": "dimanche 13 décembre 2026 · 19:02 Casablanca",
-    "time_casablanca": "dimanche 13 décembre 2026 · 19:02 Casablanca",
+    "date": "lundi 14 décembre 2026 · 19:02 Casablanca",
+    "time_casablanca": "lundi 14 décembre 2026 · 19:02 Casablanca",
     "hours_since_morning": 11,
-    "morning_time_label": "07h35",
+    "morning_time_label": "07h36",
     "since_morning_label": "il y a 11h",
     "win_rate_30d": null,
     "win_rate_total": "0/0",
     "win_rate_calibration": "0/5",
     "evening_time_label": "19h01",
-    "timing_line": "matin 07h35 · soir 19h01 · Δ11h",
+    "timing_line": "matin 07h36 · soir 19h01 · Δ11h",
     "is_evening_slot": true,
     "closing_greeting": "Bonne soirée.",
     "levels_window_label": "Niveaux à surveiller cette nuit",
     "checklist_title": "Demain matin · check list",
-    "us_market_open": false,
-    "us_session_label": null,
-    "ptf_value_delta_since_morning": -18.34,
-    "ptf_value_pct_since_morning": -0.87
+    "us_market_open": true,
+    "us_session_label": "fin de séance (en cours)",
+    "ptf_value_delta_since_morning": -31.89,
+    "ptf_value_pct_since_morning": -1.54
   },
   "portfolio_snapshot": {
-    "value_usd": 2080.49,
-    "change_since_morning_pct": -0.87
+    "value_usd": 2039.1,
+    "change_since_morning_pct": -1.54
   },
   "delta_summary": null,
   "market_changes": [
@@ -29,93 +29,82 @@
       "status": "confirmed",
       "tag": "Macro",
       "importance": 4,
-      "description": "Repricing hawkish prononcé sur Polymarket avec la probabilité de hausse des taux de la Fed en janvier 2027 qui bondit à 77,4% contre un maintien anticipé ce matin.",
-      "source": "Polymarket"
-    },
-    {
-      "status": "unchanged",
-      "tag": "Macro",
-      "importance": 3,
-      "description": "Le DXY reste ancré à 106,00 points, maintenant une pression constante sur les actifs à duration longue.",
+      "description": "Le DXY prolonge sa hausse à 105,91 (+0,4% depuis ce matin), accentuant la pression sur les actifs risqués dans un climat de Peur Extrême (Fear & Greed à 6).",
       "source": "Yahoo Finance"
     },
     {
       "status": "unchanged",
-      "tag": "Sentiment",
+      "tag": "Info",
       "importance": 2,
-      "description": "L'indice Fear & Greed stagne en zone de peur extrême à 7 points, sans évolution sur 24 heures.",
-      "source": "Fear & Greed Index"
+      "description": "Run de rattrapage à 685 min du matin : pas d'évolution structurelle majeure des indices actions US en pré-clôture, S&P 500 à 7 041,89 points et Nasdaq à 23 544,34 points.",
+      "source": "Yahoo Finance"
     }
   ],
   "news_today": [
     {
-      "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes",
-      "source": "Seeking Alpha",
-      "time": "17:51",
-      "impact": "Entretient le narratif restrictif sur la liquidité globale.",
+      "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
+      "source": "The Block",
+      "time": "17:01",
+      "impact": "Rhétorique hawkish réitérée renforçant le narratif de pression réglementaire et macro sur les actifs numériques.",
       "status": "intégré"
     },
     {
-      "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short",
-      "source": "CryptoRank",
-      "time": "15:33",
-      "impact": "Pression vendeuse additionnelle sur les dérivés BTC.",
+      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+      "source": "Decrypt",
+      "time": "16:23",
+      "impact": "Mouvement de liquidité de portefeuilles dormants en période de capitulation, soulignant le risque de pression vendeuse spot.",
+      "status": "intégré"
+    },
+    {
+      "title": "Italy’s crypto ETP race begins as Bitwise plans 10 retail listings on Borsa Italiana",
+      "source": "Stocktwits",
+      "time": "13:55",
+      "impact": "Expansion de l'accès institutionnel et retail européen, sans effet correctif immédiat sur le sentiment court terme.",
       "status": "intégré"
     }
   ],
   "levels_tonight": [
     {
       "asset": "BTC",
-      "level": "46 900 $",
+      "level": "46 000 $",
       "type": "support",
-      "trigger": "Sous ce seuil, risque de glissement vers le pivot de 43 042 $ (RSI 33 neutre)."
+      "trigger": "Sous 46 000 $ · seuil rond psychologique · risque d'extension vers le pivot à 43 042 $."
     },
     {
       "asset": "BTC",
-      "level": "50 425 $",
+      "level": "46 900 $",
       "type": "resistance",
-      "trigger": "Rejet probable sur test de la résistance court terme."
+      "trigger": "Au-dessus de 46 900 $ · pivot + seuil rond · pré-requis pour retester la médiane de Bollinger."
     },
     {
       "asset": "ETH",
-      "level": "1 400 $",
+      "level": "1 400 $",
       "type": "support",
-      "trigger": "Seuil rond psychologique, un passage sous ce niveau invalide la stabilisation."
+      "trigger": "Sous 1 400 $ · seuil rond · test du support pivot à 1 329 $ en cas de rupture."
     },
     {
       "asset": "ETH",
-      "level": "1 510 $",
+      "level": "1 510 $",
       "type": "resistance",
-      "trigger": "Premier barrage technique à franchir pour libérer un potentiel haussier."
+      "trigger": "Au-dessus de 1 510 $ · pivot + seuil rond · invalidation du rejet court terme."
     },
     {
       "asset": "DXY",
-      "level": "106,00",
-      "type": "critical",
-      "trigger": "Cassure haussière déclenchant une purge accélérée sur les small caps."
+      "level": "106,00 points",
+      "type": "threshold",
+      "trigger": "DXY > 106,00 · risque d'accélération de la purge sur les altcoins du portefeuille."
     }
   ],
-  "actions_tonight": [
-    {
-      "action": "RENFORCER BTC",
-      "rationale": "MVRV à 0,93 en zone de capitulation historique, validé par la stratégie d'accumulation à long terme.",
-      "horizon": "365 jours"
-    },
-    {
-      "action": "RENFORCER ETH",
-      "rationale": "MVRV à 0,77 sous la médiane historique, confirmant l'opportunité d'achat sur repli.",
-      "horizon": "365 jours"
-    }
-  ],
+  "actions_tonight": [],
   "tomorrow_checklist": {
-    "calendar": "Average Earnings Index 3m/y (UK) · Core PPI m/m (US) · PPI m/m (US) · Unemployment Rate (UK)",
-    "checks": "BTC se maintient-il au-dessus du support des 46 900 $ ? · Les flux de dérivés affichent-ils une résorption du short-squeeze ?",
-    "scenario": "Consolidation latérale entre 46 900 $ et 50 425 $ sur Bitcoin dans l'attente des indices PPI américains.",
-    "invalidation": "Clôture D1 de Bitcoin sous 46 900 $ combinée à un DXY dépassant 106,00 points."
+    "calendar": "Core PPI m/m (US) · PPI m/m (US) · Average Earnings Index 3m/y (UK) · Unemployment Rate (UK) — mardi 15 décembre.",
+    "checks": "BTC maintient-il le support rond des 46 000 $ face à la fermeté du DXY à 105,91 ? · Le VIX (23,41) reste-t-il sous le seuil d'alerte des 28 points ?",
+    "scenario": "Consolidation technique de BTC entre 46 000 $ et 46 900 $ dans l'attente des publications d'inflation des prix à la production US.",
+    "invalidation": "BTC < 43 042 $ en clôture journalière invalidant la tenue des supports intermédiaires."
   },
-  "blind_spots": "Données institutionnelles des ETF BTC/ETH indisponibles (Farside/CoinGlass) pour mesurer les flux réels en fin de semaine.",
+  "blind_spots": "Indisponibilité des flux ETF institutionnels en temps réel (Farside/CoinGlass) limitant la lecture des flux acheteurs au comptant.",
   "footer": {
-    "next_morning_time": "lundi 14 décembre 2026 · 07:35 Casablanca",
+    "next_morning_time": "mardi 15 décembre 2026 · 07:36 Casablanca",
     "sources_down": [
       "ETF flows"
     ],
@@ -127,40 +116,40 @@
     "reason": "Espérance mathématique disponible dès 5 recos clôturées avec niveaux (actuellement 0)."
   },
   "daily_pnl": {
-    "value_usd": 2080.49,
-    "day_change_usd": -18.34,
-    "day_change_pct": -0.87,
+    "value_usd": 2039.1,
+    "day_change_usd": -31.89,
+    "day_change_pct": -1.54,
     "day_change_label": null,
     "top_movers": [
       {
-        "symbol": "ETH",
-        "change": 1.3,
-        "pnl_usd": 5.77,
-        "value_usd": 443.76
-      },
-      {
         "symbol": "BTC",
-        "change": 0.6,
-        "pnl_usd": 5.3,
-        "value_usd": 869.13
+        "change": -2.7,
+        "pnl_usd": -22.75,
+        "value_usd": 846.04
       },
       {
-        "symbol": "TAO",
-        "change": 1.5,
-        "pnl_usd": 3.69,
-        "value_usd": 238.14
+        "symbol": "ETH",
+        "change": -2.1,
+        "pnl_usd": -9.23,
+        "value_usd": 434.27
       },
       {
-        "symbol": "CFX",
-        "change": 6.9,
-        "pnl_usd": 1.3,
-        "value_usd": 18.9
+        "symbol": "RENDER",
+        "change": -3.9,
+        "pnl_usd": -1.57,
+        "value_usd": 40.23
       },
       {
-        "symbol": "LINK",
-        "change": 1.4,
-        "pnl_usd": 0.83,
-        "value_usd": 57.77
+        "symbol": "STX",
+        "change": -3.3,
+        "pnl_usd": -1.47,
+        "value_usd": 44.41
+      },
+      {
+        "symbol": "INJ",
+        "change": -2.8,
+        "pnl_usd": -1.35,
+        "value_usd": 47.73
       }
     ]
   },
@@ -169,10 +158,10 @@
       "asset": "BTC",
       "action": "RENFORCER",
       "confidence": null,
-      "entry": 48482.0,
-      "target": 53989.555199999995,
-      "current": 47965.0,
-      "delta_pct": -1.07,
+      "entry": 47243.0,
+      "target": 52609.8048,
+      "current": 46691.0,
+      "delta_pct": -1.17,
       "status": "stable",
       "reason": "proche de l'entrée (bruit court terme) · pas de niveau d'invalidation"
     },
@@ -180,73 +169,72 @@
       "asset": "ETH",
       "action": "RENFORCER",
       "confidence": null,
-      "entry": 1490.53,
-      "target": 1707.9983269999998,
-      "current": 1477.23,
-      "delta_pct": -0.89,
-      "status": "stable",
-      "reason": "proche de l'entrée (bruit court terme) · pas de niveau d'invalidation"
+      "entry": 1478.4,
+      "target": 1694.6899200000003,
+      "current": 1445.65,
+      "delta_pct": -2.22,
+      "status": "under_pressure",
+      "reason": "repli sous l'entrée · pas de niveau d'invalidation"
     }
   ],
   "polymarket_facts": {
     "fed_bars": {
-      "cut_pct": 0.8,
-      "hold_pct": 21.8,
-      "hike_pct": 77.4,
+      "cut_pct": 0.0,
+      "hold_pct": 0.0,
+      "hike_pct": 0.1,
       "dominant": "hausse",
-      "dominant_pct": 77.4,
-      "meeting_hint": "réunion janvier 2027"
+      "dominant_pct": 0.1,
+      "meeting_hint": "réunion décembre 2026"
     },
     "extra_markets": [
       {
-        "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "probability_pct": 9,
-        "volume_usd": 7023635,
+        "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+        "probability_pct": 28,
+        "volume_usd": 7120819,
         "end_date": "2027-01-01T05:00:00Z"
       },
       {
-        "question": "Will Bitcoin reach $50,000 December 7-13?",
+        "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "probability_pct": 12,
+        "volume_usd": 7085388,
+        "end_date": "2027-01-01T05:00:00Z"
+      },
+      {
+        "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+        "probability_pct": 3,
+        "volume_usd": 2699171,
+        "end_date": "2027-01-01T05:00:00Z"
+      },
+      {
+        "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
         "probability_pct": 5,
-        "volume_usd": 176556,
-        "end_date": "2026-12-14T05:00:00Z"
-      },
-      {
-        "question": "Will Bitcoin dip to $46,000 December 7-13?",
-        "probability_pct": 6,
-        "volume_usd": 160743,
-        "end_date": "2026-12-14T05:00:00Z"
-      },
-      {
-        "question": "Iran full airspace closure by December 31?",
-        "probability_pct": 34,
-        "volume_usd": 2012195,
-        "end_date": "2027-01-01T04:59:00Z"
+        "volume_usd": 2596913,
+        "end_date": "2027-01-01T05:00:00Z"
       }
     ]
   },
   "since_morning_facts": {
     "available": true,
-    "window_label": "depuis le matin (07h35)",
-    "line": "BTC 48 482 $ → 47 965 $ (−1,1%) · ETH 1 491 $ → 1 477 $ (−0,9%) · F&G 7 → 7 (stable) · DXY 105,49 → 105,49 (+0,0%) · ⚠ proba hausse taux 0,0% → 77,4% (+77,4 pts — repricing hawkish)"
+    "window_label": "depuis le matin (07h36)",
+    "line": "BTC 47 243 $ → 46 691 $ (−1,2%) · ETH 1 478 $ → 1 446 $ (−2,2%) · F&G 6 → 6 (stable) · DXY 105,53 → 105,91 (+0,4%) · Fed hausse 0,2% → 0,1% (−0,1 pts)"
   },
-  "derivatives_flows_line": "Funding BTC −3,4%/an · L/S 2,15",
+  "derivatives_flows_line": "Funding BTC +4,2%/an · L/S 2,33",
   "levels_readout": {
-    "BTC": "RSI 33 (neutre) · MACD haussier · Bollinger médiane · ATR 4,4% (≈2 091 $/j) · −25,5% vs MM50 · volume 7j −22% vs 30j",
-    "ETH": "RSI 37 (neutre) · MACD haussier · Bollinger médiane · ATR 3,1% (≈46,09 $/j) · −20,4% vs MM50 · volume 7j −28% vs 30j"
+    "BTC": "RSI 31 (neutre) · MACD haussier · Bollinger médiane · ATR 4,5% (≈2 106 $/j) · −26,7% vs MM50 · volume 7j −31% vs 30j",
+    "ETH": "RSI 34 (neutre) · MACD haussier · Bollinger médiane · ATR 3,2% (≈46,55 $/j) · −21,4% vs MM50 · volume 7j −34% vs 30j"
   },
   "risk_score": {
-    "score": 6.7,
-    "level": "modéré",
-    "level_color": "#BA7517",
+    "score": 3.8,
+    "level": "maîtrisé",
+    "level_color": "#3B6D11",
     "factors": [
-      "drawdown 7j -16,8%",
       "concentration L1 70%",
-      "sentiment Peur Extrême (F&G 7)"
+      "sentiment Peur Extrême (F&G 6)"
     ],
     "components": [
       {
         "label": "Drawdown 7j",
-        "pts": 3.0,
+        "pts": 0.0,
         "max": 3.0
       },
       {
@@ -256,7 +244,7 @@
       },
       {
         "label": "Volatilité 24h",
-        "pts": 0.2,
+        "pts": 0.3,
         "max": 2.0
       },
       {
@@ -267,16 +255,16 @@
     ],
     "dominant_axes": [
       {
-        "label": "Drawdown 7j",
-        "pts": 3.0,
-        "max": 3.0,
-        "ratio_pct": 100
-      },
-      {
         "label": "Concentration",
         "pts": 2.5,
         "max": 2.5,
         "ratio_pct": 100
+      },
+      {
+        "label": "Sentiment",
+        "pts": 1.0,
+        "max": 1.5,
+        "ratio_pct": 67
       }
     ],
     "holdings_snapshot": [
@@ -311,31 +299,31 @@
     ]
   },
   "risk_score_readout": {
-    "driver": "Score tiré par Drawdown 7j (3.0/3.0) et Concentration (2.5/2.5).",
-    "reco": "Surveiller les supports clés des positions en perte récente.",
+    "driver": "Score tiré par Concentration (2.5/2.5) et Sentiment (1.0/1.5).",
+    "reco": "Concentration sectorielle élevée — information de risque, aucun seuil ne déclenche de vente.",
     "caveat": "Note indicative et déterministe (concentration, drawdown, volatilité, sentiment) : elle ne capte ni le risque spécifique projet ni les corrélations cachées ou chocs exogènes."
   },
   "risk_unchanged_since_morning": {
     "active": true,
-    "morning_score": 6.8,
-    "note": "Risque stable depuis ce matin (6.8/10 → 6.7/10) — composition du portefeuille non modifiée à ce jour — voir « Actions à poser ce soir »."
+    "morning_score": 3.8,
+    "note": "Risque stable depuis ce matin (3.8/10 → 3.8/10) — composition du portefeuille non modifiée à ce jour."
   },
   "health_score": {
-    "score": 3.2,
+    "score": 2.9,
     "level": "à risque",
     "level_color": "#A32D2D",
     "axes": [
       {
         "label": "Diversification",
-        "score": 0.9,
+        "score": 1.0,
         "max": 10.0,
         "detail": "top secteur 70% du PTF"
       },
       {
         "label": "Momentum vs BTC",
-        "score": 6.6,
+        "score": 5.4,
         "max": 10.0,
-        "detail": "+3,2 pts vs BTC 7j"
+        "detail": "+0,7 pts vs BTC 7j"
       },
       {
         "label": "Solidité (vs ATH)",
@@ -344,43 +332,43 @@
         "detail": "drawdown -74% vs ATH"
       }
     ],
-    "driver": "Portée par Momentum vs BTC (6,6/10), pénalisée par Diversification (0,9/10).",
-    "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 0,9/10 ce jour)."
+    "driver": "Portée par Momentum vs BTC (5,4/10), pénalisée par Diversification (1,0/10).",
+    "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 1,0/10 ce jour)."
   },
   "health_unchanged_since_morning": {
     "active": true,
-    "note": "Santé stable depuis ce matin (3.2/10 → 3.2/10) — composition du portefeuille non modifiée à ce jour — voir « Actions à poser ce soir »."
+    "note": "Santé stable depuis ce matin (2.9/10 → 2.9/10) — composition du portefeuille non modifiée à ce jour."
   },
   "evening_macro": {
-    "btc_price": 47965,
-    "btc_change_24h": 0.60952,
-    "eth_price": 1477.23,
-    "eth_change_24h": 1.29941,
-    "fear_greed": 7,
+    "btc_price": 46691,
+    "btc_change_24h": -2.68943,
+    "eth_price": 1445.65,
+    "eth_change_24h": -2.12618,
+    "fear_greed": 6,
     "fear_greed_label": "Peur extrême",
     "fear_greed_delta": 0,
-    "gold_usd": 3743.7,
-    "gold_delta": -2.100000000000364,
-    "sp500": 7066.17,
-    "sp500_delta": 19.600000000000364,
-    "nasdaq": 23587.96,
-    "nasdaq_delta": 253.65999999999985,
-    "vix": 23.25,
-    "vix_delta": -2.9800000000000004,
-    "brent_usd": 83.04,
-    "brent_delta": -5.1299999999999955,
-    "dxy": 105.493,
+    "gold_usd": 3690.1,
+    "gold_delta": -53.59999999999991,
+    "sp500": 7041.89,
+    "sp500_delta": -24.279999999999745,
+    "nasdaq": 23544.338,
+    "nasdaq_delta": -43.62199999999939,
+    "vix": 23.41,
+    "vix_delta": 0.16000000000000014,
+    "brent_usd": 85.4,
+    "brent_delta": 0.6300000000000097,
+    "dxy": 105.913,
     "dxy_broad": 124.5892,
     "dxy_broad_as_of": "2026-12-04",
     "dxy_broad_freshness": " · au 04/12",
-    "dxy_ice": 105.493,
-    "dxy_delta": -0.01300000000000523,
-    "nikkei": 57564.61,
-    "nikkei_delta": -2249.3899999999994,
-    "stoxx50": 6075.43,
-    "stoxx50_delta": -45.529999999999745,
-    "eur_usd": 1.0791,
-    "usd_jpy": 161.37,
+    "dxy_ice": 105.913,
+    "dxy_delta": 0.4069999999999965,
+    "nikkei": 58683.56,
+    "nikkei_delta": 1118.949999999997,
+    "stoxx50": 6075.15,
+    "stoxx50_delta": -0.28000000000065484,
+    "eur_usd": 1.0747,
+    "usd_jpy": 161.774,
     "ecb_deposit_rate": 2.5,
     "boj_rate": 1.227
   },
@@ -390,7 +378,7 @@
     "wti_usd": "confirmed",
     "sp500": "confirmed",
     "nasdaq": "confirmed",
-    "vix": "single",
+    "vix": "confirmed",
     "us_10y": "confirmed",
     "dxy_ice": "single",
     "dxy": "single",
@@ -406,8 +394,8 @@
     {
       "label": "Average Earnings Index 3m/y (UK)",
       "date": "2026-12-15",
-      "when": "dans 2j",
-      "days_ahead": 2,
+      "when": "demain",
+      "days_ahead": 1,
       "source": "ForexFactory",
       "importance": "medium",
       "weekday_label": "mardi",
@@ -417,8 +405,8 @@
     {
       "label": "Core PPI m/m (US)",
       "date": "2026-12-15",
-      "when": "dans 2j",
-      "days_ahead": 2,
+      "when": "demain",
+      "days_ahead": 1,
       "source": "ForexFactory",
       "importance": "high",
       "weekday_label": "mardi",
@@ -428,8 +416,8 @@
     {
       "label": "PPI m/m (US)",
       "date": "2026-12-15",
-      "when": "dans 2j",
-      "days_ahead": 2,
+      "when": "demain",
+      "days_ahead": 1,
       "source": "ForexFactory",
       "importance": "high",
       "weekday_label": "mardi",
@@ -439,40 +427,128 @@
     {
       "label": "Unemployment Rate (UK)",
       "date": "2026-12-15",
-      "when": "dans 2j",
-      "days_ahead": 2,
+      "when": "demain",
+      "days_ahead": 1,
       "source": "ForexFactory",
       "importance": "high",
       "weekday_label": "mardi",
       "date_label": "mardi 15 décembre",
       "time": "07:00"
+    },
+    {
+      "label": "CPI y/y (UK)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "high",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "07:00"
+    },
+    {
+      "label": "Core Retail Sales m/m (US)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "high",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "13:30"
+    },
+    {
+      "label": "Flash Manufacturing PMI (UK)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "medium",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "09:30"
+    },
+    {
+      "label": "Flash Services PMI (UK)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "medium",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "09:30"
+    },
+    {
+      "label": "French Flash Manufacturing PMI (Zone euro)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "medium",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "08:15"
+    },
+    {
+      "label": "French Flash Services PMI (Zone euro)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "medium",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "08:15"
+    },
+    {
+      "label": "German Flash Manufacturing PMI (Zone euro)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "medium",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "08:30"
+    },
+    {
+      "label": "German Flash Services PMI (Zone euro)",
+      "date": "2026-12-16",
+      "when": "dans 2j",
+      "days_ahead": 2,
+      "source": "ForexFactory",
+      "importance": "medium",
+      "weekday_label": "mercredi",
+      "date_label": "mercredi 16 décembre",
+      "time": "08:30"
     }
   ],
   "intraday_news": [
     {
-      "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes",
-      "source": "Seeking Alpha",
-      "timestamp": "17h51"
+      "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
+      "source": "The Block",
+      "timestamp": "17h01"
     },
     {
-      "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
-      "source": "CryptoSlate",
-      "timestamp": "17h30"
+      "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
+      "source": "Bitcoin Magazine",
+      "timestamp": "16h30"
     },
     {
-      "title": "Spot Bitcoin ETFs keep most of their inflows despite a roughly 60% price drop - TradingView",
+      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+      "source": "Decrypt",
+      "timestamp": "16h23"
+    },
+    {
+      "title": "Plans Italian listing of 10 crypto ETPs for retail investors, Bitwise says - Traders Union",
       "source": "Stocktwits",
-      "timestamp": "16h53"
+      "timestamp": "14h52"
     },
     {
-      "title": "Oracle and Micron earnings, inflation data to test Wall Street’s AI trade this week - PrimeXBT",
-      "source": "Stocktwits",
-      "timestamp": "16h01"
-    },
-    {
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "source": "MarketWatch",
-      "timestamp": "15h56"
+      "title": "U.S. Treasury Yields Lower to Start Week of Key Inflation Data",
+      "source": "Barron's",
+      "timestamp": "14h24"
     }
   ],
   "market_regime": {
@@ -480,17 +556,17 @@
     "regime": "transition",
     "label_fr": "TRANSITION",
     "reasons": [
-      "prix −31,3% vs MM200",
-      "MM50 −6,9% vs MM200",
-      "pente MM50 14j −11,9%",
+      "prix −33,0% vs MM200",
+      "MM50 −7,7% vs MM200",
+      "pente MM50 14j −12,3%",
       "croisement MM50/MM200 ≤ 14 j"
     ],
-    "price_vs_ma200_pct": -31.3,
-    "ma50_vs_ma200_pct": -6.9,
-    "ma50_slope_14d_pct": -11.9,
+    "price_vs_ma200_pct": -33.0,
+    "ma50_vs_ma200_pct": -7.7,
+    "ma50_slope_14d_pct": -12.3,
     "since": "2026-12-05",
     "changed": false,
-    "days_in_regime": 8
+    "days_in_regime": 9
   },
-  "_saved_at": "2026-12-13T19:02:17.626748+00:00"
+  "_saved_at": "2026-12-14T19:02:08.069958+00:00"
 }
