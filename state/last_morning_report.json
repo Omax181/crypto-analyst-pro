@@ -1,7 +1,7 @@
 {
   "header": {
-    "date": "lundi 14 décembre 2026",
-    "time_casablanca": "lundi 14 décembre 2026 · 07:36 Casablanca",
+    "date": "mardi 15 décembre 2026",
+    "time_casablanca": "mardi 15 décembre 2026 · 07:39 Casablanca",
     "active_sources_count": 22,
     "win_rate_30d": null,
     "win_rate_total": "0/0",
@@ -9,61 +9,64 @@
     "win_rate_calibration": "0/5",
     "active_recos_count": 2,
     "firm_theses_count": 0,
-    "watch_theses_count": 3,
+    "watch_theses_count": 4,
     "reissued_theses_count": 2
   },
   "portfolio_snapshot": {
-    "value_usd": 2070.99,
-    "change_24h_pct": -1.29,
-    "change_7d_pct": 0.41,
-    "change_7d_usd": 8.45,
-    "vs_btc_7d_pct": 0.72,
-    "drawdown_ath_pct": -74.4,
+    "value_usd": 1947.08,
+    "change_24h_pct": -6.03,
+    "change_7d_pct": -5.6,
+    "change_7d_usd": -115.46,
+    "vs_btc_7d_pct": 1.2,
+    "drawdown_ath_pct": -76.1,
     "usdc_pct": 0.0,
     "usdc_usd": 0.0,
-    "computed_date": "2026-12-14",
-    "overnight_pnl_usd": -9.5,
-    "overnight_pnl_pct": -0.46
+    "computed_date": "2026-12-15",
+    "overnight_pnl_usd": -92.02,
+    "overnight_pnl_pct": -4.51
   },
   "executive_summary": {
     "bullets": [
       {
-        "icon": "✗",
-        "text": "Sentiment au plus bas : Fear & Greed s'enfonce à 6 (Peur extrême), reflétant une capitulation générale."
+        "icon": "⚠",
+        "text": "Régime Risk-off sélectif : Peur Extrême à 5/100, VIX en hausse à 24,61 et DXY stable à 106 comprimant la valeur globale du portefeuille (-6,03% sur 24h à 1 947,08 $)."
+      },
+      {
+        "icon": "✓",
+        "text": "Capitulation structurelle du cœur : MVRV BTC (0,90) et ETH (0,74) sous la valeur réalisée, le moteur déterministe valide deux renforcements de conviction long terme."
       },
       {
         "icon": "⚠",
-        "text": "Agenda économique tendu : publications PPI américaines et inflation britannique à surveiller dès demain."
+        "text": ""
+      },
+      {
+        "icon": "✗",
+        "text": "Pression technique court terme : probabilité Polymarket de 54% pour un test de BTC à 40 000 $ en décembre, accentuant le risque de capitulation sur les satellites."
       }
     ]
   },
   "macro_regime_readout": {
     "regime": "risk-off",
     "confidence_pct": 85,
-    "reading": "Les actions US tentent un rebond mais la poussée des taux obligataires et la Peur Extrême brident tout appétit pour le risque.",
+    "reading": "Les taux réels élevés à 2,79% et la fermeté du DXY à 106,00 assèchent la liquidité globale, bridant l'appétit pour le risque malgré une sous-évaluation fondamentale marquée sur le cœur crypto.",
     "crypto_bias": "⚠ Prudence forcée (garde-fou macro)",
     "forced_caution": true,
-    "forced_caution_note": "Prudence forcée par garde-fou macro déterministe (Fear & Greed à 6 (peur extrême) · DXY à 105.5 (dollar fort, ≥ 105)) : biais défensif quel que soit le régime affiché."
+    "forced_caution_note": "Prudence forcée par garde-fou macro déterministe (Fear & Greed à 5 (peur extrême) · DXY à 106.0 (dollar fort, ≥ 105)) : biais défensif quel que soit le régime affiché."
   },
   "self_critique_global": {
     "bullets": [
-      "Absence des flux institutionnels ETF BTC/ETH en temps réel limitant la visibilité sur la demande spot immédiate.",
-      "Bêtas macro 30j instables réduisant la précision de l'impact théorique du DXY sur les altcoins.",
-      "Incertitude sur l'ampleur des liquidations sur dérivés en cas d'enfoncement du support Bitcoin."
+      "Flux ETF institutionnels indisponibles (sources Farside/CoinGlass bloquées), imposant de déduire l'activité spot des métriques Deribit et du suivi on-chain.",
+      "Sensibilité élevée du portefeuille au Bitcoin (bêta PTF 0,79 et 69,9% d'exposition L1), entraînant un risque de drawdown généralisé si le seuil des 40 000 $ est testé."
     ]
   },
   "invalidation_watch": [
     {
-      "condition": "BTC < 43 109 $ en clôture journalière",
-      "implication": "Validation d'une cassure baissière majeure ouvrant la voie vers le palier des 40 000 $ (26% probabilité Polymarket)."
+      "condition": "",
+      "implication": "Accélération de la capitulation sur les altcoins et rupture des supports Bollinger daily."
     },
     {
-      "condition": "DXY > 106,00 points",
-      "implication": "Pression accrue sur les actifs à forte duration et risque de purge accélérée sur les altcoins du portefeuille."
-    },
-    {
-      "condition": "VIX > 28 points",
-      "implication": "Pico-spike de volatilité globale déclenchant des liquidations forcées en cascade sur le marché dérivés."
+      "condition": "DXY > 107,00 points en clôture journalière",
+      "implication": "Invalidation des anticipations de rebond technique court terme sur l'ensemble des L1."
     }
   ],
   "active_recommendations_tracking": [
@@ -74,18 +77,18 @@
       "confidence": null,
       "prev_confidence": null,
       "entry_price": 83647.0,
-      "progress_pct": -43.5,
+      "progress_pct": -47.2,
       "ct_target": 93149.2992,
       "legacy": false,
       "stop_loss": null,
-      "days_open": 61,
+      "days_open": 62,
       "stop_distance_pct": null,
-      "life_line": "il y a 61 j · -43,5% · 0% du chemin vers la cible (s'éloigne)",
-      "target_path_pct": -383.0,
+      "life_line": "il y a 62 j · -47,2% · 0% du chemin vers la cible (s'éloigne)",
+      "target_path_pct": -415.0,
       "target_path_display_pct": 0.0,
       "target_path_away": true,
-      "dist_to_target_pct": 97.2,
-      "current_price": 47243,
+      "dist_to_target_pct": 110.9,
+      "current_price": 44166,
       "status": "● en cours",
       "status_color": "#BA7517",
       "action_badge_bg": "#E7F0DD",
@@ -101,18 +104,18 @@
       "confidence": null,
       "prev_confidence": null,
       "entry_price": 2406.72,
-      "progress_pct": -38.6,
+      "progress_pct": -43.2,
       "ct_target": 2760.267168,
       "legacy": false,
       "stop_loss": null,
-      "days_open": 56,
+      "days_open": 57,
       "stop_distance_pct": null,
-      "life_line": "il y a 56 j · -38,6% · 0% du chemin vers la cible (s'éloigne)",
-      "target_path_pct": -263.0,
+      "life_line": "il y a 57 j · -43,2% · 0% du chemin vers la cible (s'éloigne)",
+      "target_path_pct": -294.0,
       "target_path_display_pct": 0.0,
       "target_path_away": true,
-      "dist_to_target_pct": 86.7,
-      "current_price": 1478.4,
+      "dist_to_target_pct": 101.9,
+      "current_price": 1367.1,
       "status": "● en cours",
       "status_color": "#BA7517",
       "action_badge_bg": "#E7F0DD",
@@ -122,79 +125,78 @@
       "comment": null
     }
   ],
-  "tracking_footnote": "Les positions de renforcement sur le cœur de portefeuille restent sous pression en raison du drawdown macro généralisé tout en conservant leur ancrage MVRV de bas de cycle.",
+  "tracking_footnote": "Les renforts sur BTC et ETH s'appuient sur une décote on-chain (MVRV < 1,0) historiquement favorable à l'accumulation progressive malgré le vent de face macro.",
   "macro_context": {
-    "btc_price": 47243,
-    "btc_note": "capitulation MVRV",
-    "fear_greed": 6,
+    "btc_price": 44166,
+    "btc_note": "pression baissière D1",
+    "fear_greed": 5,
     "fear_greed_label": "Peur extrême",
-    "dxy": 105.528,
-    "dxy_note": "dollar stable",
-    "polymarket_fed_cut_pct": 0.0,
-    "fed_cut_note": "hausse 25pb anticipée à 77,5% en janv. 2027",
-    "regime_synthesis": "Le marché évolue en régime risk-off affirmé sous la pression combinée de rendements obligataires élevés (US 10Y à 4,883%), d'un DXY à 105,53 et d'un VIX tendu à 23,25. L'indice Fear & Greed sombre à 6 (Peur extrême), maintenant la sphère crypto dans une zone de capitulation.",
-    "dxy_broad_freshness": " · au 04/12",
+    "dxy": 106.004,
+    "dxy_note": "dollar au plus haut 21m",
+    "polymarket_fed_cut_pct": 0.1,
+    "fed_cut_note": "maintien/hausse dominant",
+    "regime_synthesis": "Régime Risk-off prononcé : DXY à 106 points, Or à 3 727,60 $, VIX en hausse à 24,61 ; repli des indices US (S&P 500 à 6 984,58 points, Nasdaq à 23 308,75 points) et recul en Asie (Nikkei à 58 198,21 points). Taux US 10Y à 4,86% et courbe 10Y-2Y plate à +0,14 pt. Le crypto s'enfonce dans une Peur Extrême (F&G 5) sous la fuite des capitaux.",
     "fear_greed_delta": -1,
     "dxy_is_broad_fallback": false,
-    "dxy_broad": 124.5892,
-    "dxy_broad_as_of": "2026-12-04",
-    "dxy_delta": 0.02200000000000557,
-    "dxy_ice": 105.528,
+    "dxy_broad": 125.1602,
+    "dxy_broad_as_of": "2026-12-11",
+    "dxy_delta": 0.08500000000000796,
+    "dxy_ice": 106.004,
     "polymarket_fed_bars": {
-      "cut_pct": 0.0,
+      "cut_pct": 0.1,
       "hold_pct": 0.0,
-      "hike_pct": 0.2,
+      "hike_pct": 99.9,
       "dominant": "hausse",
-      "dominant_pct": 0.2,
+      "dominant_pct": 99.9,
       "meeting_hint": "réunion décembre 2026"
     },
     "polymarket_extra_markets": [
       {
         "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "probability_pct": 26,
-        "volume_usd": 7088075,
+        "probability_pct": 53,
+        "volume_usd": 7208174,
         "end_date": "2027-01-01T05:00:00Z"
       },
       {
-        "question": "Will the price of Bitcoin be above $46,000 on December 14?",
-        "probability_pct": 90,
-        "volume_usd": 57086,
-        "end_date": "2026-12-14T17:00:00Z"
+        "question": "Will Bitcoin dip to $40,000 in December?",
+        "probability_pct": 54,
+        "volume_usd": 597054,
+        "end_date": "2027-01-01T05:00:00Z"
       }
     ],
-    "vix": 23.25,
-    "vix_delta": -2.9800000000000004,
-    "us_10y": 4.883,
-    "us_10y_delta": -0.046,
-    "us_2y": 4.78,
+    "vix": 24.61,
+    "vix_delta": 1.3599999999999994,
+    "us_10y": 4.859,
+    "us_10y_delta": -0.024,
+    "us_2y": 4.74,
     "yield_curve_10y_2y": 0.14,
-    "gold_usd": 3730.7,
-    "gold_delta": -13.0,
-    "sp500": 7066.17,
-    "sp500_delta": 19.600000000000364,
-    "nasdaq": 23587.96,
-    "nasdaq_delta": 253.65999999999985,
-    "brent_usd": 83.66,
-    "brent_delta": 0.6199999999999903,
-    "wti_usd": 77.73,
-    "eur_usd": 1.0779,
-    "eur_usd_delta": -0.0011999999999998678,
-    "usd_jpy": 161.625,
-    "usd_jpy_delta": 0.25499999999999545,
-    "nikkei": 58683.56,
-    "nikkei_delta": 1118.949999999997,
-    "stoxx50": 6075.43,
-    "stoxx50_delta": -45.529999999999745,
-    "dax": 25315.6,
-    "dax_delta": -289.5,
+    "gold_usd": 3727.6,
+    "gold_delta": 38.0,
+    "sp500": 6984.58,
+    "sp500_delta": -81.59000000000015,
+    "nasdaq": 23308.75,
+    "nasdaq_delta": -279.2099999999991,
+    "brent_usd": 84.85,
+    "brent_delta": 0.06999999999999318,
+    "wti_usd": 77.74,
+    "eur_usd": 1.0737,
+    "eur_usd_delta": -0.0009999999999998899,
+    "usd_jpy": 161.847,
+    "usd_jpy_delta": 0.13300000000000978,
+    "nikkei": 58198.21,
+    "nikkei_delta": -485.34999999999854,
+    "stoxx50": 6075.15,
+    "stoxx50_delta": -0.28000000000065484,
+    "dax": 25358.32,
+    "dax_delta": 42.720000000001164,
     "ecb_deposit_rate": 2.5,
     "ecb_deposit_rate_delta": 0.0,
-    "ecb_deposit_rate_date": "2026-12-11",
+    "ecb_deposit_rate_date": "2026-12-14",
     "boj_rate": 1.227,
     "boj_rate_delta": 0.184,
     "boj_rate_date": "2026-10-01",
-    "btc_change_24h": -2.53917,
-    "eth_price": 1478.4,
+    "btc_change_24h": -6.6329,
+    "eth_price": 1367.1,
     "_price_source": "yahoo+fred"
   },
   "risk_score_readout": {
@@ -204,56 +206,56 @@
   },
   "onchain_indicators": {
     "verdict": "neutre",
-    "combined_reading": "Les métriques MVRV sous 1,0 sur Bitcoin (0,94) et Ethereum (0,78) confirment un ancrage en zone de capitulation historique, mais le net ralentissement des adresses actives (-20,2% sur BTC, -34,3% sur ETH) reflète l'absence de dynamique acheteuse immédiate. Le marché reste immobilisé sous son prix réalisé.",
+    "combined_reading": "Le MVRV sous 1,0 sur BTC (0,90) et ETH (0,74) signale une zone d'accumulation de cycle sous le prix réalisé, mais le déclin des adresses actives (-4,9% BTC, -11,9% ETH) et le skew baissier Deribit indiquent une absence d'impulsion acheteuse immédiate.",
     "source": "fallback",
     "btc_network": {
       "n_tx_24h": 12984,
       "hash_rate_ehs": 13.39,
       "mempool_size": 51389
     },
-    "eth_gas_fast_gwei": 0.04938041,
+    "eth_gas_fast_gwei": 0.088040254,
     "metrics": [
       {
         "label": "MVRV BTC",
-        "value": "0,94",
+        "value": "0,90",
         "color": "#3B6D11",
         "short": "sous-évalué (capitulation)"
       },
       {
         "label": "MVRV ETH",
-        "value": "0,78",
+        "value": "0,74",
         "color": "#3B6D11",
         "short": "sous-évalué (capitulation)"
       },
       {
         "label": "Adresses actives BTC",
-        "value": "725 199",
+        "value": "754 192",
         "color": "#1a1a18",
         "short": "tendance 7j n/d"
       },
       {
         "label": "Adresses actives ETH",
-        "value": "713 276",
+        "value": "791 685",
         "color": "#1a1a18",
-        "short": "-34,3% / 7j"
+        "short": "-11,9% / 7j"
       },
       {
         "label": "Put/Call BTC",
-        "value": "0,79",
+        "value": "0,82",
         "color": "#1a1a18",
         "short": "équilibré"
       },
       {
         "label": "Max Pain BTC",
-        "value": "47 500 $",
-        "color": "#1a1a18",
-        "short": "proche du spot · effet neutre"
+        "value": "47 000 $",
+        "color": "#3B6D11",
+        "short": "+6,4% vs spot · aimant haussier CT"
       },
       {
         "label": "Supply Stablecoins",
-        "value": "245,7 Mds$",
+        "value": "245,6 Mds$",
         "color": "#1a1a18",
-        "short": "+0,01% / 7j · stable"
+        "short": "-0,01% / 7j · stable"
       },
       {
         "label": "Dépôts whales ETH · 24h",
@@ -263,13 +265,13 @@
       },
       {
         "label": "Funding BTC",
-        "value": "+0,2%/an",
+        "value": "+8,7%/an",
         "color": "#BA7517",
-        "short": "longs dominants · L/S 2,11"
+        "short": "longs dominants · L/S 2,35"
       },
       {
         "label": "Volatilité implicite (DVOL)",
-        "value": "BTC 66 · ETH 70",
+        "value": "BTC 78 · ETH 78",
         "color": "#5a5852",
         "short": "vol. options annualisée"
       }
@@ -278,108 +280,97 @@
   "sector_rotation": [
     {
       "sector": "Data",
-      "change_24h": -5.23,
-      "change_7d": -9.54,
-      "change_30d": -28.99,
+      "change_24h": -7.48,
+      "change_7d": -10.23,
+      "change_30d": -27.67,
       "your_holdings": [
         "SXT"
       ]
     },
     {
-      "sector": "L2",
-      "change_24h": 2.76,
-      "change_7d": -1.18,
-      "change_30d": -29.38,
+      "sector": "IoT/Data",
+      "change_24h": -7.22,
+      "change_7d": -9.75,
+      "change_30d": -21.86,
       "your_holdings": [
-        "ARB",
-        "CFX",
-        "ZK",
-        "IMX"
+        "JASMY"
       ]
     },
     {
-      "sector": "Infra",
-      "change_24h": -1.69,
-      "change_7d": -3.22,
-      "change_30d": -22.06,
+      "sector": "Meme/Gaming",
+      "change_24h": -7.2,
+      "change_7d": -8.6,
+      "change_30d": -27.05,
       "your_holdings": [
-        "GRT",
-        "ANKR"
+        "NOT"
       ]
     },
     {
-      "sector": "DeFi",
-      "change_24h": -1.67,
-      "change_7d": -3.41,
-      "change_30d": -34.68,
+      "sector": "Oracle/Infra",
+      "change_24h": -6.63,
+      "change_7d": -9.32,
+      "change_30d": -25.99,
       "your_holdings": [
-        "INJ",
-        "RSR"
+        "LINK"
       ]
     },
     {
       "sector": "Autres · 8 secteurs",
-      "change_24h": -0.28,
-      "change_7d": -4.48,
-      "change_30d": -23.42,
+      "change_24h": -5.41,
+      "change_7d": -9.77,
+      "change_30d": -23.98,
       "your_holdings": [],
       "is_aggregate": true
     }
   ],
-  "sector_rotation_ptf_note": "Les L2 surforment à court terme (+2,8% sur 24h) tirés par la poussée de CFX (+8,7%), mais demeurent en net repli sur 30 jours (-29,4%). Le secteur Data enregistre la baisse la plus marquée (-5,2% sur 24h), traduisant l'absence de soutien global sur les satellites.",
+  "sector_rotation_ptf_note": "Purge généralisée sur l'ensemble des segments du portefeuille à 24h et 30j (AI -30,4%, DeFi -31,7%), confirmant une fuite transversale du risque plutôt qu'une rotation sectorielle ciblée.",
   "news_24h": [
     {
       "category": "Catalyseur",
       "tag_bg": "#E7F0DD",
       "tag_color": "#27500A",
-      "title": "Circle émet 1,2 milliard de dollars de USDC net en une semaine",
-      "source": "Telegram · News Crypto",
-      "timestamp": "13/12 · 19:37",
-      "confidence": 75,
-      "impact_on_ptf": "Signe d'inflection de liquidité fiat positive après des mois de retraits. Signal constructif pour l'ensemble du marché crypto."
+      "title": "Vitalik Buterin propose un objectif de sécurité de 160 bits pour prémunir Ethereum contre l'IA",
+      "source": "The Block · Cointelegraph",
+      "timestamp": "07:20",
+      "confidence": 80,
+      "impact_on_ptf": "",
+      "is_update": false
     },
     {
       "category": "Risque",
       "tag_bg": "#FCE8E6",
       "tag_color": "#A32D2D",
-      "title": "Un portefeuille OG Bitcoin déplace 186 millions de dollars de BTC après six ans d'inactivité",
-      "source": "The Block",
-      "timestamp": "04:34",
-      "confidence": 80,
-      "impact_on_ptf": "Pression psychologique sur Bitcoin (41,3% du PTF). La remise en circulation de pièces anciennes ravive les craintes de liquidations spot."
+      "title": "Vague de liquidations crypto de 745 millions de dollars sur 24h alors que le Bitcoin passe sous 44 000 $",
+      "source": "Telegram · WatcherGuru",
+      "timestamp": "06:43",
+      "confidence": 85,
+      "impact_on_ptf": "Capitulation forcée du levier spot/futures accentuant la pression baissière court terme sur l'ensemble des 28 lignes du portefeuille.",
+      "is_update": false
     },
     {
       "category": "Macro",
-      "tag_bg": "#FEF3D6",
-      "tag_color": "#8F4D00",
-      "title": "Le dollar américain proche de ses sommets de 21 mois avant une série de réunions de banques centrales",
+      "tag_bg": "#E8F0FE",
+      "tag_color": "#1A73E8",
+      "title": "Le dollar américain se maintient au plus haut depuis 21 mois avant un déluge de décisions monétaires",
       "source": "Yahoo Finance",
-      "timestamp": "04:47",
-      "confidence": 80,
-      "impact_on_ptf": "Le DXY à 105,53 entretient un vent de face sur l'ensemble des actifs risqués, limitant le potentiel de rebond des satellites du portefeuille."
+      "timestamp": "05:10",
+      "confidence": 85,
+      "impact_on_ptf": "La fermeté du DXY (106) restreint la liquidité globale et retarde le rebond des alts à forte duration.",
+      "is_update": false
     },
     {
       "category": "Info",
-      "tag_bg": "#EBF3FE",
-      "tag_color": "#185ABC",
-      "title": "Les détenteurs de Bitcoin transfèrent 30 Mds$ hors des adresses vulnérables au quantique",
-      "source": "Cointelegraph",
-      "timestamp": "02:25",
+      "tag_bg": "#F1F3F4",
+      "tag_color": "#3C4043",
+      "title": "Bittensor propose une mise à niveau quantique mais suscite des inquiétudes de centralisation sur TAO",
+      "source": "CryptoSlate",
+      "timestamp": "07:30",
       "confidence": 75,
-      "impact_on_ptf": "Mouvement de sécurisation technique à grande échelle sans impact vendeur direct, confirmant la réorganisation de la garde long terme."
-    },
-    {
-      "category": "Info",
-      "tag_bg": "#EBF3FE",
-      "tag_color": "#185ABC",
-      "title": "Vitalik Buterin confirme qu'il ne vendra pas ses ETH face au risque cyber IA",
-      "source": "Cointelegraph",
-      "timestamp": "13/12 · 23:16",
-      "confidence": 75,
-      "impact_on_ptf": "Réaffirmation d'engagement du fondateur d'Ethereum (21,4% du PTF), réduisant le risque de capitulation interne."
+      "impact_on_ptf": "Point de vigilance sur la gouvernance de TAO (11,8% du PTF), bien que l'attribution de clés de remplacement sécurise le protocole.",
+      "is_update": false
     }
   ],
-  "today_watch": "Surveillance de la tenue du support des 43 109 $ sur Bitcoin et observation des devises asiatiques avant la publication des chiffres d'inflation PPI américains et britanniques prévus demain.",
+  "today_watch": "Publication des chiffres d'inflation de la production US (PPI et Core PPI à 13:30, consensus -0,1% et +0,2%), susceptibles de faire pivoter le biais monétaire de la Fed et d'impacter le support des 43 109 $ sur BTC.",
   "thesis_of_the_day": [
     {
       "asset": "BTC",
@@ -389,42 +380,47 @@
       "action_type": "bullish",
       "thesis_type": "conviction",
       "reliability": "partielle",
-      "observation": "Bitcoin s'établit à 47 243 $, en baisse de 2,5% sur 24h, positionné près de sa bande médiane de Bollinger avec un support clé à 43 109 $. Pari fondamental à long terme (12 mois) fondé sur la capitulation MVRV.",
-      "sources_timestamps": "CoinGecko 07h36 · Coin Metrics 13/12 · OKX 07h36",
+      "observation": "BTC évolue sous sa valeur réalisée avec un MVRV à 0,90 (zone de capitulation historique). Le décrochage de 6,63% sur 24h enfonce le RSI daily à 27,5 en survente prononcée.",
+      "sources_timestamps": "CoinGecko 07h39 · Coin Metrics 14/12 · OKX 07h39",
       "reasoning_signals": [
-        "1. MVRV à 0,94 sous le seuil de 1,0, marquant une zone d'accumulation historique de bas de cycle.",
-        "2. Cours situé à 19% sous le PRU du portefeuille (58 442 $), offrant un point de lissage stratégique.",
-        "3. Drawdown de 62,5% par rapport à l'ATH de 126 080 $, historiquement propice à la re-constitution de position.",
-        "4. RSI hebdomadaire à 28 en survente structurelle combiné à un Fear & Greed extrême à 6."
+        "Fondamental LT : MVRV à 0,90 (< 1,0) confirmant un niveau de valorisation en perte latente globale propice à l'accumulation (CoinMetrics).",
+        "Positioning : Prix spot à 44 166 $ sous le PRU du portefeuille de 58 442 $ (-24,4%), alignant un ratio de décote favorable au moyennage.",
+        "Technique D1 : RSI daily à 27,5 et Stoch K à 24,6 marquant une survente extrême à proximité du support à 43 109 $ (TradingView).",
+        "Dérivés : Max pain au 16 déc. fixé à 47 000 $ (+6,4% vs spot), jouant un rôle d'aimant haussier avant expiration (Deribit)."
       ],
-      "self_critique": "Activité des adresses actives en baisse de 20,2% sur 7j et skew d'options baissier à -13,0 points de vol, indiquant une protection contre la baisse très recherchée par le marché.",
-      "macro_coherence": "Le régime risk-off et les taux US fermes (10Y à 4,88%) créent de la volatilité à court terme sans altérer le cadre d'accumulation MVRV long terme.",
-      "counter_thesis": "Une clôture journalière sous le support des 43 109 $ combinée à un DXY franchissant 106,00 points invaliderait la structure de rebond et menacerait le palier des 40 000 $.",
+      "self_critique": "Le risque d'un test du seuil rond des 40 000 $ (54% de probabilité Polymarket) et la fermeté du DXY peuvent maintenir la pression vendeurs à court terme.",
+      "macro_coherence": "La thèse résiste grâce au statut d'actif réserve de valeur, malgré la fuite générale du risque encadrée par le garde-fou macro.",
+      "counter_thesis": "Une cassure franche du support à 43 109 $ couplée à un DXY franchissant 107,00 points invaliderait la tenue des supports intermédiaires.",
       "thesis_scoring": {
-        "score": 13,
+        "score": 14,
         "eligible": true,
         "threshold": 2,
         "thesis_type": "conviction",
         "signals": [
           {
-            "label": "MVRV 0,94 < 1 (sous-évaluation historique)",
+            "label": "MVRV 0,90 < 1 (sous-évaluation historique)",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "position sous PRU de 19% (opportunité de moyenner)",
+            "label": "position sous PRU de 24% (opportunité de moyenner)",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "drawdown 63% vs ATH sur conviction tier 0",
+            "label": "drawdown 65% vs ATH sur conviction tier 0",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "RSI hebdo 28 en survente structurelle",
+            "label": "RSI hebdo 26 en survente structurelle",
             "category": "technical_struct",
             "weight": 2
+          },
+          {
+            "label": "mouvement 24h de -7%",
+            "category": "short_term",
+            "weight": 1
           },
           {
             "label": "news récente sur l'actif",
@@ -467,16 +463,16 @@
         }
       },
       "action_plan": {
-        "entry": 47243.0,
+        "entry": 44166.0,
         "position_size_pct": 15.0,
-        "position_size_usd": 311,
+        "position_size_usd": 292,
         "sizing_note": "bande exceptionnelle cœur 15–20 %"
       },
       "engine_view": {
         "asset": "BTC",
-        "price": 47243.0,
-        "potential_pct": 81.39,
-        "potential_conservative_pct": 36.29,
+        "price": 44166.0,
+        "potential_pct": 89.44,
+        "potential_conservative_pct": 42.33,
         "required_pct": 11.36,
         "required_class": "D",
         "costs_pct": 0.6,
@@ -484,7 +480,7 @@
         "risk_premium_pct": 5.76,
         "multiplier": 0.4,
         "anchor": "mvrv",
-        "basis": "MVRV 0,94 → médiane historique 1,71 (Q1 1,28, 5993 jours, 2010-07-18 → 2026-12-13)",
+        "basis": "MVRV 0,90 → médiane historique 1,71 (Q1 1,28, 5994 jours, 2010-07-18 → 2026-12-14)",
         "evidence_class": "B",
         "size_pct": 15.0,
         "size_band": [
@@ -493,23 +489,23 @@
         ],
         "size_band_label": "exceptionnelle",
         "size_tier": "core",
-        "size_usd": 311.0,
+        "size_usd": 292.0,
         "size_usd_band": [
-          311.0,
-          414.0
+          292.0,
+          389.0
         ],
         "size_basis": "le potentiel tient aussi à l'ancre prudente (premier quartile)",
         "coverage_pct": 83,
-        "weight_pct": 41.33,
-        "effective_weight_pct": 29.91,
-        "beta_portfolio": 0.7235,
-        "implied_price": 85694.0777,
-        "required_price": 52609.8048,
+        "weight_pct": 41.1,
+        "effective_weight_pct": 29.38,
+        "beta_portfolio": 0.7148,
+        "implied_price": 83668.0704,
+        "required_price": 49183.2576,
         "forecast_30d": {
           "horizon_days": 30,
-          "p10": 38105.210500012035,
-          "p50": 47243.0,
-          "p90": 58572.06979605309,
+          "p10": 35630.61926355222,
+          "p50": 44166.0,
+          "p90": 54746.04697638169,
           "p10_pct": -19.3,
           "p90_pct": 24.0,
           "sigma_h_pct": 16.8,
@@ -517,35 +513,35 @@
         },
         "forecast_365d": {
           "horizon_days": 365,
-          "p10": 22321.061825564426,
-          "p50": 47243.0,
-          "p90": 99990.80986567549,
-          "p10_pct": -52.8,
-          "p90_pct": 111.7,
-          "sigma_h_pct": 58.5,
+          "p10": 20882.082882321665,
+          "p50": 44166.0,
+          "p90": 93411.92480618719,
+          "p10_pct": -52.7,
+          "p90_pct": 111.5,
+          "sigma_h_pct": 58.4,
           "hypothese": "dérive nulle (aucun alpha estimable), rendements log-normaux à la volatilité quotidienne mesurée"
         },
         "horizon_days": 365.0,
         "funding_case": "A",
         "sell_asset": null,
-        "reason": "potentiel mesuré 81,4% ≥ requis 11,4% (coûts 0,6 + contrefactuel 5,0 + prime 5,8) · MVRV 0,94 → médiane historique 1,71 (Q1 1,28, 5993 jours, 2010-07-18 → 2026-12-13)",
+        "reason": "potentiel mesuré 89,4% ≥ requis 11,4% (coûts 0,6 + contrefactuel 5,0 + prime 5,8) · MVRV 0,90 → médiane historique 1,71 (Q1 1,28, 5994 jours, 2010-07-18 → 2026-12-14)",
         "display": {
-          "band_30d": "38 105–58 572 $",
-          "band_365d": "22 321–99 991 $",
-          "implied": "85 694 $ (+81,4 %)",
-          "required_price": "52 610 $",
-          "pot_req": "+81,4 % / 11,4 %",
-          "potential": "+81,4 %",
-          "potential_conservative": "+36,3 %",
+          "band_30d": "35 631–54 746 $",
+          "band_365d": "20 882–93 412 $",
+          "implied": "83 668 $ (+89,4 %)",
+          "required_price": "49 183 $",
+          "pot_req": "+89,4 % / 11,4 %",
+          "potential": "+89,4 %",
+          "potential_conservative": "+42,3 %",
           "required": "11,4 %",
           "costs": "0,6 %",
           "benchmark": "5 %",
           "premium": "5,8 %",
           "size": "15–20 %",
-          "size_usd": "311–414 $",
-          "weight": "41,3 %",
-          "effective_weight": "29,9 %",
-          "row_note": "⚙ moteur · potentiel +81,4 % ≥ requis 11,4 % · MVRV 0,94 → médiane historique 1,71 (Q1 1,28, 5993 jours, 2010-07-18 → 2026-12-13)"
+          "size_usd": "292–389 $",
+          "weight": "41,1 %",
+          "effective_weight": "29,4 %",
+          "row_note": "⚙ moteur · potentiel +89,4 % ≥ requis 11,4 % · MVRV 0,90 → médiane historique 1,71 (Q1 1,28, 5994 jours, 2010-07-18 → 2026-12-14)"
         },
         "coverage_missing": [
           "sentiment"
@@ -571,9 +567,9 @@
             15.0,
             20.0
           ],
-          "weight_pct": 41.33,
-          "beta_portfolio": 0.7235,
-          "effective_weight_pct": 29.91
+          "weight_pct": 41.1,
+          "beta_portfolio": 0.7148,
+          "effective_weight_pct": 29.38
         },
         "required": {
           "required_pct": 11.36,
@@ -606,12 +602,12 @@
             "volatility": {
               "value": 0.644,
               "measured": true,
-              "basis": "σ 3,06%/j vs médiane 4,76%/j"
+              "basis": "σ 3,06%/j vs médiane 4,75%/j"
             },
             "liquidity": {
               "value": 0.8,
               "measured": true,
-              "basis": "volume 24 h 18 022,5 M$ vs médiane 10,4 M$"
+              "basis": "volume 24 h 31 660,0 M$ vs médiane 11,7 M$"
             },
             "dilution": {
               "value": 0.881,
@@ -621,7 +617,7 @@
             "coverage": {
               "value": 0.8,
               "measured": true,
-              "basis": "couverture 83% vs médiane 33%"
+              "basis": "couverture 83% vs médiane 42%"
             }
           },
           "multiplier_clamped": true,
@@ -631,29 +627,29 @@
         },
         "potential": {
           "available": true,
-          "potential_pct": 81.39,
-          "potential_conservative_pct": 36.29,
+          "potential_pct": 89.44,
+          "potential_conservative_pct": 42.33,
           "anchor": "mvrv",
-          "anchor_value": 1.7051,
-          "anchor_conservative_value": 1.2811,
-          "basis": "MVRV 0,94 → médiane historique 1,71 (Q1 1,28, 5993 jours, 2010-07-18 → 2026-12-13)",
+          "anchor_value": 1.705,
+          "anchor_conservative_value": 1.281,
+          "basis": "MVRV 0,90 → médiane historique 1,71 (Q1 1,28, 5994 jours, 2010-07-18 → 2026-12-14)",
           "preuve": {
-            "valeur": 81.39,
+            "valeur": 89.44,
             "classe": "B",
             "classe_libelle": "calcul déterministe",
             "source": "Coin Metrics (MVRV) + historique",
-            "calcul": "médiane historique 1,71 / MVRV 0,94 − 1",
+            "calcul": "médiane historique 1,71 / MVRV 0,90 − 1",
             "reserves": [
               "l'ancre est MESURÉE (médiane de la distribution observée) ; qu'elle soit rejointe en 12 mois est la prémisse du moteur, non démontrable"
             ]
           }
         },
         "preuve": {
-          "valeur": 81.39,
+          "valeur": 89.44,
           "classe": "B",
           "classe_libelle": "calcul déterministe",
           "source": "Coin Metrics (MVRV) + historique",
-          "calcul": "médiane historique 1,71 / MVRV 0,94 − 1",
+          "calcul": "médiane historique 1,71 / MVRV 0,90 − 1",
           "reserves": [
             "l'ancre est MESURÉE (médiane de la distribution observée) ; qu'elle soit rejointe en 12 mois est la prémisse du moteur, non démontrable"
           ]
@@ -667,28 +663,28 @@
           ],
           "band_label": "exceptionnelle",
           "kind": "core",
-          "usd": 311.0,
+          "usd": 292.0,
           "usd_band": [
-            311.0,
-            414.0
+            292.0,
+            389.0
           ],
           "basis": "le potentiel tient aussi à l'ancre prudente (premier quartile)"
         },
-        "excess_pct": 70.03,
-        "potential_effective_pct": 81.39,
-        "potential_conservative_effective_pct": 36.29,
-        "reason": "potentiel mesuré 81,4% ≥ requis 11,4% (coûts 0,6 + contrefactuel 5,0 + prime 5,8) · MVRV 0,94 → médiane historique 1,71 (Q1 1,28, 5993 jours, 2010-07-18 → 2026-12-13)"
+        "excess_pct": 78.08,
+        "potential_effective_pct": 89.44,
+        "potential_conservative_effective_pct": 42.33,
+        "reason": "potentiel mesuré 89,4% ≥ requis 11,4% (coûts 0,6 + contrefactuel 5,0 + prime 5,8) · MVRV 0,90 → médiane historique 1,71 (Q1 1,28, 5994 jours, 2010-07-18 → 2026-12-14)"
       },
-      "v33_reason": "potentiel mesuré 81,4% ≥ requis 11,4% (coûts 0,6 + contrefactuel 5,0 + prime 5,8) · MVRV 0,94 → médiane historique 1,71 (Q1 1,28, 5993 jours, 2010-07-18 → 2026-12-13)",
-      "current_price": 47243.0,
+      "v33_reason": "potentiel mesuré 89,4% ≥ requis 11,4% (coûts 0,6 + contrefactuel 5,0 + prime 5,8) · MVRV 0,90 → médiane historique 1,71 (Q1 1,28, 5994 jours, 2010-07-18 → 2026-12-14)",
+      "current_price": 44166.0,
       "priority": "action",
       "_expand": true,
       "conviction_delta": {
-        "score": 13.0,
-        "prev_score": 18.0,
-        "prev_date": "2026-12-07",
-        "delta": -5.0,
-        "driver": "short_term −2.0"
+        "score": 14.0,
+        "prev_score": 15.0,
+        "prev_date": "2026-12-08",
+        "delta": -1.0,
+        "driver": "structure technique −2.0"
       }
     },
     {
@@ -699,47 +695,47 @@
       "action_type": "bullish",
       "thesis_type": "conviction",
       "reliability": "partielle",
-      "observation": "Ethereum se négocie à 1 478,40 $, en repli de 0,8% sur 24h, au-dessus de son support immédiat à 1 333 $. Pari de conviction fondamental long terme (12 mois).",
-      "sources_timestamps": "CoinGecko 07h36 · Coin Metrics 13/12 · OKX 07h36",
+      "observation": "ETH subit une baisse de 7,61% sur 24h pour s'établir à 1 367,10 $, testant le support intermédiaire à 1 333 $. Son MVRV de 0,74 traduit une sous-évaluation marquée.",
+      "sources_timestamps": "CoinGecko 07h39 · Coin Metrics 14/12 · OKX 07h39",
       "reasoning_signals": [
-        "1. MVRV à 0,78 en zone de sous-évaluation profonde, nettement sous sa médiane historique de 1,20.",
-        "2. Position actuelle à 52% sous le PRU (3 092,84 $), facilitant l'optimisation du prix de revient.",
-        "3. Structure de marché quotidienne haussière (sommets et creux plus hauts) préservée malgré la correction.",
-        "4. Biais dérivés modérément haussier avec un Put/Call ratio à 0,59 dénotant un intérêt pour les Calls."
+        "Fondamental LT : MVRV à 0,74 (zone de capitulation) indiquant un niveau d'évaluation historiquement propice aux rebonds majeurs (CoinMetrics).",
+        "Positioning : Prix spot de 1 367,10 $ sous le PRU du portefeuille (3 092,84 $), soit une décote de -55,8%.",
+        "Technique D1 : RSI daily à 30,1 en survente et proximité immédiate du support chartiste à 1 333 $ (+8,57% de marge) (TradingView).",
+        "Dérivés : Put/Call ratio à 0,58 témoignant d'un maintien de l'appétit pour les calls malgré la correction spot (Deribit)."
       ],
-      "self_critique": "Tendances des adresses actives en baisse de −34,3% sur 7j et max pain options à 1 440 $ orientant le cours légèrement vers le bas à court terme.",
-      "macro_coherence": "Thèse robuste sur le plan fondamental long terme bien que la liquidité monétaire globale reste contrainte par la Fed.",
-      "counter_thesis": "Une rupture du support des 1 333 $ en clôture quotidienne prolongerait la capitulation vers la bande basse de Bollinger à 1 229 $.",
+      "self_critique": "Le déclin des adresses actives (-11,9% sur 7j) et la baisse des frais de réseau pèsent sur l'élan d'adoption immédiat.",
+      "macro_coherence": "Pâtit des taux réels élevés à 2,79% qui compriment les multiples du secteur smart contracts.",
+      "counter_thesis": "Une cassure sous la bande basse de Bollinger à 1 229 $ en clôture journalière annulerait la structure de rebond.",
       "thesis_scoring": {
-        "score": 15,
+        "score": 14,
         "eligible": true,
         "threshold": 2,
         "thesis_type": "conviction",
         "signals": [
           {
-            "label": "MVRV 0,78 < 1 (sous-évaluation historique)",
+            "label": "MVRV 0,74 < 1 (sous-évaluation historique)",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "position sous PRU de 52% (opportunité de moyenner)",
+            "label": "position sous PRU de 56% (opportunité de moyenner)",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "drawdown 70% vs ATH sur conviction tier 0",
+            "label": "drawdown 72% vs ATH sur conviction tier 0",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "RSI hebdo 31 en survente structurelle",
+            "label": "RSI hebdo 29 en survente structurelle",
             "category": "technical_struct",
             "weight": 2
           },
           {
-            "label": "structure de marché haussière (HH/HL)",
-            "category": "technical_struct",
-            "weight": 2
+            "label": "mouvement 24h de -8%",
+            "category": "short_term",
+            "weight": 1
           },
           {
             "label": "news récente sur l'actif",
@@ -782,24 +778,24 @@
         }
       },
       "action_plan": {
-        "entry": 1478.4,
+        "entry": 1367.1,
         "position_size_pct": 15.0,
-        "position_size_usd": 311,
+        "position_size_usd": 292,
         "sizing_note": "bande exceptionnelle cœur 15–20 %"
       },
       "engine_view": {
         "asset": "ETH",
-        "price": 1478.4,
-        "potential_pct": 53.72,
-        "potential_conservative_pct": 23.26,
-        "required_pct": 14.63,
+        "price": 1367.1,
+        "potential_pct": 62.01,
+        "potential_conservative_pct": 29.91,
+        "required_pct": 14.59,
         "required_class": "D",
         "costs_pct": 0.6,
         "benchmark_pct": 5.0,
-        "risk_premium_pct": 9.03,
-        "multiplier": 0.627,
+        "risk_premium_pct": 8.99,
+        "multiplier": 0.624,
         "anchor": "mvrv",
-        "basis": "MVRV 0,78 → médiane historique 1,20 (Q1 0,96, 4146 jours, 2015-08-08 → 2026-12-13)",
+        "basis": "MVRV 0,74 → médiane historique 1,20 (Q1 0,96, 4147 jours, 2015-08-08 → 2026-12-14)",
         "evidence_class": "B",
         "size_pct": 15.0,
         "size_band": [
@@ -808,59 +804,59 @@
         ],
         "size_band_label": "exceptionnelle",
         "size_tier": "core",
-        "size_usd": 311.0,
+        "size_usd": 292.0,
         "size_usd_band": [
-          311.0,
-          414.0
+          292.0,
+          389.0
         ],
         "size_basis": "le potentiel tient aussi à l'ancre prudente (premier quartile)",
         "coverage_pct": 83,
-        "weight_pct": 21.44,
-        "effective_weight_pct": 18.86,
-        "beta_portfolio": 0.8794,
-        "implied_price": 2272.59648,
-        "required_price": 1694.6899200000003,
+        "weight_pct": 21.09,
+        "effective_weight_pct": 18.43,
+        "beta_portfolio": 0.874,
+        "implied_price": 2214.8387099999995,
+        "required_price": 1566.5598899999998,
         "forecast_30d": {
           "horizon_days": 30,
-          "p10": 1188.5855896578062,
-          "p50": 1478.4,
-          "p90": 1838.880244736312,
-          "p10_pct": -19.6,
-          "p90_pct": 24.4,
-          "sigma_h_pct": 17.0,
+          "p10": 1100.6867159771703,
+          "p50": 1367.1,
+          "p90": 1697.996698670764,
+          "p10_pct": -19.5,
+          "p90_pct": 24.2,
+          "sigma_h_pct": 16.9,
           "hypothese": "dérive nulle (aucun alpha estimable), rendements log-normaux à la volatilité quotidienne mesurée"
         },
         "forecast_365d": {
           "horizon_days": 365,
-          "p10": 690.64801114518,
-          "p50": 1478.4,
-          "p90": 3164.6606154354868,
-          "p10_pct": -53.3,
-          "p90_pct": 114.1,
-          "sigma_h_pct": 59.4,
+          "p10": 641.8668036434453,
+          "p50": 1367.1,
+          "p90": 2911.760507618028,
+          "p10_pct": -53.0,
+          "p90_pct": 113.0,
+          "sigma_h_pct": 59.0,
           "hypothese": "dérive nulle (aucun alpha estimable), rendements log-normaux à la volatilité quotidienne mesurée"
         },
         "horizon_days": 365.0,
         "funding_case": "A",
         "sell_asset": null,
-        "reason": "potentiel mesuré 53,7% ≥ requis 14,6% (coûts 0,6 + contrefactuel 5,0 + prime 9,0) · MVRV 0,78 → médiane historique 1,20 (Q1 0,96, 4146 jours, 2015-08-08 → 2026-12-13)",
+        "reason": "potentiel mesuré 62,0% ≥ requis 14,6% (coûts 0,6 + contrefactuel 5,0 + prime 9,0) · MVRV 0,74 → médiane historique 1,20 (Q1 0,96, 4147 jours, 2015-08-08 → 2026-12-14)",
         "display": {
-          "band_30d": "1 189–1 839 $",
-          "band_365d": "690,65–3 165 $",
-          "implied": "2 273 $ (+53,7 %)",
-          "required_price": "1 695 $",
-          "pot_req": "+53,7 % / 14,6 %",
-          "potential": "+53,7 %",
-          "potential_conservative": "+23,3 %",
+          "band_30d": "1 101–1 698 $",
+          "band_365d": "641,87–2 912 $",
+          "implied": "2 215 $ (+62 %)",
+          "required_price": "1 567 $",
+          "pot_req": "+62 % / 14,6 %",
+          "potential": "+62 %",
+          "potential_conservative": "+29,9 %",
           "required": "14,6 %",
           "costs": "0,6 %",
           "benchmark": "5 %",
           "premium": "9 %",
           "size": "15–20 %",
-          "size_usd": "311–414 $",
-          "weight": "21,4 %",
-          "effective_weight": "18,9 %",
-          "row_note": "⚙ moteur · potentiel +53,7 % ≥ requis 14,6 % · MVRV 0,78 → médiane historique 1,20 (Q1 0,96, 4146 jours, 2015-08-08 → 2026-12-13)"
+          "size_usd": "292–389 $",
+          "weight": "21,1 %",
+          "effective_weight": "18,4 %",
+          "row_note": "⚙ moteur · potentiel +62 % ≥ requis 14,6 % · MVRV 0,74 → médiane historique 1,20 (Q1 0,96, 4147 jours, 2015-08-08 → 2026-12-14)"
         },
         "coverage_missing": [
           "sentiment"
@@ -888,12 +884,12 @@
             15.0,
             20.0
           ],
-          "weight_pct": 21.44,
-          "beta_portfolio": 0.8794,
-          "effective_weight_pct": 18.86
+          "weight_pct": 21.09,
+          "beta_portfolio": 0.874,
+          "effective_weight_pct": 18.43
         },
         "required": {
-          "required_pct": 14.63,
+          "required_pct": 14.59,
           "reference_floor_pct": null,
           "components": {
             "costs_pct": 0.6,
@@ -901,13 +897,13 @@
             "costs_legs": 1,
             "benchmark_pct": 5.0,
             "benchmark_basis": "trésorerie 5,0%/an sur 365 j",
-            "risk_premium_pct": 9.03,
+            "risk_premium_pct": 8.99,
             "risk_premium_reference_pct": 14.4,
             "required_return_reference_pct": 20.0,
             "differential": false
           },
           "preuve": {
-            "valeur": 14.63,
+            "valeur": 14.59,
             "classe": "D",
             "classe_libelle": "scénario / hypothèse",
             "source": "configuration + mesures de l'univers",
@@ -918,17 +914,17 @@
             ]
           },
           "costs_measured": false,
-          "multiplier": 0.627,
+          "multiplier": 0.624,
           "multiplier_detail": {
             "volatility": {
-              "value": 0.654,
+              "value": 0.65,
               "measured": true,
-              "basis": "σ 3,11%/j vs médiane 4,76%/j"
+              "basis": "σ 3,09%/j vs médiane 4,75%/j"
             },
             "liquidity": {
               "value": 0.8,
               "measured": true,
-              "basis": "volume 24 h 7 429,3 M$ vs médiane 10,4 M$"
+              "basis": "volume 24 h 9 855,9 M$ vs médiane 11,7 M$"
             },
             "dilution": {
               "value": 1.5,
@@ -938,7 +934,7 @@
             "coverage": {
               "value": 0.8,
               "measured": true,
-              "basis": "couverture 83% vs médiane 33%"
+              "basis": "couverture 83% vs médiane 42%"
             }
           },
           "multiplier_clamped": false,
@@ -948,29 +944,29 @@
         },
         "potential": {
           "available": true,
-          "potential_pct": 53.72,
-          "potential_conservative_pct": 23.26,
+          "potential_pct": 62.01,
+          "potential_conservative_pct": 29.91,
           "anchor": "mvrv",
-          "anchor_value": 1.199,
-          "anchor_conservative_value": 0.9614,
-          "basis": "MVRV 0,78 → médiane historique 1,20 (Q1 0,96, 4146 jours, 2015-08-08 → 2026-12-13)",
+          "anchor_value": 1.1989,
+          "anchor_conservative_value": 0.9613,
+          "basis": "MVRV 0,74 → médiane historique 1,20 (Q1 0,96, 4147 jours, 2015-08-08 → 2026-12-14)",
           "preuve": {
-            "valeur": 53.72,
+            "valeur": 62.01,
             "classe": "B",
             "classe_libelle": "calcul déterministe",
             "source": "Coin Metrics (MVRV) + historique",
-            "calcul": "médiane historique 1,20 / MVRV 0,78 − 1",
+            "calcul": "médiane historique 1,20 / MVRV 0,74 − 1",
             "reserves": [
               "l'ancre est MESURÉE (médiane de la distribution observée) ; qu'elle soit rejointe en 12 mois est la prémisse du moteur, non démontrable"
             ]
           }
         },
         "preuve": {
-          "valeur": 53.72,
+          "valeur": 62.01,
           "classe": "B",
           "classe_libelle": "calcul déterministe",
           "source": "Coin Metrics (MVRV) + historique",
-          "calcul": "médiane historique 1,20 / MVRV 0,78 − 1",
+          "calcul": "médiane historique 1,20 / MVRV 0,74 − 1",
           "reserves": [
             "l'ancre est MESURÉE (médiane de la distribution observée) ; qu'elle soit rejointe en 12 mois est la prémisse du moteur, non démontrable"
           ]
@@ -984,76 +980,90 @@
           ],
           "band_label": "exceptionnelle",
           "kind": "core",
-          "usd": 311.0,
+          "usd": 292.0,
           "usd_band": [
-            311.0,
-            414.0
+            292.0,
+            389.0
           ],
           "basis": "le potentiel tient aussi à l'ancre prudente (premier quartile)"
         },
-        "excess_pct": 39.09,
-        "potential_effective_pct": 53.72,
-        "potential_conservative_effective_pct": 23.26,
-        "reason": "potentiel mesuré 53,7% ≥ requis 14,6% (coûts 0,6 + contrefactuel 5,0 + prime 9,0) · MVRV 0,78 → médiane historique 1,20 (Q1 0,96, 4146 jours, 2015-08-08 → 2026-12-13)"
+        "excess_pct": 47.42,
+        "potential_effective_pct": 62.01,
+        "potential_conservative_effective_pct": 29.91,
+        "reason": "potentiel mesuré 62,0% ≥ requis 14,6% (coûts 0,6 + contrefactuel 5,0 + prime 9,0) · MVRV 0,74 → médiane historique 1,20 (Q1 0,96, 4147 jours, 2015-08-08 → 2026-12-14)"
       },
-      "v33_reason": "potentiel mesuré 53,7% ≥ requis 14,6% (coûts 0,6 + contrefactuel 5,0 + prime 9,0) · MVRV 0,78 → médiane historique 1,20 (Q1 0,96, 4146 jours, 2015-08-08 → 2026-12-13)",
-      "current_price": 1478.4,
+      "v33_reason": "potentiel mesuré 62,0% ≥ requis 14,6% (coûts 0,6 + contrefactuel 5,0 + prime 9,0) · MVRV 0,74 → médiane historique 1,20 (Q1 0,96, 4147 jours, 2015-08-08 → 2026-12-14)",
+      "current_price": 1367.1,
       "priority": "action",
       "_expand": true,
       "conviction_delta": {
-        "score": 15.0,
-        "prev_score": 17.0,
-        "prev_date": "2026-12-07",
-        "delta": -2.0,
-        "driver": "short_term −2.0"
+        "score": 14.0,
+        "prev_score": 18.0,
+        "prev_date": "2026-12-08",
+        "delta": -4.0,
+        "driver": "décote LT (PRU/drawdown) −3.0"
       }
     },
     {
       "asset": "TAO",
       "name": "Bittensor",
       "tier_label": "Tier 1 · large cap",
-      "price_line": "$148.64 · position $237.82 · -1.1% / 24h",
+      "price_line": "143,41 $ · position 229,46 $ · -3,58% / 24h",
       "action": "SURVEILLER",
       "action_type": "neutral",
       "thesis_type": "conviction",
       "confidence": 75,
       "reliability": "partielle",
-      "signals_summary": "score 7 · seuil 4 · 2 familles convergentes",
-      "observation": "TAO s'établit à 148,64 $, en baisse de 1,1% sur 24h, à proximité immédiate de son support à 135,99 $. Actif de conviction AI à maintenir sous surveillance sans geste précipité.",
-      "sources_timestamps": "CoinGecko 07h36 · OKX 07h36",
+      "signals_summary": "Score 11 · seuil 4 · 4 familles convergentes (funding -15,7%/an, RSI 29)",
+      "observation": "TAO résiste mieux que la moyenne du marché (-3,58% vs -6,6% BTC) et présente un funding négatif extrême à -15,69%/an, signalant un risque de squeeze des vendeurs.",
+      "sources_timestamps": "CoinGecko 07h39 · OKX 07h39",
       "reasoning_signals": [
-        "1. Drawdown de 80,4% par rapport à l'ATH de 757,60 $, situant le cours sur un niveau de prix historiquement comprimé.",
-        "2. Cours à 34% sous le PRU (223,83 $) nécessitant une confirmation de rebond technique avant toute intervention.",
-        "3. Sentiment de marché au niveau extrême (F&G 6) incitant à la neutralité tactique."
+        "Dérivés : Funding fortement négatif (-15,69%/an sur OKX) traduisant un excès de positions short spéculatives.",
+        "Technique D1 : RSI daily à 29,3 en survente et maintien au-dessus du support clé des 135,99 $ (TradingView).",
+        "Positioning : Prix spot sous le PRU de 223,83 $ (-35,9%) avec un drawdown de 81% par rapport à l'ATH."
       ],
       "historical_pattern": {
         "verified": true,
-        "narrative": "Sur 95j d'historique, 15 occurrences comparables montrent un rendement moyen de -1,8% à 7 jours (win rate 33%). Échantillon insuffisant pour dégager un biais statistique.",
-        "occurrences_count": 15,
-        "avg_move_pct": -1.8,
-        "max_drawdown_pct": -20.0,
-        "win_rate": 33.0,
-        "data_source": "OHLC 95j"
+        "narrative": "Configuration similaire observée 10 fois sur l'historique récent avec un rendement moyen de -0,5% à 7 jours.",
+        "occurrences_count": 10,
+        "avg_move_pct": -0.5,
+        "win_rate": 40.0,
+        "data_source": "OHLC 90j"
       },
-      "self_critique": "Analyse partielle due à l'absence de métriques on-chain directes et émission future restante importante (+79%) générant une pression structurelle.",
-      "macro_coherence": "Très exposé à l'aversion au risque sur les secteurs technologiques dans un contexte de taux obligataires fermes.",
-      "counter_thesis": "Une cassure baissière du support à 135,99 $ ouvrirait un risque de décrochage vers la bande basse de Bollinger à 120,07 $.",
-      "watch_trigger": "Attendre un franchissement confirmé de la résistance de Fibonacci à 178,20 $ ou un test validé du support à 135,99 $.",
+      "self_critique": "Dilution potentielle liée aux 79% d'émission restante et tensions narratives sur la centralisation du réseau.",
+      "macro_coherence": "Sensible au sentiment du secteur tech IA mondial (NVIDIA -3,07%).",
+      "counter_thesis": "La rupture du support à 135,99 $ ouvrirait un risque d'extension baissière vers la bande basse de Bollinger à 120,07 $.",
+      "watch_trigger": "Stabilisation du prix au-dessus du support de 135,99 $ avec remontée du funding rate vers la neutralité.",
       "thesis_scoring": {
-        "score": 7,
+        "score": 11,
         "eligible": true,
         "threshold": 4,
         "thesis_type": "conviction",
         "signals": [
           {
-            "label": "position sous PRU de 34% (opportunité de moyenner)",
+            "label": "position sous PRU de 36% (opportunité de moyenner)",
             "category": "fundamental_lt",
             "weight": 3
           },
           {
-            "label": "drawdown 80% vs ATH sur conviction tier 1",
+            "label": "drawdown 81% vs ATH sur conviction tier 1",
             "category": "fundamental_lt",
             "weight": 3
+          },
+          {
+            "label": "RSI hebdo 35 en survente structurelle",
+            "category": "technical_struct",
+            "weight": 2
+          },
+          {
+            "label": "news récente sur l'actif",
+            "category": "short_term",
+            "weight": 1
+          },
+          {
+            "label": "funding négatif extrême (capitulation des leveragés, fond probable)",
+            "category": "sentiment",
+            "weight": 1
           },
           {
             "label": "Fear & Greed < 20 + position sous PRU (setup d'accumulation)",
@@ -1061,8 +1071,8 @@
             "weight": 1
           }
         ],
-        "dimensions_count": 2,
-        "families_count": 2,
+        "dimensions_count": 4,
+        "families_count": 4,
         "convergent": true,
         "strong_fundamental_cluster": true,
         "fundamental_weight": 6,
@@ -1093,541 +1103,470 @@
       },
       "priority": "watch",
       "_expand": false,
-      "current_price": 148.64,
+      "current_price": 143.41,
       "conviction_delta": {
-        "score": 7.0,
-        "prev_score": 10.0,
-        "prev_date": "2026-12-07",
-        "delta": -3.0,
-        "driver": "structure technique −2.0"
+        "score": 11.0,
+        "prev_score": 9.0,
+        "prev_date": "2026-12-08",
+        "delta": 2.0,
+        "driver": "short_term +1.0"
+      }
+    },
+    {
+      "asset": "LINK",
+      "name": "Chainlink",
+      "tier_label": "Tier 1 · large cap",
+      "price_line": "6,81 $ · position 54,41 $ · -6,63% / 24h",
+      "action": "SURVEILLER",
+      "action_type": "neutral",
+      "thesis_type": "conviction",
+      "confidence": 75,
+      "reliability": "partielle",
+      "signals_summary": "Score 9 · seuil 4 · 3 familles convergentes (proche support -2,3%, sous PRU 41%)",
+      "observation": "LINK s'établit à 6,81 $, à proximité immédiate de son support pivot à 6,96 $ (+2,34% de distance). Sa TVL maintenue à 1,57 Md$ confirme son utilité d'infrastructure.",
+      "sources_timestamps": "CoinGecko 07h39 · OKX 07h39",
+      "reasoning_signals": [
+        "Technique D1 : Test de la zone de support à 6,96 $ avec bande basse de Bollinger à 6,28 $ (TradingView).",
+        "Fondamental : TVL stable à 1,57 Md$ et activité de développement constante (100 commits sur 30j) (DeFiLlama / GitHub).",
+        "Positioning : Prix sous PRU de 40,7% (11,49 $) et recul de 87% vs ATH."
+      ],
+      "historical_pattern": {
+        "verified": true,
+        "narrative": "Configuration chartiste identifiée 3 fois sur l'historique récent avec un mouvement moyen de +1,6% à 7 jours.",
+        "occurrences_count": 3,
+        "avg_move_pct": 1.6,
+        "win_rate": 33.0,
+        "data_source": "OHLC 90j"
+      },
+      "self_critique": "Activité du token modérée dans un environnement dominé par la liquidité macro restrictive.",
+      "macro_coherence": "Souffre de la contraction générale des flux sur les infrastructures DeFi.",
+      "counter_thesis": "Une cassure sous 6,28 $ (bande basse Bollinger) invaliderait le plan de rebond sur le support majeur.",
+      "watch_trigger": "Rebond confirmé sur le support des 6,96 $ couplé à un retour du volume acheteur.",
+      "thesis_scoring": {
+        "score": 9,
+        "eligible": true,
+        "threshold": 4,
+        "thesis_type": "conviction",
+        "signals": [
+          {
+            "label": "position sous PRU de 41% (opportunité de moyenner)",
+            "category": "fundamental_lt",
+            "weight": 3
+          },
+          {
+            "label": "drawdown 87% vs ATH sur conviction tier 1",
+            "category": "fundamental_lt",
+            "weight": 3
+          },
+          {
+            "label": "mouvement 24h de -7%",
+            "category": "short_term",
+            "weight": 1
+          },
+          {
+            "label": "news récente sur l'actif",
+            "category": "short_term",
+            "weight": 1
+          },
+          {
+            "label": "Fear & Greed < 20 + position sous PRU (setup d'accumulation)",
+            "category": "sentiment",
+            "weight": 1
+          }
+        ],
+        "dimensions_count": 3,
+        "families_count": 3,
+        "convergent": true,
+        "strong_fundamental_cluster": true,
+        "fundamental_weight": 6,
+        "completeness": {
+          "pct": 67,
+          "available_count": 4,
+          "total": 6,
+          "available": {
+            "technique": true,
+            "on-chain": false,
+            "fondamental": true,
+            "dérivés": true,
+            "sentiment": false,
+            "structure de prix": true
+          },
+          "missing": [
+            "on-chain",
+            "sentiment"
+          ]
+        },
+        "confidence_bounds": {
+          "floor": 75,
+          "cap": 75,
+          "completeness_pct": 67,
+          "completeness_cap": 75,
+          "hard_cap_note": "Confiance > 80% autorisée uniquement avec ≥ 5 dimensions convergentes ; plafond abaissé si l'analyse est incomplète (peu de dimensions disponibles)."
+        }
+      },
+      "priority": "watch",
+      "_expand": false,
+      "current_price": 6.81,
+      "conviction_delta": {
+        "score": 9.0,
+        "prev_score": 7.0,
+        "prev_date": "2026-12-08",
+        "delta": 2.0,
+        "driver": "short_term +2.0"
       }
     }
   ],
-  "no_thesis_assets": [
-    {
-      "asset": "LINK",
-      "real_confidence_pct": 74,
-      "cap_pct": 75,
-      "why": "Données on-chain directes indisponibles et résistance technique proche à 10,29 $.",
-      "watch_level": "Franchissement de la zone des 10,29 $ ou test confirmé du support à 6,96 $."
-    },
-    {
-      "asset": "INJ",
-      "real_confidence_pct": 74,
-      "cap_pct": 75,
-      "why": "Funding très négatif (-29,3%/an) dénotant un excès de shorts sans signal de retournement.",
-      "watch_level": "Rebond au-dessus de 5,52 $ ou normalisation des taux de financement."
-    },
-    {
-      "asset": "JASMY",
-      "real_confidence_pct": 65,
-      "cap_pct": 65,
-      "why": "Données dérivés absentes et absence de momentum sur le secteur IoT.",
-      "watch_level": "Passage au-dessus de 0,00309 $."
-    },
-    {
-      "asset": "RSR",
-      "real_confidence_pct": 70,
-      "cap_pct": 75,
-      "why": "Ratio P/S élevé (223) et pression d'émission restante (+60%).",
-      "watch_level": "Passage de la médiane de Bollinger à 0,00149 $."
-    },
-    {
-      "asset": "CKB",
-      "real_confidence_pct": 65,
-      "cap_pct": 65,
-      "why": "Volatilité journalière élevée sans confirmation dérivés.",
-      "watch_level": "Maintien au-dessus de 0,00128 $."
-    },
-    {
-      "asset": "1000SATS",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Microcap très illiquide et données de marché fragmentées.",
-      "watch_level": "Clôture au-dessus de 0,000007 $."
-    },
-    {
-      "asset": "RENDER",
-      "real_confidence_pct": 70,
-      "cap_pct": 75,
-      "why": "Absence de catalyseur propre et corrélation élevée avec TAO.",
-      "watch_level": "Cassure confirmée du niveau des 1,23 $."
-    },
-    {
-      "asset": "ANKR",
-      "real_confidence_pct": 65,
-      "cap_pct": 65,
-      "why": "Volume modéré et activité dev GitHub stagnante.",
-      "watch_level": "Passage au-dessus de 0,00296 $."
-    },
-    {
-      "asset": "CFX",
-      "real_confidence_pct": 65,
-      "cap_pct": 65,
-      "why": "Poussée 24h (+8,7%) venant buter sous les résistances clés.",
-      "watch_level": "Franchissement de la résistance à 0,0333 $."
-    },
-    {
-      "asset": "STX",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Couverture de données restreinte et momentum faible.",
-      "watch_level": "Rebond au-dessus de 0,233 $."
-    },
-    {
-      "asset": "XRP",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Volume élevé mais blocage technique sous la médiane Bollinger.",
-      "watch_level": "Maintien du support à 0,711 $."
-    },
-    {
-      "asset": "HBAR",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Secteur L1 orienté à la baisse et manque de suivi acheteur.",
-      "watch_level": "Franchissement de 0,059 $."
-    },
-    {
-      "asset": "FET",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Sous-performance relative à 30 jours (-11% vs BTC).",
-      "watch_level": "Rebond au-dessus de 0,119 $."
-    },
-    {
-      "asset": "ATOM",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Tendance baissière continue sans catalyseur identifié.",
-      "watch_level": "Test du support à 0,929 $."
-    },
-    {
-      "asset": "ACH",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Couverture des données faible (17%).",
-      "watch_level": "Passage au-dessus de 0,00354 $."
-    },
-    {
-      "asset": "IMX",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Dilution future importante (FDV/MC 2,2x).",
-      "watch_level": "Test du support à 0,068 $."
-    },
-    {
-      "asset": "ADA",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Structure D1 baissière et absence d'impulsion.",
-      "watch_level": "Rebond au-dessus de 0,149 $."
-    },
-    {
-      "asset": "AR",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Faiblesse relative sur 30 jours (-5% vs BTC).",
-      "watch_level": "Passage au-dessus de 2,43 $."
-    },
-    {
-      "asset": "NOT",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Position satellite illiquide.",
-      "watch_level": "Rebond au-dessus de 0,000268 $."
-    },
-    {
-      "asset": "AXL",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Manque de volume et de métriques on-chain.",
-      "watch_level": "Franchissement de 0,029 $."
-    },
-    {
-      "asset": "W",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Drawdown de 99,6% vs ATH sans signal de creux.",
-      "watch_level": "Rebond au-dessus de 0,0117 $."
-    },
-    {
-      "asset": "GRT",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "P/S très élevé et activité dev en repli.",
-      "watch_level": "Passage au-dessus de 0,0176 $."
-    },
-    {
-      "asset": "ARB",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Pression d'émission et faible momentum L2.",
-      "watch_level": "Rebond au-dessus de 0,125 $."
-    },
-    {
-      "asset": "ZK",
-      "real_confidence_pct": 60,
-      "cap_pct": 60,
-      "why": "Forte émission restante (+85%).",
-      "watch_level": "Franchissement de 0,00759 $."
-    }
-  ],
+  "thesis_empty_reason": "",
   "macro_impact": {
-    "intro": "Le portefeuille subit de plein fouet le régime risk-off, alimenté par le maintien du DXY à 105,53 et des rendements obligataires US fermes (10Y à 4,883%).",
+    "intro": "La fermeté du DXY à 106 points et l'anticipation d'un resserrement monétaire persistant pèsent directement sur les multiples de valorisation du portefeuille.",
     "exposed_positions": [
       {
         "asset": "BTC",
-        "driver": "DXY à 105,53 et VIX à 23,25",
-        "effect": "Pression baissière modérée avec une meilleure tenue relative que les satellites."
+        "driver": "DXY à 106 points et hawkishness Fed",
+        "effect": "Pression baissière continue avec risque de test de la zone des 40 000 $-43 000 $"
       },
       {
         "asset": "ETH",
-        "driver": "Taux US 10Y à 4,883%",
-        "effect": "Restriction sur la liquidité globale, maintien sous pression près du support à 1 333 $."
-      },
-      {
-        "asset": "TAO",
-        "driver": "Sensibilité au secteur tech/AI et aversion au risque",
-        "effect": "Volatilité accrue et vulnérabilité en cas de rupture du support à 135,99 $."
+        "driver": "Taux réels US élevés à 2,79%",
+        "effect": "Compression des rendements et ralentissement de l'activité on-chain"
       }
     ],
-    "implication": "Le cœur du portefeuille (BTC, ETH) offre la meilleure résilience structurelle face au dollar stable, tandis que le pôle AI (TAO, RENDER, FET) demeure le plus exposé en cas de nouvelle tension obligataire."
+    "implication": "TAO et RENDER constituent le pôle le plus vulnérable à une poursuite du risk-off tech, tandis que BTC préserve une relative résistance par rapport aux petites capitalisations."
   },
   "all_positions_summary": [
     {
-      "asset": "BTC",
-      "tier": 0,
-      "change_24h": -2.53917,
-      "change_7d": -0.7113,
-      "change_30d": -29.325,
-      "price": 47243,
-      "volume_24h": 18022488739,
-      "comment": "4 signaux, neutre (2↑/2↓)",
-      "action_active": "RENFORCER",
-      "status_short": "🟢 4 signaux"
-    },
-    {
       "asset": "ETH",
       "tier": 0,
-      "change_24h": -0.79695,
-      "change_7d": -0.0753,
-      "change_30d": -22.0594,
-      "price": 1478.4,
-      "volume_24h": 7429302783,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -70% sous ATH",
+      "change_24h": -7.60547,
+      "change_7d": -6.4286,
+      "change_30d": -24.6677,
+      "price": 1367.1,
+      "volume_24h": 9855866883,
+      "comment": "3 signaux, biais haussier (2↑/1↓) · -72% sous ATH",
       "action_active": "RENFORCER",
-      "status_short": "🟢 1 signaux"
+      "status_short": "🟢 3 signaux"
     },
     {
-      "asset": "CKB",
-      "tier": 1,
-      "change_24h": 3.41657,
-      "change_7d": -34.4819,
-      "change_30d": 37.3566,
-      "price": 0.00124488,
-      "volume_24h": 14265532,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -97% sous ATH",
-      "action_active": null,
-      "status_short": ""
+      "asset": "BTC",
+      "tier": 0,
+      "change_24h": -6.6329,
+      "change_7d": -8.0717,
+      "change_30d": -32.2726,
+      "price": 44166,
+      "volume_24h": 31660041539,
+      "comment": "3 signaux, biais haussier (2↑/1↓)",
+      "action_active": "RENFORCER",
+      "status_short": "🟢 3 signaux"
     },
     {
-      "asset": "INJ",
+      "asset": "RENDER",
       "tier": 1,
-      "change_24h": -1.84934,
-      "change_7d": -7.2829,
-      "change_30d": -40.0399,
-      "price": 4.82,
-      "volume_24h": 31652529,
-      "comment": "2 signaux, neutre (1↑/1↓) · -91% sous ATH",
+      "change_24h": -8.61453,
+      "change_7d": -10.9756,
+      "change_30d": -29.78,
+      "price": 0.9735,
+      "volume_24h": 27275703,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -93% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "RSR",
       "tier": 1,
-      "change_24h": -1.49463,
-      "change_7d": 0.453,
-      "change_30d": -29.3176,
-      "price": 0.0010203,
-      "volume_24h": 1874306,
+      "change_24h": -7.79425,
+      "change_7d": -6.2428,
+      "change_30d": -29.8929,
+      "price": 0.0009414,
+      "volume_24h": 2836565,
       "comment": "1 signaux, biais baissier (0↑/1↓) · -99% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "1000SATS",
+      "tier": 1,
+      "change_24h": -7.77984,
+      "change_7d": -8.4573,
+      "change_30d": -24.9185,
+      "price": 5.74e-06,
+      "volume_24h": 381699,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -99% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "ANKR",
+      "tier": 1,
+      "change_24h": -7.22543,
+      "change_7d": -10.2072,
+      "change_30d": -26.9781,
+      "price": 0.00238871,
+      "volume_24h": 2991570,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -99% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "JASMY",
+      "tier": 1,
+      "change_24h": -7.21568,
+      "change_7d": -9.7506,
+      "change_30d": -21.857,
+      "price": 0.00252601,
+      "volume_24h": 7624710,
+      "comment": "2 signaux, biais baissier (0↑/2↓) · -100% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "LINK",
+      "tier": 1,
+      "change_24h": -6.62954,
+      "change_7d": -9.3166,
+      "change_30d": -25.9898,
+      "price": 6.81,
+      "volume_24h": 192407427,
+      "comment": "2 signaux, neutre (1↑/1↓) · -87% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "CKB",
+      "tier": 1,
+      "change_24h": 3.75611,
+      "change_7d": -23.3376,
+      "change_30d": 51.2715,
+      "price": 0.00130095,
+      "volume_24h": 15337002,
+      "comment": "1 signaux, biais haussier (1↑/0↓) · -97% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "TAO",
       "tier": 1,
-      "change_24h": -1.14859,
-      "change_7d": -4.2626,
-      "change_30d": -28.9073,
-      "price": 148.64,
-      "volume_24h": 45206023,
-      "comment": "2 signaux, biais baissier (0↑/2↓) · -80% sous ATH",
+      "change_24h": -3.57741,
+      "change_7d": -7.7124,
+      "change_30d": -24.8119,
+      "price": 143.41,
+      "volume_24h": 146474922,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -81% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
-      "asset": "ANKR",
+      "asset": "INJ",
       "tier": 1,
-      "change_24h": -0.79306,
-      "change_7d": -1.2514,
-      "change_30d": -24.642,
-      "price": 0.00257447,
-      "volume_24h": 3189804,
-      "comment": "RAS · pas de signal notable · -99% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "JASMY",
-      "tier": 1,
-      "change_24h": 0.45049,
-      "change_7d": -5.1444,
-      "change_30d": -17.8329,
-      "price": 0.00272989,
-      "volume_24h": 4540693,
-      "comment": "1 signaux, biais baissier (0↑/1↓) · -100% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "LINK",
-      "tier": 1,
-      "change_24h": 0.38024,
-      "change_7d": -4.3095,
-      "change_30d": -24.3749,
-      "price": 7.28,
-      "volume_24h": 95017435,
-      "comment": "2 signaux, neutre (1↑/1↓) · -86% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "RENDER",
-      "tier": 1,
-      "change_24h": -0.10787,
-      "change_7d": -1.008,
-      "change_30d": -29.8884,
-      "price": 1.064,
-      "volume_24h": 16847770,
-      "comment": "RAS · pas de signal notable · -92% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "1000SATS",
-      "tier": 1,
-      "change_24h": 0.07552,
-      "change_7d": 2.1796,
-      "change_30d": -24.6652,
-      "price": 6.22e-06,
-      "volume_24h": 185377,
-      "comment": "1 signaux, biais baissier (0↑/1↓) · -99% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "CFX",
-      "tier": 2,
-      "change_24h": 8.74672,
-      "change_7d": 10.042,
-      "change_30d": -24.1241,
-      "price": 0.02946575,
-      "volume_24h": 21233412,
-      "comment": "2 signaux, biais haussier (2↑/0↓) · -98% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "ATOM",
-      "tier": 2,
-      "change_24h": -1.71765,
-      "change_7d": -8.1342,
-      "change_30d": -26.8416,
-      "price": 0.980362,
-      "volume_24h": 18446043,
-      "comment": "RAS · pas de signal notable · -98% sous ATH",
+      "change_24h": -2.06729,
+      "change_7d": -9.9701,
+      "change_30d": -33.4486,
+      "price": 4.72,
+      "volume_24h": 57961882,
+      "comment": "1 signaux, biais haussier (1↑/0↓) · -91% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "STX",
       "tier": 2,
-      "change_24h": -1.59239,
-      "change_7d": -5.0054,
-      "change_30d": -29.1461,
-      "price": 0.198854,
-      "volume_24h": 5054957,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -95% sous ATH",
+      "change_24h": -8.16146,
+      "change_7d": -15.0647,
+      "change_30d": -31.3565,
+      "price": 0.18265,
+      "volume_24h": 5842991,
+      "comment": "2 signaux, neutre (1↑/1↓) · -95% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "XRP",
       "tier": 2,
-      "change_24h": -1.0685,
-      "change_7d": 0.3627,
-      "change_30d": -21.1466,
-      "price": 0.782537,
-      "volume_24h": 728436409,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -79% sous ATH",
+      "change_24h": -6.10807,
+      "change_7d": -7.6674,
+      "change_30d": -23.4952,
+      "price": 0.735309,
+      "volume_24h": 1378865530,
+      "comment": "2 signaux, neutre (1↑/1↓) · -80% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "ACH",
       "tier": 2,
-      "change_24h": -0.96991,
-      "change_7d": -4.4583,
-      "change_30d": -26.451,
-      "price": 0.00296242,
-      "volume_24h": 2521789,
-      "comment": "RAS · pas de signal notable · -99% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "IMX",
-      "tier": 2,
-      "change_24h": 0.63612,
-      "change_7d": -7.871,
-      "change_30d": -31.7085,
-      "price": 0.070959,
-      "volume_24h": 3114915,
-      "comment": "RAS · pas de signal notable · -99% sous ATH",
+      "change_24h": -6.08,
+      "change_7d": -10.3992,
+      "change_30d": -26.4276,
+      "price": 0.00276966,
+      "volume_24h": 2140887,
+      "comment": "2 signaux, biais baissier (0↑/2↓) · -99% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "HBAR",
       "tier": 2,
-      "change_24h": 0.61698,
-      "change_7d": -3.5772,
-      "change_30d": -19.644,
-      "price": 0.04800008,
-      "volume_24h": 24636550,
+      "change_24h": -5.29266,
+      "change_7d": -7.3042,
+      "change_30d": -20.8554,
+      "price": 0.04548034,
+      "volume_24h": 32785063,
       "comment": "1 signaux, biais haussier (1↑/0↓) · -92% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "ATOM",
+      "tier": 2,
+      "change_24h": -5.21131,
+      "change_7d": -10.8852,
+      "change_30d": -27.641,
+      "price": 0.929862,
+      "volume_24h": 26030210,
+      "comment": "1 signaux, biais haussier (1↑/0↓) · -98% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "IMX",
+      "tier": 2,
+      "change_24h": -4.9668,
+      "change_7d": -10.8037,
+      "change_30d": -32.5617,
+      "price": 0.067438,
+      "volume_24h": 4153969,
+      "comment": "RAS · pas de signal notable · -99% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "CFX",
+      "tier": 2,
+      "change_24h": -4.1187,
+      "change_7d": 1.6167,
+      "change_30d": -17.9924,
+      "price": 0.02830195,
+      "volume_24h": 8148291,
+      "comment": "1 signaux, biais haussier (1↑/0↓) · -98% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "FET",
       "tier": 2,
-      "change_24h": 0.26816,
-      "change_7d": -7.3741,
-      "change_30d": -39.1827,
-      "price": 0.085587,
-      "volume_24h": 29146434,
+      "change_24h": -3.53675,
+      "change_7d": -9.2962,
+      "change_30d": -36.5973,
+      "price": 0.082669,
+      "volume_24h": 48066330,
       "comment": "RAS · pas de signal notable · -98% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "AXL",
-      "tier": 3,
-      "change_24h": 2.6426,
-      "change_7d": 3.1945,
-      "change_30d": -30.7659,
-      "price": 0.02484559,
-      "volume_24h": 3605280,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -99% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "GRT",
-      "tier": 3,
-      "change_24h": -2.57806,
-      "change_7d": -5.1908,
-      "change_30d": -19.4839,
-      "price": 0.01420623,
-      "volume_24h": 2995273,
-      "comment": "RAS · pas de signal notable · -99% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "ARB",
-      "tier": 3,
-      "change_24h": 2.19625,
-      "change_7d": -4.7037,
-      "change_30d": -26.969,
-      "price": 0.102567,
-      "volume_24h": 64513945,
-      "comment": "RAS · pas de signal notable · -96% sous ATH",
-      "action_active": null,
-      "status_short": ""
-    },
-    {
-      "asset": "NOT",
-      "tier": 3,
-      "change_24h": -1.29609,
-      "change_7d": 0.7825,
-      "change_30d": -28.1433,
-      "price": 0.00023429,
-      "volume_24h": 2401424,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -99% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "W",
       "tier": 3,
-      "change_24h": -1.22276,
-      "change_7d": -10.7656,
-      "change_30d": -26.2373,
-      "price": 0.00710491,
-      "volume_24h": 6598308,
+      "change_24h": -8.36554,
+      "change_7d": -12.8491,
+      "change_30d": -26.0736,
+      "price": 0.00650166,
+      "volume_24h": 6814077,
       "comment": "1 signaux, biais haussier (1↑/0↓) · -100% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
-      "asset": "AR",
+      "asset": "NOT",
       "tier": 3,
-      "change_24h": -0.64968,
-      "change_7d": 0.9595,
-      "change_30d": -33.7954,
-      "price": 1.92,
-      "volume_24h": 3805783,
-      "comment": "1 signaux, biais haussier (1↑/0↓) · -98% sous ATH",
+      "change_24h": -7.2008,
+      "change_7d": -8.5974,
+      "change_30d": -27.0495,
+      "price": 0.00021804,
+      "volume_24h": 3362884,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -99% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "ZK",
       "tier": 3,
-      "change_24h": -0.52736,
-      "change_7d": -2.1767,
-      "change_30d": -34.7069,
-      "price": 0.00582658,
-      "volume_24h": 3424388,
+      "change_24h": -6.98916,
+      "change_7d": -26.2101,
+      "change_30d": -33.0069,
+      "price": 0.00541929,
+      "volume_24h": 4229789,
       "comment": "RAS · pas de signal notable · -98% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "AR",
+      "tier": 3,
+      "change_24h": -6.66787,
+      "change_7d": -6.8818,
+      "change_30d": -31.6149,
+      "price": 1.79,
+      "volume_24h": 4932881,
+      "comment": "1 signaux, biais haussier (1↑/0↓) · -98% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "ADA",
       "tier": 3,
-      "change_24h": -0.07677,
-      "change_7d": -3.1881,
-      "change_30d": -23.8897,
-      "price": 0.124896,
-      "volume_24h": 125798140,
+      "change_24h": -6.04789,
+      "change_7d": -9.6887,
+      "change_30d": -22.0241,
+      "price": 0.117461,
+      "volume_24h": 186551933,
       "comment": "1 signaux, biais haussier (1↑/0↓) · -96% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "GRT",
+      "tier": 3,
+      "change_24h": -5.98276,
+      "change_7d": -11.6472,
+      "change_30d": -20.1715,
+      "price": 0.01335191,
+      "volume_24h": 4012678,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -100% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "ARB",
+      "tier": 3,
+      "change_24h": -4.50066,
+      "change_7d": -9.2211,
+      "change_30d": -26.6723,
+      "price": 0.098125,
+      "volume_24h": 66595442,
+      "comment": "RAS · pas de signal notable · -96% sous ATH",
+      "action_active": null,
+      "status_short": ""
+    },
+    {
+      "asset": "AXL",
+      "tier": 3,
+      "change_24h": -0.23616,
+      "change_7d": 3.1994,
+      "change_30d": -23.5916,
+      "price": 0.02478741,
+      "volume_24h": 21444134,
+      "comment": "RAS · pas de signal notable · -99% sous ATH",
       "action_active": null,
       "status_short": ""
     },
     {
       "asset": "SXT",
       "tier": 4,
-      "change_24h": -5.2286,
-      "change_7d": -9.5351,
-      "change_30d": -28.9871,
-      "price": 0.0064883,
-      "volume_24h": 4365996,
-      "comment": "RAS · pas de signal notable · -96% sous ATH",
+      "change_24h": -7.47545,
+      "change_7d": -10.2258,
+      "change_30d": -27.6726,
+      "price": 0.00603053,
+      "volume_24h": 3317985,
+      "comment": "1 signaux, biais baissier (0↑/1↓) · -96% sous ATH",
       "action_active": null,
       "status_short": ""
     }
@@ -1669,36 +1608,37 @@
     "regime": "risk-off",
     "confidence_pct": 85,
     "drivers": [
-      "Fear & Greed à 6 (Peur extrême) avec BTC à 47,243 USD (-2.54%)",
-      "VIX à 23.25 reflétant une volatilité élevée sur les marchés",
-      "Taux US 10Y à 4.883% et 2Y à 4.78% maintenant une pression sur les actifs risqués",
-      "Hausse des taux BoJ à 1.227% constituant un vent contraire pour le carry trade"
+      "Fear & Greed Index à 5 (Peur extrême)",
+      "VIX à 24.61 en hausse (Δ+1.36)",
+      "BTC en forte baisse à 44166 USD (Δ-6.63%)",
+      "Hausse des taux de la BoJ à 1.227% (Δ+0.184)"
     ],
     "crypto_bias": "défavorable",
-    "rate_path_read": "Avec une inflation CPI à +3,7% et un core PCE à +3,3%, combinés à un consensus Polymarket anticipant une hausse des taux de la Fed (dominant 0.2% à la hausse pour décembre et 77.5% de hausse en janvier 2027), la trajectoire reste hawkish, pesant lourdement sur la liquidité crypto.",
+    "rate_path_read": "Inflation persistante (CPI +3,7%, Core PCE +3,3%) couplée à un consensus Polymarket voyant une hausse des taux de la Fed à 99.9% en décembre et 78.5% en janvier, imposant une politique ultra-faucon (hawkish) néfaste pour la liquidité crypto.",
     "key_risks": [
-      "Inflation persistante au-dessus des cibles forçant un maintien ou une hausse des taux de la Fed",
-      "Tension continue sur le yen et relèvement des taux de la BoJ perturbant les marchés globaux",
-      "Niveau critique du sentiment de marché (Fear & Greed à 6) risquant d'amplifier les liquidations"
+      "Inflation et resserrement monétaire agressif de la Fed",
+      "Impact du resserrement de la BoJ sur les actifs risqués mondiaux",
+      "Pression vendeuse accrue sur le Bitcoin avec des probabilités élevées de test du seuil des 40 000 USD"
     ],
-    "synthesis": "Le régime est nettement risk-off, dominé par un sentiment de peur extrême (Fear & Greed à 6), un VIX élevé à 23.25 et des rendements obligataires US fermes (10Y à 4.883%). Malgré des corrélations 30j BTC/macro actuellement faibles, la pression combinée d'une politique monétaire restrictive de la Fed et d'un resserrement de la BoJ crée un environnement très défavorable aux actifs risqués."
+    "synthesis": "Le marché évolue dans un régime risk-off prononcé, dicté par une peur extrême généralisée (Fear & Greed à 5), une volatilité en hausse (VIX à 24.61) et un resserrement monétaire global imminent (Fed et BoJ). Les actions technologiques et le Bitcoin subissent de fortes corrections dans ce contexte de liquidité restreinte et de taux directeurs orientés à la hausse."
   },
   "macro_agenda": {
     "available": true,
     "events": [
       {
         "label": "Unemployment Rate (UK)",
-        "when": "demain",
+        "when": "aujourd'hui",
         "date_label": "mardi 15 décembre",
         "time": "07:00",
         "importance": "high",
         "forecast": "4.6%",
         "previous": "4.6%",
-        "estimated": false
+        "estimated": false,
+        "already_published": true
       },
       {
         "label": "Core PPI m/m (US)",
-        "when": "demain",
+        "when": "aujourd'hui",
         "date_label": "mardi 15 décembre",
         "time": "13:30",
         "importance": "high",
@@ -1708,17 +1648,17 @@
       },
       {
         "label": "PPI m/m (US)",
-        "when": "demain",
+        "when": "aujourd'hui",
         "date_label": "mardi 15 décembre",
         "time": "13:30",
         "importance": "high",
-        "forecast": "-0.2%",
+        "forecast": "-0.1%",
         "previous": "0.3%",
         "estimated": false
       },
       {
         "label": "CPI y/y (UK)",
-        "when": "dans 2j",
+        "when": "demain",
         "date_label": "mercredi 16 décembre",
         "time": "07:00",
         "importance": "high",
@@ -1728,7 +1668,7 @@
       },
       {
         "label": "Core Retail Sales m/m (US)",
-        "when": "dans 2j",
+        "when": "demain",
         "date_label": "mercredi 16 décembre",
         "time": "13:30",
         "importance": "high",
@@ -1738,11 +1678,11 @@
       },
       {
         "label": "MPC Official Bank Rate Votes (UK)",
-        "when": "dans 3j",
+        "when": "dans 2j",
         "date_label": "jeudi 17 décembre",
         "time": "12:00",
         "importance": "high",
-        "forecast": "6-0-3",
+        "forecast": "5-0-4",
         "previous": "9-0-0",
         "estimated": false
       }
@@ -1751,10 +1691,10 @@
   "macro_guardrail": {
     "active": true,
     "triggers": [
-      "Fear & Greed à 6 (peur extrême)",
-      "DXY à 105.5 (dollar fort, ≥ 105)"
+      "Fear & Greed à 5 (peur extrême)",
+      "DXY à 106.0 (dollar fort, ≥ 105)"
     ],
-    "message": "Signaux macro de prudence détectés : Fear & Greed à 6 (peur extrême) · DXY à 105.5 (dollar fort, ≥ 105). Quelle que soit la lecture du jour, privilégier la préservation du capital, éviter de sur-dimensionner les renforcements et resserrer la discipline sur les invalidations."
+    "message": "Signaux macro de prudence détectés : Fear & Greed à 5 (peur extrême) · DXY à 106.0 (dollar fort, ≥ 105). Quelle que soit la lecture du jour, privilégier la préservation du capital, éviter de sur-dimensionner les renforcements et resserrer la discipline sur les invalidations."
   },
   "expectancy": {
     "available": false,
@@ -1766,150 +1706,150 @@
     "window": 30,
     "links": [
       {
-        "equity": "NVDA",
-        "crypto": "FET",
-        "corr": -0.26,
-        "mechanism": "narratif agents IA",
+        "equity": "COIN",
+        "crypto": "ETH",
+        "corr": -0.3,
+        "mechanism": "volumes exchange / bêta crypto coté",
         "significant": true,
         "beta": -0.22,
-        "reading": "corr 30j -0.26 (faible) · β -0,22 : +1% NVDA ≈ -0,2% FET (narratif agents IA)"
+        "reading": "corr 30j -0.30 (modérée) · β -0,22 : +1% COIN ≈ -0,2% ETH (volumes exchange / bêta crypto coté)"
+      },
+      {
+        "equity": "NVDA",
+        "crypto": "FET",
+        "corr": -0.29,
+        "mechanism": "narratif agents IA",
+        "significant": true,
+        "beta": -0.24,
+        "reading": "corr 30j -0.29 (faible) · β -0,24 : +1% NVDA ≈ -0,2% FET (narratif agents IA)"
       },
       {
         "equity": "COIN",
-        "crypto": "ETH",
-        "corr": -0.23,
+        "crypto": "BTC",
+        "corr": -0.15,
         "mechanism": "volumes exchange / bêta crypto coté",
-        "significant": true,
-        "beta": -0.16,
-        "reading": "corr 30j -0.23 (faible) · β -0,16 : +1% COIN ≈ -0,2% ETH (volumes exchange / bêta crypto coté)"
+        "significant": false,
+        "reading": "corr 30j -0.15 — lien volumes exchange / bêta crypto coté non significatif sur la fenêtre"
+      },
+      {
+        "equity": "NVDA",
+        "crypto": "RENDER",
+        "corr": -0.12,
+        "mechanism": "demande GPU / calcul IA",
+        "significant": false,
+        "reading": "corr 30j -0.12 — lien demande GPU / calcul IA non significatif sur la fenêtre"
       },
       {
         "equity": "MARA",
         "crypto": "BTC",
-        "corr": 0.14,
+        "corr": 0.12,
         "mechanism": "économie des mineurs (hashprice)",
         "significant": false,
-        "reading": "corr 30j +0.14 — lien économie des mineurs (hashprice) non significatif sur la fenêtre"
-      },
-      {
-        "equity": "TSM",
-        "crypto": "TAO",
-        "corr": 0.1,
-        "mechanism": "amont fonderie des puces IA",
-        "significant": false,
-        "reading": "corr 30j +0.10 — lien amont fonderie des puces IA non significatif sur la fenêtre"
-      },
-      {
-        "equity": "COIN",
-        "crypto": "BTC",
-        "corr": -0.1,
-        "mechanism": "volumes exchange / bêta crypto coté",
-        "significant": false,
-        "reading": "corr 30j -0.10 — lien volumes exchange / bêta crypto coté non significatif sur la fenêtre"
+        "reading": "corr 30j +0.12 — lien économie des mineurs (hashprice) non significatif sur la fenêtre"
       },
       {
         "equity": "NVDA",
-        "crypto": "RENDER",
-        "corr": -0.09,
-        "mechanism": "demande GPU / calcul IA",
+        "crypto": "TAO",
+        "corr": -0.05,
+        "mechanism": "cycle d'investissement IA",
         "significant": false,
-        "reading": "corr 30j -0.09 — lien demande GPU / calcul IA non significatif sur la fenêtre"
+        "reading": "corr 30j -0.05 — lien cycle d'investissement IA non significatif sur la fenêtre"
       },
       {
         "equity": "AMD",
         "crypto": "RENDER",
-        "corr": 0.05,
+        "corr": -0.04,
         "mechanism": "chaîne semi-conducteurs IA",
         "significant": false,
-        "reading": "corr 30j +0.05 — lien chaîne semi-conducteurs IA non significatif sur la fenêtre"
+        "reading": "corr 30j -0.04 — lien chaîne semi-conducteurs IA non significatif sur la fenêtre"
       },
       {
         "equity": "MSTR",
         "crypto": "BTC",
-        "corr": 0.05,
+        "corr": 0.03,
         "mechanism": "proxy BTC à effet de levier",
         "significant": false,
-        "reading": "corr 30j +0.05 — lien proxy BTC à effet de levier non significatif sur la fenêtre"
+        "reading": "corr 30j +0.03 — lien proxy BTC à effet de levier non significatif sur la fenêtre"
       },
       {
-        "equity": "NVDA",
+        "equity": "TSM",
         "crypto": "TAO",
-        "corr": -0.02,
-        "mechanism": "cycle d'investissement IA",
+        "corr": 0.01,
+        "mechanism": "amont fonderie des puces IA",
         "significant": false,
-        "reading": "corr 30j -0.02 — lien cycle d'investissement IA non significatif sur la fenêtre"
+        "reading": "corr 30j +0.01 — lien amont fonderie des puces IA non significatif sur la fenêtre"
       }
     ],
-    "summary_line": "NVDA↔FET corr 30j -0.26 · β -0.22 — narratif agents IA"
+    "summary_line": "COIN↔ETH corr 30j -0.30 · β -0.22 — volumes exchange / bêta crypto coté"
   },
   "equity_quotes": {
     "NVDA": {
-      "price": 127.53,
-      "previous_close": 125.57,
-      "delta": 1.960000000000008,
-      "change_pct": 1.56
+      "price": 123.62,
+      "previous_close": 127.53,
+      "delta": -3.9099999999999966,
+      "change_pct": -3.07
     },
     "AMD": {
-      "price": 420.28,
-      "previous_close": 407.45,
-      "delta": 12.829999999999984,
-      "change_pct": 3.15
+      "price": 408.5,
+      "previous_close": 420.28,
+      "delta": -11.779999999999973,
+      "change_pct": -2.8
     },
     "TSM": {
-      "price": 330.97,
-      "previous_close": 324.26,
-      "delta": 6.710000000000036,
-      "change_pct": 2.07
+      "price": 323.2,
+      "previous_close": 330.97,
+      "delta": -7.770000000000039,
+      "change_pct": -2.35
     },
     "COIN": {
-      "price": 97.53,
-      "previous_close": 100.59,
-      "delta": -3.0600000000000023,
-      "change_pct": -3.04
+      "price": 94.69,
+      "previous_close": 97.53,
+      "delta": -2.8400000000000034,
+      "change_pct": -2.91
     },
     "MSTR": {
-      "price": 60.16,
-      "previous_close": 64.33,
-      "delta": -4.170000000000002,
-      "change_pct": -6.48
+      "price": 59.05,
+      "previous_close": 60.16,
+      "delta": -1.1099999999999994,
+      "change_pct": -1.85
     },
     "MARA": {
-      "price": 4.64,
-      "previous_close": 5.08,
-      "delta": -0.4400000000000004,
-      "change_pct": -8.66
+      "price": 4.38,
+      "previous_close": 4.64,
+      "delta": -0.2599999999999998,
+      "change_pct": -5.6
     }
   },
   "crypto_price_status": {
     "BTC": {
       "status": "confirmed",
-      "gap_pct": 0.1,
+      "gap_pct": 0.2,
       "sources": [
         "CoinGecko",
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 47243.0
+      "price": 44166.0
     },
     "ETH": {
       "status": "confirmed",
-      "gap_pct": 0.0,
+      "gap_pct": 0.2,
       "sources": [
         "CoinGecko",
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 1478.4
+      "price": 1367.1
     },
     "XRP": {
       "status": "confirmed",
-      "gap_pct": 0.1,
+      "gap_pct": 0.2,
       "sources": [
         "CoinGecko",
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 0.782537
+      "price": 0.735309
     },
     "LINK": {
       "status": "confirmed",
@@ -1919,36 +1859,36 @@
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 7.28
+      "price": 6.81
     },
     "ADA": {
-      "status": "confirmed",
-      "gap_pct": 0.1,
-      "sources": [
-        "CoinGecko",
-        "CoinMarketCap",
-        "Yahoo"
-      ],
-      "price": 0.124896
-    },
-    "HBAR": {
       "status": "confirmed",
       "gap_pct": 0.0,
       "sources": [
         "CoinGecko",
+        "CoinMarketCap",
+        "Yahoo"
+      ],
+      "price": 0.117461
+    },
+    "HBAR": {
+      "status": "confirmed",
+      "gap_pct": 0.2,
+      "sources": [
+        "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.04800008
+      "price": 0.04548034
     },
     "TAO": {
       "status": "confirmed",
-      "gap_pct": 0.1,
+      "gap_pct": 0.0,
       "sources": [
         "CoinGecko",
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 148.64
+      "price": 143.41
     },
     "ARB": {
       "status": "confirmed",
@@ -1957,17 +1897,17 @@
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.102567
+      "price": 0.098125
     },
     "RENDER": {
       "status": "confirmed",
-      "gap_pct": 0.1,
+      "gap_pct": 0.2,
       "sources": [
         "CoinGecko",
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 1.064
+      "price": 0.9735
     },
     "ATOM": {
       "status": "confirmed",
@@ -1977,7 +1917,7 @@
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 0.980362
+      "price": 0.929862
     },
     "INJ": {
       "status": "confirmed",
@@ -1987,25 +1927,34 @@
         "CoinMarketCap",
         "Yahoo"
       ],
-      "price": 4.82
+      "price": 4.72
     },
     "STX": {
       "status": "confirmed",
-      "gap_pct": 0.2,
+      "gap_pct": 0.1,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.198854
+      "price": 0.18265
     },
     "FET": {
       "status": "confirmed",
-      "gap_pct": 0.6,
+      "gap_pct": 0.7,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.085587
+      "price": 0.082669
+    },
+    "CFX": {
+      "status": "confirmed",
+      "gap_pct": 0.1,
+      "sources": [
+        "CoinGecko",
+        "CoinMarketCap"
+      ],
+      "price": 0.02830195
     },
     "GRT": {
       "status": "confirmed",
@@ -2014,34 +1963,34 @@
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.01420623
+      "price": 0.01335191
     },
-    "CFX": {
+    "JASMY": {
       "status": "confirmed",
-      "gap_pct": 0.3,
+      "gap_pct": 0.2,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.02946575
+      "price": 0.00252601
     },
-    "JASMY": {
+    "AR": {
+      "status": "confirmed",
+      "gap_pct": 0.5,
+      "sources": [
+        "CoinGecko",
+        "CoinMarketCap"
+      ],
+      "price": 1.79
+    },
+    "CKB": {
       "status": "confirmed",
       "gap_pct": 0.0,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.00272989
-    },
-    "AR": {
-      "status": "confirmed",
-      "gap_pct": 0.3,
-      "sources": [
-        "CoinGecko",
-        "CoinMarketCap"
-      ],
-      "price": 1.92
+      "price": 0.00130095
     },
     "ZK": {
       "status": "confirmed",
@@ -2050,16 +1999,16 @@
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.00582658
+      "price": 0.00541929
     },
     "IMX": {
       "status": "confirmed",
-      "gap_pct": 1.3,
+      "gap_pct": 0.6,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.070959
+      "price": 0.067438
     },
     "RSR": {
       "status": "confirmed",
@@ -2068,16 +2017,7 @@
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.0010203
-    },
-    "CKB": {
-      "status": "confirmed",
-      "gap_pct": 0.1,
-      "sources": [
-        "CoinGecko",
-        "CoinMarketCap"
-      ],
-      "price": 0.00124488
+      "price": 0.0009414
     },
     "W": {
       "status": "confirmed",
@@ -2086,52 +2026,52 @@
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.00710491
+      "price": 0.00650166
     },
     "AXL": {
       "status": "confirmed",
-      "gap_pct": 0.1,
+      "gap_pct": 0.4,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.02484559
+      "price": 0.02478741
     },
     "SXT": {
       "status": "confirmed",
-      "gap_pct": 0.2,
+      "gap_pct": 0.6,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.0064883
+      "price": 0.00603053
     },
     "ANKR": {
-      "status": "confirmed",
-      "gap_pct": 0.1,
-      "sources": [
-        "CoinGecko",
-        "CoinMarketCap"
-      ],
-      "price": 0.00257447
-    },
-    "NOT": {
-      "status": "confirmed",
-      "gap_pct": 0.2,
-      "sources": [
-        "CoinGecko",
-        "CoinMarketCap"
-      ],
-      "price": 0.00023429
-    },
-    "ACH": {
       "status": "confirmed",
       "gap_pct": 0.0,
       "sources": [
         "CoinGecko",
         "CoinMarketCap"
       ],
-      "price": 0.00296242
+      "price": 0.00238871
+    },
+    "NOT": {
+      "status": "confirmed",
+      "gap_pct": 0.0,
+      "sources": [
+        "CoinGecko",
+        "CoinMarketCap"
+      ],
+      "price": 0.00021804
+    },
+    "ACH": {
+      "status": "confirmed",
+      "gap_pct": 0.1,
+      "sources": [
+        "CoinGecko",
+        "CoinMarketCap"
+      ],
+      "price": 0.00276966
     },
     "1000SATS": {
       "status": "single",
@@ -2139,7 +2079,7 @@
       "sources": [
         "CoinGecko"
       ],
-      "price": 6.22e-06
+      "price": 5.74e-06
     }
   },
   "macro_source_status": {
@@ -2148,7 +2088,7 @@
     "wti_usd": "confirmed",
     "sp500": "confirmed",
     "nasdaq": "confirmed",
-    "vix": "single",
+    "vix": "confirmed",
     "us_10y": "confirmed",
     "dxy_ice": "single",
     "dxy": "single",
@@ -2164,230 +2104,230 @@
     "cells": [
       {
         "symbol": "BTC",
-        "value_usd": 856.04,
-        "change_24h": -2.53917,
-        "ptf_pct": 41.3
+        "value_usd": 800.29,
+        "change_24h": -6.6329,
+        "ptf_pct": 41.1
       },
       {
         "symbol": "ETH",
-        "value_usd": 444.11,
-        "change_24h": -0.79695,
-        "ptf_pct": 21.4
+        "value_usd": 410.68,
+        "change_24h": -7.60547,
+        "ptf_pct": 21.1
       },
       {
         "symbol": "TAO",
-        "value_usd": 237.82,
-        "change_24h": -1.14859,
-        "ptf_pct": 11.5
-      },
-      {
-        "symbol": "CKB",
-        "value_usd": 62.3,
-        "change_24h": 3.41657,
-        "ptf_pct": 3.0
-      },
-      {
-        "symbol": "CFX",
-        "value_usd": 19.77,
-        "change_24h": 8.74672,
-        "ptf_pct": 1.0
-      },
-      {
-        "symbol": "INJ",
-        "value_usd": 48.54,
-        "change_24h": -1.84934,
-        "ptf_pct": 2.3
-      },
-      {
-        "symbol": "STX",
-        "value_usd": 46.19,
-        "change_24h": -1.59239,
-        "ptf_pct": 2.2
-      },
-      {
-        "symbol": "RSR",
-        "value_usd": 43.56,
-        "change_24h": -1.49463,
-        "ptf_pct": 2.1
-      },
-      {
-        "symbol": "XRP",
-        "value_usd": 27.66,
-        "change_24h": -1.0685,
-        "ptf_pct": 1.3
-      },
-      {
-        "symbol": "ANKR",
-        "value_usd": 34.38,
-        "change_24h": -0.79306,
-        "ptf_pct": 1.7
-      },
-      {
-        "symbol": "ATOM",
-        "value_usd": 15.46,
-        "change_24h": -1.71765,
-        "ptf_pct": 0.7
-      },
-      {
-        "symbol": "ARB",
-        "value_usd": 10.51,
-        "change_24h": 2.19625,
-        "ptf_pct": 0.5
+        "value_usd": 229.46,
+        "change_24h": -3.57741,
+        "ptf_pct": 11.8
       },
       {
         "symbol": "LINK",
-        "value_usd": 58.17,
-        "change_24h": 0.38024,
+        "value_usd": 54.41,
+        "change_24h": -6.62954,
         "ptf_pct": 2.8
       },
       {
+        "symbol": "STX",
+        "value_usd": 42.43,
+        "change_24h": -8.16146,
+        "ptf_pct": 2.2
+      },
+      {
+        "symbol": "RENDER",
+        "value_usd": 38.55,
+        "change_24h": -8.61453,
+        "ptf_pct": 2.0
+      },
+      {
+        "symbol": "RSR",
+        "value_usd": 40.2,
+        "change_24h": -7.79425,
+        "ptf_pct": 2.1
+      },
+      {
         "symbol": "JASMY",
-        "value_usd": 38.29,
-        "change_24h": 0.45049,
+        "value_usd": 35.43,
+        "change_24h": -7.21568,
         "ptf_pct": 1.8
       },
       {
+        "symbol": "CKB",
+        "value_usd": 65.11,
+        "change_24h": 3.75611,
+        "ptf_pct": 3.3
+      },
+      {
+        "symbol": "ANKR",
+        "value_usd": 31.9,
+        "change_24h": -7.22543,
+        "ptf_pct": 1.6
+      },
+      {
+        "symbol": "XRP",
+        "value_usd": 25.99,
+        "change_24h": -6.10807,
+        "ptf_pct": 1.3
+      },
+      {
+        "symbol": "INJ",
+        "value_usd": 47.53,
+        "change_24h": -2.06729,
+        "ptf_pct": 2.4
+      },
+      {
         "symbol": "HBAR",
-        "value_usd": 15.68,
-        "change_24h": 0.61698,
+        "value_usd": 14.86,
+        "change_24h": -5.29266,
         "ptf_pct": 0.8
+      },
+      {
+        "symbol": "ATOM",
+        "value_usd": 14.66,
+        "change_24h": -5.21131,
+        "ptf_pct": 0.8
+      },
+      {
+        "symbol": "CFX",
+        "value_usd": 18.99,
+        "change_24h": -4.1187,
+        "ptf_pct": 1.0
       }
     ],
     "total_count": 28,
     "remaining": 13,
     "extra": {
       "count": 13,
-      "value_usd": 112.51,
-      "ptf_pct": 5.4,
-      "avg_change_24h": -0.2
+      "value_usd": 76.59,
+      "ptf_pct": 3.9,
+      "avg_change_24h": -5.3
     }
   },
   "market_movers": {
     "available": true,
     "gainers": [
       {
+        "symbol": "BR",
+        "name": "Bedrock Token",
+        "change_1h": 2.1,
+        "change_24h": 46.1,
+        "change_7d": 49.8,
+        "change_30d": -9.9,
+        "rank": 199,
+        "market_cap": 117490659.0
+      },
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "change_1h": 2.1,
+        "change_24h": 34.6,
+        "change_7d": 65.4,
+        "change_30d": 85.9,
+        "rank": 209,
+        "market_cap": 110241975.0
+      },
+      {
         "symbol": "EDEN",
         "name": "OpenEden",
-        "change_1h": -6.4,
-        "change_24h": 36.1,
-        "change_7d": 245.9,
-        "change_30d": 189.7,
-        "rank": 341,
-        "market_cap": 53292992.0
+        "change_1h": 1.5,
+        "change_24h": 20.5,
+        "change_7d": 153.7,
+        "change_30d": 254.6,
+        "rank": 294,
+        "market_cap": 64303226.0
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "change_1h": 0.7,
+        "change_24h": -19.4,
+        "change_7d": -30.1,
+        "change_30d": -47.3,
+        "rank": 98,
+        "market_cap": 454618414.0
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
         "change_1h": -0.4,
-        "change_24h": 11.9,
-        "change_7d": 28.7,
-        "change_30d": -6.5,
-        "rank": 75,
-        "market_cap": 724441779.0
-      },
-      {
-        "symbol": "MON",
-        "name": "Monad",
-        "change_1h": 1.0,
-        "change_24h": 9.1,
-        "change_7d": 4.2,
-        "change_30d": -53.2,
-        "rank": 145,
-        "market_cap": 192674778.0
-      }
-    ],
-    "losers": [
-      {
-        "symbol": "PREDICT",
-        "name": "Predict.fun",
-        "change_1h": -0.2,
-        "change_24h": -18.1,
-        "change_7d": null,
-        "change_30d": null,
-        "rank": 211,
-        "market_cap": 112268373.0
-      },
-      {
-        "symbol": "RITUAL",
-        "name": "Ritual",
-        "change_1h": -1.0,
         "change_24h": -15.0,
-        "change_7d": -24.3,
-        "change_30d": 17.0,
-        "rank": 252,
-        "market_cap": 82202258.0
+        "change_7d": 10.3,
+        "change_30d": -13.6,
+        "rank": 79,
+        "market_cap": 616074703.0
       },
       {
-        "symbol": "TEL",
-        "name": "Telcoin",
-        "change_1h": 0.1,
-        "change_24h": -12.1,
-        "change_7d": -34.1,
-        "change_30d": -8.9,
-        "rank": 162,
-        "market_cap": 160855359.0
+        "symbol": "KITE",
+        "name": "Kite",
+        "change_1h": -1.5,
+        "change_24h": -14.3,
+        "change_7d": -36.0,
+        "change_30d": -53.3,
+        "rank": 170,
+        "market_cap": 147648956.0
       }
     ],
     "portfolio_movers": [
       {
-        "symbol": "CFX",
-        "change_24h": 8.74672,
-        "value_usd": 19.77
+        "symbol": "RENDER",
+        "change_24h": -8.61453,
+        "value_usd": 38.55
       },
       {
-        "symbol": "SXT",
-        "change_24h": -5.2286,
-        "value_usd": 0.11
-      },
-      {
-        "symbol": "CKB",
-        "change_24h": 3.41657,
-        "value_usd": 62.3
-      },
-      {
-        "symbol": "AXL",
-        "change_24h": 2.6426,
-        "value_usd": 3.21
-      },
-      {
-        "symbol": "GRT",
-        "change_24h": -2.57806,
-        "value_usd": 6.16
-      },
-      {
-        "symbol": "BTC",
-        "change_24h": -2.53917,
-        "value_usd": 856.04
-      },
-      {
-        "symbol": "ARB",
-        "change_24h": 2.19625,
-        "value_usd": 10.51
-      },
-      {
-        "symbol": "INJ",
-        "change_24h": -1.84934,
-        "value_usd": 48.54
-      },
-      {
-        "symbol": "ATOM",
-        "change_24h": -1.71765,
-        "value_usd": 15.46
+        "symbol": "W",
+        "change_24h": -8.36554,
+        "value_usd": 1.48
       },
       {
         "symbol": "STX",
-        "change_24h": -1.59239,
-        "value_usd": 46.19
+        "change_24h": -8.16146,
+        "value_usd": 42.43
       },
       {
         "symbol": "RSR",
-        "change_24h": -1.49463,
-        "value_usd": 43.56
+        "change_24h": -7.79425,
+        "value_usd": 40.2
+      },
+      {
+        "symbol": "1000SATS",
+        "change_24h": -7.77984,
+        "value_usd": 4.52
+      },
+      {
+        "symbol": "ETH",
+        "change_24h": -7.60547,
+        "value_usd": 410.68
+      },
+      {
+        "symbol": "SXT",
+        "change_24h": -7.47545,
+        "value_usd": 0.1
+      },
+      {
+        "symbol": "ANKR",
+        "change_24h": -7.22543,
+        "value_usd": 31.9
+      },
+      {
+        "symbol": "JASMY",
+        "change_24h": -7.21568,
+        "value_usd": 35.43
       },
       {
         "symbol": "NOT",
-        "change_24h": -1.29609,
-        "value_usd": 3.74
+        "change_24h": -7.2008,
+        "value_usd": 3.48
+      },
+      {
+        "symbol": "ZK",
+        "change_24h": -6.98916,
+        "value_usd": 1.67
+      },
+      {
+        "symbol": "AR",
+        "change_24h": -6.66787,
+        "value_usd": 7.25
       }
     ],
     "total_tracked": 1187
@@ -2403,23 +2343,23 @@
   },
   "stablecoin_supply": {
     "available": true,
-    "total_mcap_usd": 245713368907.0,
-    "total_change_7d_pct": 0.007,
+    "total_mcap_usd": 245566131354.0,
+    "total_change_7d_pct": -0.015,
     "components": [
       {
         "symbol": "USDT",
-        "market_cap_usd": 171825942296,
-        "change_7d_pct": 0.01
+        "market_cap_usd": 171775903392,
+        "change_7d_pct": -0.01
       },
       {
         "symbol": "USDC",
-        "market_cap_usd": 69677562099,
-        "change_7d_pct": 0.0
+        "market_cap_usd": 69587103556,
+        "change_7d_pct": -0.02
       },
       {
         "symbol": "DAI",
-        "market_cap_usd": 4209864512,
-        "change_7d_pct": -0.02
+        "market_cap_usd": 4203124406,
+        "change_7d_pct": -0.01
       }
     ],
     "interpretation": "supply stablecoins stable · pas de signal directionnel"
@@ -2437,19 +2377,44 @@
     "available": true,
     "pairs_high_corr": [
       {
+        "a": "ACH",
+        "b": "ANKR",
+        "corr": 0.94
+      },
+      {
+        "a": "STX",
+        "b": "XRP",
+        "corr": 0.93
+      },
+      {
         "a": "1000SATS",
         "b": "ANKR",
         "corr": 0.91
       },
       {
-        "a": "ANKR",
-        "b": "CFX",
+        "a": "BTC",
+        "b": "XRP",
         "corr": 0.91
       },
       {
         "a": "BTC",
         "b": "ETH",
-        "corr": 0.9
+        "corr": 0.89
+      },
+      {
+        "a": "STX",
+        "b": "TAO",
+        "corr": 0.89
+      },
+      {
+        "a": "1000SATS",
+        "b": "ACH",
+        "corr": 0.88
+      },
+      {
+        "a": "ACH",
+        "b": "RSR",
+        "corr": 0.88
       },
       {
         "a": "ANKR",
@@ -2460,101 +2425,87 @@
         "a": "LINK",
         "b": "RENDER",
         "corr": 0.88
-      },
-      {
-        "a": "LINK",
-        "b": "TAO",
-        "corr": 0.88
-      },
-      {
-        "a": "ETH",
-        "b": "LINK",
-        "corr": 0.87
-      },
-      {
-        "a": "RENDER",
-        "b": "TAO",
-        "corr": 0.87
-      },
-      {
-        "a": "1000SATS",
-        "b": "CFX",
-        "corr": 0.85
-      },
-      {
-        "a": "1000SATS",
-        "b": "TAO",
-        "corr": 0.85
       }
     ],
     "clusters": [
       {
         "members": [
           "1000SATS",
+          "ACH",
           "ANKR",
+          "ATOM",
           "BTC",
-          "CFX",
           "ETH",
           "INJ",
           "JASMY",
           "LINK",
           "RENDER",
           "RSR",
-          "TAO"
+          "STX",
+          "TAO",
+          "XRP"
         ],
-        "ptf_pct": 88.3,
-        "value_usd": 1827.71
+        "ptf_pct": 91.7,
+        "value_usd": 1785.93
+      },
+      {
+        "members": [
+          "CKB",
+          "HBAR"
+        ],
+        "ptf_pct": 4.1,
+        "value_usd": 79.97
       }
     ],
-    "max_cluster_pct": 88.3,
-    "concentration_reading": "11 positions à forte corrélation de rendements (≥ 0,70 sur 30j) — 1000SATS, ANKR, BTC, CFX, ETH, INJ, JASMY, LINK, RENDER, RSR, TAO — pèsent 88,3% du portefeuille et tendent à bouger ensemble. Un choc commun les impacterait simultanément — risque de concentration réel au-delà de la diversification apparente.",
+    "max_cluster_pct": 91.7,
+    "concentration_reading": "14 positions à forte corrélation de rendements (≥ 0,70 sur 30j) — 1000SATS, ACH, ANKR, ATOM, BTC, ETH, INJ, JASMY, LINK, RENDER, RSR, STX, TAO, XRP — pèsent 91,7% du portefeuille et tendent à bouger ensemble. Un choc commun les impacterait simultanément — risque de concentration réel au-delà de la diversification apparente.",
     "threshold": 0.7
   },
   "portfolio_risk": {
     "available": true,
     "beta_to_btc": {
-      "ETH": 0.83,
-      "TAO": 0.92,
-      "JASMY": 0.83,
-      "RENDER": 0.87,
-      "LINK": 0.72,
-      "RSR": 0.64,
-      "CKB": -1.42,
-      "ANKR": 0.68,
-      "INJ": 0.92,
-      "STX": 1.04,
-      "XRP": 0.83,
-      "FET": 0.62,
-      "ATOM": 0.6,
-      "CFX": 1.03,
-      "ACH": 0.64,
-      "IMX": 0.6,
-      "GRT": 0.73,
-      "ARB": 0.68,
-      "ADA": 0.74,
-      "AR": 0.73,
-      "NOT": 0.91,
-      "AXL": 1.04,
-      "W": 1.01,
-      "1000SATS": 0.93
+      "ETH": 0.81,
+      "TAO": 0.8,
+      "JASMY": 0.82,
+      "RENDER": 0.83,
+      "LINK": 0.67,
+      "RSR": 0.62,
+      "CKB": -1.59,
+      "ANKR": 0.67,
+      "INJ": 0.79,
+      "STX": 1.03,
+      "XRP": 0.79,
+      "FET": 0.53,
+      "ATOM": 0.56,
+      "CFX": 0.82,
+      "ACH": 0.59,
+      "IMX": 0.52,
+      "GRT": 0.71,
+      "ARB": 0.56,
+      "ADA": 0.67,
+      "AR": 0.63,
+      "NOT": 0.83,
+      "AXL": 0.85,
+      "W": 0.96,
+      "1000SATS": 0.86
     },
     "concentration": {
-      "hhi": 0.2348,
+      "hhi": 0.2323,
       "effective_bets": 4.3,
       "positions": 28,
       "top_asset": "BTC",
-      "top_weight_pct": 41.3
+      "top_weight_pct": 41.1
     },
     "stress_test": {
       "btc_shock_pct": -20.0,
-      "ptf_beta_to_btc": 0.84,
-      "ptf_estimated_move_pct": -16.8,
-      "estimated_loss_usd": -348.0
+      "ptf_beta_to_btc": 0.79,
+      "ptf_estimated_move_pct": -15.9,
+      "estimated_loss_usd": -310.0
     },
     "var_95_pct": -5.95,
     "readings": [
-      "Concentration : 28 positions mais seulement ~4,3 paris EFFECTIFs (HHI) — BTC pèse 41,3%.",
-      "Stress-test : un choc BTC de -20% entraînerait ≈ -17% sur le portefeuille (bêta PTF 0,84).",
+      "Concentration : 28 positions mais seulement ~4,3 paris EFFECTIFs (HHI) — BTC pèse 41,1%.",
+      "Stress-test : un choc BTC de -20% entraînerait ≈ -16% sur le portefeuille (bêta PTF 0,79).",
       "VaR 95% (historique 30j) : journée de queue ≈ -6,0%."
     ]
   },
@@ -2582,10 +2533,9 @@
     },
     "empty_line": ""
   },
-  "thesis_empty_reason": "",
   "quant_reference": {
-    "onchain": "BTC: MVRV 0.94 (sous-évalué (capitulation)), prix/realized 0.94 (perte latent), adresses actives -20.2% / 7j | ETH: MVRV 0.78 (sous-évalué (capitulation)), prix/realized 0.78 (perte latent), adresses actives -34.3% / 7j",
-    "options": "BTC: put/call 0.79 (neutre), max pain 47500.0 (+0.5% vs spot), DVOL 66.2, skew 25Δ -13.0 (protection baissière chère) | ETH: put/call 0.59 (appétit calls), max pain 1440.0 (-2.6% vs spot), DVOL 70.2, skew 25Δ -9.3 (protection baissière chère)"
+    "onchain": "BTC: MVRV 0.9 (sous-évalué (capitulation)), prix/realized 0.9 (perte latent), adresses actives -4.9% / 7j | ETH: MVRV 0.74 (sous-évalué (capitulation)), prix/realized 0.74 (perte latent), adresses actives -11.9% / 7j",
+    "options": "BTC: put/call 0.82 (neutre), max pain 47000.0 (+6.4% vs spot), DVOL 78.3, skew 25Δ -20.2 (protection baissière chère) | ETH: put/call 0.58 (appétit calls), max pain 1440.0 (+5.3% vs spot), DVOL 78.2, skew 25Δ -14.4 (protection baissière chère)"
   },
   "data_contradictions": {
     "has_any": true,
@@ -2594,17 +2544,18 @@
     ]
   },
   "risk_score": {
-    "score": 3.8,
-    "level": "maîtrisé",
-    "level_color": "#3B6D11",
+    "score": 5.6,
+    "level": "modéré",
+    "level_color": "#BA7517",
     "factors": [
+      "drawdown 7j -5,6%",
       "concentration L1 70%",
-      "sentiment Peur Extrême (F&G 6)"
+      "sentiment Peur Extrême (F&G 5)"
     ],
     "components": [
       {
         "label": "Drawdown 7j",
-        "pts": 0.0,
+        "pts": 1.1,
         "max": 3.0
       },
       {
@@ -2614,7 +2565,7 @@
       },
       {
         "label": "Volatilité 24h",
-        "pts": 0.3,
+        "pts": 1.0,
         "max": 2.0
       },
       {
@@ -2681,18 +2632,18 @@
       },
       {
         "label": "Momentum vs BTC",
-        "score": 5.4,
+        "score": 5.6,
         "max": 10.0,
-        "detail": "+0,7 pts vs BTC 7j"
+        "detail": "+1,2 pts vs BTC 7j"
       },
       {
         "label": "Solidité (vs ATH)",
-        "score": 2.2,
+        "score": 2.0,
         "max": 10.0,
-        "detail": "drawdown -74% vs ATH"
+        "detail": "drawdown -76% vs ATH"
       }
     ],
-    "driver": "Portée par Momentum vs BTC (5,4/10), pénalisée par Diversification (1,0/10).",
+    "driver": "Portée par Momentum vs BTC (5,6/10), pénalisée par Diversification (1,0/10).",
     "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 1,0/10 ce jour)."
   },
   "market_regime": {
@@ -2700,22 +2651,22 @@
     "regime": "transition",
     "label_fr": "TRANSITION",
     "reasons": [
-      "prix −32,1% vs MM200",
-      "MM50 −7,7% vs MM200",
-      "pente MM50 14j −12,3%",
+      "prix −36,4% vs MM200",
+      "MM50 −8,5% vs MM200",
+      "pente MM50 14j −12,7%",
       "croisement MM50/MM200 ≤ 14 j"
     ],
-    "price_vs_ma200_pct": -32.1,
-    "ma50_vs_ma200_pct": -7.7,
-    "ma50_slope_14d_pct": -12.3,
+    "price_vs_ma200_pct": -36.4,
+    "ma50_vs_ma200_pct": -8.5,
+    "ma50_slope_14d_pct": -12.7,
     "since": "2026-12-05",
     "changed": false,
-    "days_in_regime": 9
+    "days_in_regime": 10
   },
   "top_action": {
     "asset": "BTC",
     "action": "RENFORCER",
-    "line": "RENFORCER BTC · potentiel +81,4% vs requis 11,4% · bande exceptionnelle 15%–20% du PTF",
+    "line": "RENFORCER BTC · potentiel +89,4% vs requis 11,4% · bande exceptionnelle 15%–20% du PTF",
     "rr": null,
     "ev_pct": null,
     "invalidation": null,
@@ -2723,10 +2674,10 @@
   },
   "confidence_calibration": {
     "available": true,
-    "multiplier": 0.935,
+    "multiplier": 0.946,
     "raw_multiplier": 0.973,
     "sample": 11,
-    "reason": "sur-confiance historique (échantillon 11 sur 90 j) → confiance affichée réduite ×0.935 par prudence (bornée à 0.7)",
+    "reason": "sur-confiance historique (échantillon 11 sur 90 j) → confiance affichée réduite ×0.946 par prudence (bornée à 0.7)",
     "enabled": true,
     "applied_to_theses": false,
     "note_v33": "multiplicateur publié mais NON appliqué : la confiance est persistée brute pour que la calibration ne mesure plus sa propre correction"
@@ -2734,16 +2685,16 @@
   "firm_postures": {
     "BTC": {
       "action": "RENFORCER",
-      "entry": 47243.0,
+      "entry": 44166.0,
       "stop_loss": null,
-      "target": 52609.8048,
+      "target": 49183.2576,
       "confidence": null
     },
     "ETH": {
       "action": "RENFORCER",
-      "entry": 1478.4,
+      "entry": 1367.1,
       "stop_loss": null,
-      "target": 1694.6899200000003,
+      "target": 1566.5598899999998,
       "confidence": null
     }
   },
@@ -2758,37 +2709,37 @@
       "dxy_cycle": {
         "available": true,
         "trend": "haussier",
-        "change_pct": 2.7,
-        "reading": "Dollar (DXY) en cycle HAUSSIER (+2,7%) : pression structurelle sur les actifs risqués, dont le crypto."
+        "change_pct": 3.1,
+        "reading": "Dollar (DXY) en cycle HAUSSIER (+3,1%) : pression structurelle sur les actifs risqués, dont le crypto."
       },
       "credit_risk": {
         "available": true,
-        "level": 3.76,
-        "avg": 3.41,
+        "level": 3.8,
+        "avg": 3.43,
         "widening": true,
-        "reading": "Spreads high yield en ÉCARTEMENT (3,76% vs moyenne 3,41%) : signal de risk-off structurel, prudence accrue — le crypto suit souvent avec retard."
+        "reading": "Spreads high yield en ÉCARTEMENT (3,80% vs moyenne 3,43%) : signal de risk-off structurel, prudence accrue — le crypto suit souvent avec retard."
       },
       "yield_curve": {
         "available": true,
-        "spread": 0.15,
-        "reading": "Courbe des taux plate (10Y−2Y = +0.15 pt) : cycle en transition, pas de signal franc."
+        "spread": 0.14,
+        "reading": "Courbe des taux plate (10Y−2Y = +0.14 pt) : cycle en transition, pas de signal franc."
       },
       "real_rates": {
         "available": true,
-        "real_10y": 2.8,
-        "reading": "Taux réel 10Y élevé (2,80%) : coût d'opportunité fort, vent de face structurel pour les actifs sans rendement (dont le crypto)."
+        "real_10y": 2.79,
+        "reading": "Taux réel 10Y élevé (2,79%) : coût d'opportunité fort, vent de face structurel pour les actifs sans rendement (dont le crypto)."
       },
       "fed_liquidity": {
         "available": true,
         "trend": "expansion",
         "change_pct": 2.08,
-        "reverse_repo": 0.376,
+        "reverse_repo": 0.329,
         "reading": "Bilan Fed en EXPANSION (+2,1%, QE) : liquidité injectée, contexte porteur. Reverse repo à 0 Mds$ (liquidité parquée)."
       },
       "altseason": {
         "available": true,
-        "btc_dominance_pct": 55.0,
-        "reading": "Dominance BTC intermédiaire (55%) : pas de signal altseason franc."
+        "btc_dominance_pct": 53.3,
+        "reading": "Dominance BTC intermédiaire (53%) : pas de signal altseason franc."
       },
       "seasonality": {
         "available": true,
@@ -2798,27 +2749,31 @@
       "realized_vol_regime": {
         "available": true,
         "regime": "compression",
-        "recent_vol": 2.9,
-        "prior_vol": 4.4,
-        "reading": "Volatilité réalisée en COMPRESSION (2,9% vs 4,4% avant) : « calme avant la tempête » possible — un squeeze prolongé précède souvent un mouvement violent."
+        "recent_vol": 3.2,
+        "prior_vol": 4.3,
+        "reading": "Volatilité réalisée en COMPRESSION (3,2% vs 4,3% avant) : « calme avant la tempête » possible — un squeeze prolongé précède souvent un mouvement violent."
       },
       "market_structure": {
         "available": true,
         "structures": {
           "BTC": "baissière",
-          "ETH": "haussière",
+          "ETH": "range",
           "TAO": "baissière",
-          "JASMY": "baissière",
-          "RENDER": "range",
+          "JASMY": "range",
+          "RENDER": "baissière",
           "LINK": "baissière",
-          "RSR": "baissière",
+          "RSR": "range",
           "CKB": "baissière",
-          "ANKR": "baissière",
+          "ANKR": "range",
           "INJ": "baissière",
-          "CFX": "range",
-          "1000SATS": "range"
+          "STX": "baissière",
+          "XRP": "range",
+          "ATOM": "baissière",
+          "HBAR": "baissière",
+          "ACH": "baissière",
+          "1000SATS": "haussière"
         },
-        "reading": "Structure de marché D1 — structure haussière (HH/HL) : ETH ; structure baissière (LH/LL) : ANKR, BTC, CKB, INJ, JASMY"
+        "reading": "Structure de marché D1 — structure haussière (HH/HL) : 1000SATS ; structure baissière (LH/LL) : ACH, ATOM, BTC, CKB, HBAR"
       },
       "confirmation_bias": {
         "active": true,
@@ -2834,25 +2789,25 @@
       "mvrv_context": {
         "available": true,
         "zone": "accumulation",
-        "reading": "MVRV BTC à 0,94 (< 1) : le marché est globalement EN PERTE sur ses coins — historiquement une zone d'accumulation de cycle, pas de distribution."
+        "reading": "MVRV BTC à 0,90 (< 1) : le marché est globalement EN PERTE sur ses coins — historiquement une zone d'accumulation de cycle, pas de distribution."
       },
       "implied_move": {
         "available": true,
-        "dvol": 66.2,
-        "move_2d_pct": 4.9,
-        "move_7d_pct": 9.2,
-        "reading": "Move implicite options BTC (DVOL 66%) : le marché price un mouvement attendu de ±4,9% sur 48h. Avec « Average Earnings Index 3m/y (UK) » imminent, c'est la mesure objective du risque événementiel — dimensionner les positions en conséquence."
+        "dvol": 78.3,
+        "move_2d_pct": 5.8,
+        "move_7d_pct": 10.8,
+        "reading": "Move implicite options BTC (DVOL 78%) : le marché price un mouvement attendu de ±5,8% sur 48h. Avec « Average Earnings Index 3m/y (UK) » imminent, c'est la mesure objective du risque événementiel — dimensionner les positions en conséquence."
       },
       "derivatives_signal": {
         "available": true,
         "signals": [
           {
-            "asset": "INJ",
-            "funding_pct": -29.3,
+            "asset": "TAO",
+            "funding_pct": -15.7,
             "state": "shorts en excès"
           }
         ],
-        "reading": "Dérivés (funding) — shorts en excès (potentiel short squeeze) : INJ"
+        "reading": "Dérivés (funding) — shorts en excès (potentiel short squeeze) : TAO"
       },
       "narrative_lifecycle": {
         "available": true,
@@ -2860,54 +2815,54 @@
           {
             "sector": "L1",
             "stage": "consolidation",
-            "c7": -6.8,
-            "c30": -18.4
+            "c7": -11.0,
+            "c30": -17.4
           },
           {
             "sector": "Oracle/Infra",
             "stage": "consolidation",
-            "c7": -4.3,
-            "c30": -24.4
+            "c7": -9.3,
+            "c30": -26.0
           },
           {
             "sector": "AI",
             "stage": "consolidation",
-            "c7": -4.2,
-            "c30": -32.7
+            "c7": -9.3,
+            "c30": -30.4
+          },
+          {
+            "sector": "L2",
+            "stage": "consolidation",
+            "c7": -11.2,
+            "c30": -27.6
           },
           {
             "sector": "DeFi",
             "stage": "consolidation",
-            "c7": -3.4,
-            "c30": -34.7
-          },
-          {
-            "sector": "Infra",
-            "stage": "consolidation",
-            "c7": -3.2,
-            "c30": -22.1
+            "c7": -8.1,
+            "c30": -31.7
           }
         ],
-        "reading": "Cycle des narratifs (momentum 7j/30j) : L1 en consolidation, Oracle/Infra en consolidation, AI en consolidation, DeFi en consolidation. Euphorie = sortie possible ; émergence = upside potentiel."
+        "reading": "Cycle des narratifs (momentum 7j/30j) : L1 en consolidation, Oracle/Infra en consolidation, AI en consolidation, L2 en consolidation. Euphorie = sortie possible ; émergence = upside potentiel."
       }
     },
     "readings": [
       "Liquidité (M2) en EXPANSION (+1,5% sur ~3 mois) : contexte structurel porteur pour le risque, quelle que soit la volatilité de court terme.",
-      "Dollar (DXY) en cycle HAUSSIER (+2,7%) : pression structurelle sur les actifs risqués, dont le crypto.",
-      "Spreads high yield en ÉCARTEMENT (3,76% vs moyenne 3,41%) : signal de risk-off structurel, prudence accrue — le crypto suit souvent avec retard.",
-      "Courbe des taux plate (10Y−2Y = +0.15 pt) : cycle en transition, pas de signal franc.",
-      "Taux réel 10Y élevé (2,80%) : coût d'opportunité fort, vent de face structurel pour les actifs sans rendement (dont le crypto).",
+      "Dollar (DXY) en cycle HAUSSIER (+3,1%) : pression structurelle sur les actifs risqués, dont le crypto.",
+      "Spreads high yield en ÉCARTEMENT (3,80% vs moyenne 3,43%) : signal de risk-off structurel, prudence accrue — le crypto suit souvent avec retard.",
+      "Courbe des taux plate (10Y−2Y = +0.14 pt) : cycle en transition, pas de signal franc.",
+      "Taux réel 10Y élevé (2,79%) : coût d'opportunité fort, vent de face structurel pour les actifs sans rendement (dont le crypto).",
       "Bilan Fed en EXPANSION (+2,1%, QE) : liquidité injectée, contexte porteur. Reverse repo à 0 Mds$ (liquidité parquée).",
-      "Dominance BTC intermédiaire (55%) : pas de signal altseason franc.",
+      "Dominance BTC intermédiaire (53%) : pas de signal altseason franc.",
       "Saisonnalité (BTC, ~10 ans) : décembre mitigé, prises de profit de fin d'année fréquentes. Contexte probabiliste indicatif, jamais déterministe.",
-      "Volatilité réalisée en COMPRESSION (2,9% vs 4,4% avant) : « calme avant la tempête » possible — un squeeze prolongé précède souvent un mouvement violent.",
-      "Structure de marché D1 — structure haussière (HH/HL) : ETH ; structure baissière (LH/LL) : ANKR, BTC, CKB, INJ, JASMY",
+      "Volatilité réalisée en COMPRESSION (3,2% vs 4,3% avant) : « calme avant la tempête » possible — un squeeze prolongé précède souvent un mouvement violent.",
+      "Structure de marché D1 — structure haussière (HH/HL) : 1000SATS ; structure baissière (LH/LL) : ACH, ATOM, BTC, CKB, HBAR",
       "Biais de confirmation potentiel sur : RENDER (3 dernières thèses dans le même sens). Argumente EXPLICITEMENT le scénario contraire avant de confirmer la direction — évite le momentum bias.",
-      "MVRV BTC à 0,94 (< 1) : le marché est globalement EN PERTE sur ses coins — historiquement une zone d'accumulation de cycle, pas de distribution.",
-      "Move implicite options BTC (DVOL 66%) : le marché price un mouvement attendu de ±4,9% sur 48h. Avec « Average Earnings Index 3m/y (UK) » imminent, c'est la mesure objective du risque événementiel — dimensionner les positions en conséquence.",
-      "Dérivés (funding) — shorts en excès (potentiel short squeeze) : INJ",
-      "Cycle des narratifs (momentum 7j/30j) : L1 en consolidation, Oracle/Infra en consolidation, AI en consolidation, DeFi en consolidation. Euphorie = sortie possible ; émergence = upside potentiel."
+      "MVRV BTC à 0,90 (< 1) : le marché est globalement EN PERTE sur ses coins — historiquement une zone d'accumulation de cycle, pas de distribution.",
+      "Move implicite options BTC (DVOL 78%) : le marché price un mouvement attendu de ±5,8% sur 48h. Avec « Average Earnings Index 3m/y (UK) » imminent, c'est la mesure objective du risque événementiel — dimensionner les positions en conséquence.",
+      "Dérivés (funding) — shorts en excès (potentiel short squeeze) : TAO",
+      "Cycle des narratifs (momentum 7j/30j) : L1 en consolidation, Oracle/Infra en consolidation, AI en consolidation, L2 en consolidation. Euphorie = sortie possible ; émergence = upside potentiel."
     ]
   },
-  "_saved_at": "2026-12-14T07:36:30.871274+00:00"
+  "_saved_at": "2026-12-15T07:39:09.806932+00:00"
 }
