@@ -1,57 +1,77 @@
 {
   "header": {
-    "date": "vendredi 25 décembre 2026 · 19:01 Casablanca",
-    "time_casablanca": "vendredi 25 décembre 2026 · 19:01 Casablanca",
+    "date": "samedi 26 décembre 2026 · 19:01 Casablanca",
+    "time_casablanca": "samedi 26 décembre 2026 · 19:01 Casablanca",
     "hours_since_morning": 11,
-    "morning_time_label": "07h36",
+    "morning_time_label": "07h37",
     "since_morning_label": "il y a 11h",
     "win_rate_30d": null,
     "win_rate_total": "0/0",
     "win_rate_calibration": "0/5",
     "evening_time_label": "19h01",
-    "timing_line": "matin 07h36 · soir 19h01 · Δ11h",
+    "timing_line": "matin 07h37 · soir 19h01 · Δ11h",
     "is_evening_slot": true,
     "closing_greeting": "Bonne soirée.",
     "levels_window_label": "Niveaux à surveiller cette nuit",
     "checklist_title": "Demain matin · check list",
-    "us_market_open": true,
-    "us_session_label": "fin de séance (en cours)",
-    "ptf_value_delta_since_morning": -1.03,
-    "ptf_value_pct_since_morning": -0.05
+    "us_market_open": false,
+    "us_session_label": null,
+    "ptf_value_delta_since_morning": 31.08,
+    "ptf_value_pct_since_morning": 1.43
   },
   "portfolio_snapshot": {
-    "value_usd": 2177.54,
-    "change_since_morning_pct": -0.05
+    "value_usd": 2198.47,
+    "change_since_morning_pct": 1.43
   },
+  "delta_summary": [
+    {
+      "icon": "✓",
+      "text": "Repricing dovish des anticipations de taux (probabilité de maintien Fed révisée à 89,4% contre 99,2% ce matin) soutenant un léger rebond du portefeuille à 2 198,47 $ (+1,43% depuis le matin)."
+    }
+  ],
   "market_changes": [
     {
-      "status": "confirmed",
+      "status": "new",
       "tag": "Macro",
       "importance": 4,
-      "description": "Repricing hawkish de la Fed confirmé : la probabilité d'une hausse des taux en janvier 2027 s'établit à 99,2% sur Polymarket (+11,2 points depuis ce matin). Le DXY stagne à 106,064 points dans un climat de peur extrême (Fear & Greed à 15).",
-      "source": "Polymarket · Yahoo Finance"
+      "description": "Repricing des contrats de taux sur Polymarket : la probabilité d'une hausse de taux de la Fed en janvier 2027 recule à 89,4% (contre 99,2% ce matin), offrant un répit bienvenu aux actifs risqués.",
+      "source": "Polymarket"
+    },
+    {
+      "status": "confirmed",
+      "tag": "Catalyseur",
+      "importance": 3,
+      "description": "TAO signe la plus forte dynamique du portefeuille avec une progression de 7,85% sur 24h à 181,16 $, tirant la performance globale face à une dominance persistance de la peur extrême (F&G 15).",
+      "source": "CoinGecko"
     },
     {
       "status": "unchanged",
-      "tag": "Risque",
-      "importance": 3,
-      "description": "Indisponibilité temporaire des flux ETF Farside et CoinGlass sur actions (erreurs 403/404), reportée sur les canaux Telegram. Le portefeuille reste stable à 2 177,54 $ avec des variations minimes sur 11 heures.",
-      "source": "Telegram ETF Flows"
+      "tag": "Macro",
+      "importance": 2,
+      "description": "Le DXY reste ancré à 106,064 points, maintenant une pression structurelle de change tandis que l'US 10Y demeure tendu à 5,028%.",
+      "source": "Yahoo Finance"
     }
   ],
   "news_today": [
     {
-      "title": "Coinbase confirme un exploit le jour de Noël et assure que les fonds des utilisateurs sont en sécurité",
-      "source": "Cointelegraph",
-      "time": "13h31",
-      "impact": "Incident technique sans contagion systémique immédiate sur les prix majeurs, mais pèse sur le sentiment de marché (Fear & Greed à 15).",
+      "title": "Coinbase subit une perte de 86 millions de dollars suite à un exploit le jour de Noël",
+      "source": "The Block",
+      "time": "18:12",
+      "impact": "Pression de réputation sur l'infrastructure d'échange centralisée, sans contagion directe avérée sur les cours.",
       "status": "intégré"
     },
     {
-      "title": "Ethereum dépasse les 1 600 $ après l'accumulation de près de 42 000 ETH par une baleine",
+      "title": "Bybit gèle 604 000 $ liés à l'exploit de Coinbase",
       "source": "Stocktwits",
-      "time": "11h33",
-      "impact": "Soutient la résilience d'ETH à 1 575,77 $ malgré le régime risk-off macroéconomique.",
+      "time": "15:47",
+      "impact": "Réaction rapide des exchanges pour contenir la propagation des fonds dérobés.",
+      "status": "intégré"
+    },
+    {
+      "title": "Les baleines de taille moyenne sur Bitcoin affichent une perte de seulement 2%",
+      "source": "Stocktwits",
+      "time": "15:47",
+      "impact": "Résilience structurelle des portefeuilles intermédiaires malgré le test des 50 000 $.",
       "status": "intégré"
     }
   ],
@@ -60,54 +80,43 @@
       "asset": "BTC",
       "level": "49 000 $",
       "type": "support",
-      "trigger": "Sous 49 000 $ (RSI 48 neutre, ATR 2 3%) → risque de glissement vers le pivot de support inférieur à 46 900 $."
+      "trigger": "sous 49 000 $ → test du pivot à 46 900 $ (ATR 2,3% / 1 136 $ par jour)"
     },
     {
       "asset": "BTC",
       "level": "50 425 $",
       "type": "resistance",
-      "trigger": "Au-dessus de 50 425 $ (pivot + Bollinger) → invalidation du range actuel et tentative de retour vers la MM50 à 56 614 $."
+      "trigger": "au-dessus de 50 425 $ → libération du potentiel vers la MM50 à 56 099 $"
     },
     {
       "asset": "ETH",
       "level": "1 563 $",
       "type": "support",
-      "trigger": "Sous 1 563 $ (RSI 52, ATR 2 5%) → test immédiat du support secondaire à 1 510 $."
+      "trigger": "sous 1 563 $ → glissement vers le seuil de 1 510 $"
     },
     {
       "asset": "ETH",
       "level": "1 620 $",
       "type": "resistance",
-      "trigger": "Au-dessus de 1 620 $ (pivot + Bollinger) → extension vers la résistance majeure de la MM50 à 1 646 $."
+      "trigger": "au-dessus de 1 620 $ → confirmation du test de la bande de Bollinger médiane"
     },
     {
       "asset": "DXY",
-      "level": "106,06 $",
+      "level": "106,06 points",
       "type": "critical",
-      "trigger": "Maintien au-dessus de 105 → pression continue sur les actifs risqués et validation du régime risk-off."
+      "trigger": "maintien au-dessus de 106 → persistance du vent contraindre macro"
     }
   ],
-  "actions_tonight": [
-    {
-      "action": "RENFORCER BTC",
-      "rationale": "Position de conviction cœur maintenue par le moteur d'allocation (MVRV à 1,00, potentiel mesuré 70,4% face à un requis de 11,4%) malgré la pression macroéconomique et le F&G à 15.",
-      "horizon": "Long terme (365 jours)"
-    },
-    {
-      "action": "RENFORCER ETH",
-      "rationale": "",
-      "horizon": "Long terme (365 jours)"
-    }
-  ],
+  "actions_tonight": [],
   "tomorrow_checklist": {
     "calendar": "Pas d'événement macro majeur dans les 48h.",
-    "checks": "BTC se maintient-il au-dessus du support de 49 000 $ overnight ? · DXY reste-t-il ancré au-dessus de 105 ? · ETH confirme-t-il sa tenue au-dessus de 1 563 $ ?",
-    "scenario": "Consolidation latérale de BTC entre 49 000 $ et 50 425 $ sous l'effet du repricing hawkish de la Fed et de la peur extrême.",
-    "invalidation": "BTC < 46 900 $ en clôture D1 combiné à un US 10Y > 5,10% = invalidation du rebond technique et risque de capitulation."
+    "checks": "Vérifier la tenue du support de 49 000 $ sur BTC · Surveiller la persistance du rebond de TAO au-dessus de 180 $.",
+    "scenario": "Poursuite d'une consolidation technique resserrée entre 48 450 $ et 50 425 $ sur Bitcoin en l'absence de catalyseur macro additionnel.",
+    "invalidation": "BTC sous 46 900 $ en clôture journalière invalidant le scénario de stabilisation à court terme."
   },
-  "blind_spots": "Indisponibilité temporaire des flux ETF Farside et CoinGlass sur actions nécessitant un suivi exclusif des données on-chain et des carnets de dérivés.",
+  "blind_spots": "Indisponibilité des flux ETF structurés (Farside/CoinGlass 403/404), limitant la visibilité sur les volumes institutionnels réels.",
   "footer": {
-    "next_morning_time": "samedi 26 décembre 2026 · 07:36 Casablanca",
+    "next_morning_time": "demain matin",
     "sources_down": [
       "ETF flows"
     ],
@@ -119,40 +128,40 @@
     "reason": "Espérance mathématique disponible dès 5 recos clôturées avec niveaux (actuellement 0)."
   },
   "daily_pnl": {
-    "value_usd": 2177.54,
-    "day_change_usd": -1.03,
-    "day_change_pct": -0.05,
+    "value_usd": 2198.47,
+    "day_change_usd": 31.08,
+    "day_change_pct": 1.43,
     "day_change_label": null,
     "top_movers": [
       {
+        "symbol": "TAO",
+        "change": 7.9,
+        "pnl_usd": 22.76,
+        "value_usd": 289.86
+      },
+      {
         "symbol": "BTC",
-        "change": 1.7,
-        "pnl_usd": 15.11,
-        "value_usd": 896.31
+        "change": 0.3,
+        "pnl_usd": 2.43,
+        "value_usd": 898.5
       },
       {
         "symbol": "ETH",
-        "change": 1.9,
-        "pnl_usd": 9.21,
-        "value_usd": 473.36
+        "change": 0.4,
+        "pnl_usd": 1.86,
+        "value_usd": 475.17
       },
       {
-        "symbol": "TAO",
-        "change": 0.7,
-        "pnl_usd": 1.76,
-        "value_usd": 269.33
+        "symbol": "RENDER",
+        "change": -2.2,
+        "pnl_usd": -0.88,
+        "value_usd": 40.47
       },
       {
-        "symbol": "CKB",
-        "change": -2.0,
-        "pnl_usd": -1.25,
-        "value_usd": 63.3
-      },
-      {
-        "symbol": "STX",
-        "change": 2.2,
-        "pnl_usd": 0.96,
-        "value_usd": 43.2
+        "symbol": "RSR",
+        "change": -1.9,
+        "pnl_usd": -0.79,
+        "value_usd": 41.52
       }
     ]
   },
@@ -161,77 +170,77 @@
       "asset": "BTC",
       "action": "RENFORCER",
       "confidence": null,
-      "entry": 49477.0,
-      "target": 55097.587199999994,
-      "current": 49465.0,
-      "delta_pct": -0.02,
-      "status": "stable",
-      "reason": "proche de l'entrée (bruit court terme) · pas de niveau d'invalidation"
+      "entry": 48987.0,
+      "target": 54551.9232,
+      "current": 49586.0,
+      "delta_pct": 1.22,
+      "status": "on_track",
+      "reason": "au-dessus de l'entrée · pas de niveau d'invalidation"
     },
     {
       "asset": "ETH",
       "action": "RENFORCER",
       "confidence": null,
-      "entry": 1567.84,
-      "target": 1803.956704,
-      "current": 1575.77,
-      "delta_pct": 0.51,
+      "entry": 1559.42,
+      "target": 1795.204304,
+      "current": 1581.8,
+      "delta_pct": 1.44,
       "status": "on_track",
       "reason": "au-dessus de l'entrée · pas de niveau d'invalidation"
     }
   ],
   "polymarket_facts": {
     "fed_bars": {
-      "cut_pct": 0.8,
-      "hold_pct": 0.0,
-      "hike_pct": 99.2,
+      "cut_pct": 0.0,
+      "hold_pct": 10.6,
+      "hike_pct": 89.4,
       "dominant": "hausse",
-      "dominant_pct": 99.2,
+      "dominant_pct": 89.4,
       "meeting_hint": "réunion janvier 2027"
     },
     "extra_markets": [
       {
         "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "probability_pct": 4,
-        "volume_usd": 8996894,
+        "probability_pct": 3,
+        "volume_usd": 9067574,
+        "end_date": "2027-01-01T05:00:00Z"
+      },
+      {
+        "question": "Will Bitcoin dip to $40,000 in December?",
+        "probability_pct": 3,
+        "volume_usd": 1302074,
         "end_date": "2027-01-01T05:00:00Z"
       },
       {
         "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
         "probability_pct": 18,
-        "volume_usd": 1135062,
+        "volume_usd": 1203441,
         "end_date": "2027-07-01T03:59:00Z"
       },
       {
-        "question": "Will Bitcoin dip to $42,500 in December?",
-        "probability_pct": 9,
-        "volume_usd": 967961,
-        "end_date": "2027-01-01T05:00:00Z"
-      },
-      {
         "question": "Will Bitcoin reach $52,500 in December?",
-        "probability_pct": 38,
-        "volume_usd": 789164,
+        "probability_pct": 40,
+        "volume_usd": 870715,
         "end_date": "2027-01-01T05:00:00Z"
       }
     ]
   },
   "since_morning_facts": {
     "available": true,
-    "window_label": "depuis le matin (07h36)",
-    "line": "BTC 49 477 $ → 49 465 $ (−0,0%) · ETH 1 568 $ → 1 576 $ (+0,5%) · F&G 15 → 15 (stable) · DXY 106,06 → 106,06 (+0,0%) · Fed hausse 88,0% → 99,2% (+11,2 pts) · ⚠ proba hausse taux 88,0% → 99,2% (+11,2 pts — repricing hawkish)"
+    "window_label": "depuis le matin (07h37)",
+    "line": "BTC 48 987 $ → 49 586 $ (+1,2%) · ETH 1 559 $ → 1 582 $ (+1,4%) · F&G 15 → 15 (stable) · DXY 106,06 → 106,06 (+0,0%) · Fed hausse 99,2% → 89,4% (−9,8 pts) · ⚠ proba hausse taux 99,2% → 89,4% (−9,8 pts — repricing dovish)"
   },
-  "derivatives_flows_line": "Funding BTC +3,4%/an · L/S 1,45",
+  "derivatives_flows_line": "Funding BTC +0,9%/an · L/S 1,56",
   "levels_readout": {
-    "BTC": "RSI 48 (neutre) · MACD haussier · Bollinger médiane · ATR 2,3% (≈1 133 $/j) · −12,6% vs MM50 · volume 7j −26% vs 30j",
-    "ETH": "RSI 52 (neutre) · MACD haussier · Bollinger médiane · ATR 2,5% (≈38,92 $/j) · −5,2% vs MM50 · volume 7j −24% vs 30j"
+    "BTC": "RSI 48 (neutre) · MACD haussier · Bollinger médiane · ATR 2,3% (≈1 136 $/j) · −11,6% vs MM50 · volume 7j −28% vs 30j",
+    "ETH": "RSI 53 (neutre) · MACD haussier · Bollinger médiane · ATR 2,5% (≈39,55 $/j) · −4,1% vs MM50 · volume 7j −28% vs 30j"
   },
   "risk_score": {
     "score": 3.7,
     "level": "maîtrisé",
     "level_color": "#3B6D11",
     "factors": [
-      "concentration L1 70%",
+      "concentration L1 69%",
       "sentiment Peur Extrême (F&G 15)"
     ],
     "components": [
@@ -309,24 +318,24 @@
   "risk_unchanged_since_morning": {
     "active": true,
     "morning_score": 3.7,
-    "note": "Risque stable depuis ce matin (3.7/10 → 3.7/10) — composition du portefeuille non modifiée à ce jour — voir « Actions à poser ce soir »."
+    "note": "Risque stable depuis ce matin (3.7/10 → 3.7/10) — composition du portefeuille non modifiée à ce jour."
   },
   "health_score": {
-    "score": 2.1,
+    "score": 2.2,
     "level": "à risque",
     "level_color": "#A32D2D",
     "axes": [
       {
         "label": "Diversification",
-        "score": 1.0,
+        "score": 1.1,
         "max": 10.0,
-        "detail": "top secteur 70% du PTF"
+        "detail": "top secteur 69% du PTF"
       },
       {
         "label": "Momentum vs BTC",
-        "score": 3.0,
+        "score": 3.3,
         "max": 10.0,
-        "detail": "-4,0 pts vs BTC 7j"
+        "detail": "-3,5 pts vs BTC 7j"
       },
       {
         "label": "Solidité (vs ATH)",
@@ -335,18 +344,18 @@
         "detail": "drawdown -73% vs ATH"
       }
     ],
-    "driver": "Moins pénalisée par Momentum vs BTC (3,0/10), pénalisée par Diversification (1,0/10).",
-    "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 1,0/10 ce jour)."
+    "driver": "Moins pénalisée par Momentum vs BTC (3,3/10), pénalisée par Diversification (1,1/10).",
+    "improve": "La diversification progresse par les renforts décidés hors du secteur dominant — aucun allègement n'est déclenché par ce seuil (axe Diversification à 1,1/10 ce jour)."
   },
   "health_unchanged_since_morning": {
     "active": true,
-    "note": "Santé stable depuis ce matin (2.1/10 → 2.1/10) — composition du portefeuille non modifiée à ce jour — voir « Actions à poser ce soir »."
+    "note": "Santé stable depuis ce matin (2.2/10 → 2.2/10) — composition du portefeuille non modifiée à ce jour."
   },
   "evening_macro": {
-    "btc_price": 49465,
-    "btc_change_24h": 1.68558,
-    "eth_price": 1575.77,
-    "eth_change_24h": 1.94669,
+    "btc_price": 49586,
+    "btc_change_24h": 0.27025,
+    "eth_price": 1581.8,
+    "eth_change_24h": 0.39156,
     "fear_greed": 15,
     "fear_greed_label": "Peur extrême",
     "fear_greed_delta": 0,
@@ -370,7 +379,7 @@
     "nikkei_delta": -370.34999999999854,
     "stoxx50": 6257.19,
     "stoxx50_delta": 84.15999999999985,
-    "eur_usd": 1.0716,
+    "eur_usd": 1.0704,
     "usd_jpy": 161.8,
     "ecb_deposit_rate": 2.75,
     "boj_rate": 1.228
@@ -395,29 +404,29 @@
   },
   "intraday_news": [
     {
-      "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap - CryptoRank",
-      "source": "Stocktwits",
-      "timestamp": "18h09"
+      "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+      "source": "CryptoSlate",
+      "timestamp": "18h30"
     },
     {
-      "title": "Zcash Is Beating XRP and Solana in One Key ETF Metric - CryptoRank",
-      "source": "Stocktwits",
-      "timestamp": "16h57"
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "source": "The Block",
+      "timestamp": "18h12"
     },
     {
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "source": "Bitcoin Magazine",
-      "timestamp": "14h00"
-    },
-    {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "source": "Cointelegraph",
-      "timestamp": "13h31"
+      "timestamp": "18h00"
     },
     {
-      "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoRank",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "source": "Decrypt",
+      "timestamp": "17h01"
+    },
+    {
+      "title": "XRP and Solana ETFs Are Defying the 2026 Crypto Bear Market - CryptoRank",
       "source": "Stocktwits",
-      "timestamp": "11h33"
+      "timestamp": "16h15"
     }
   ],
   "market_regime": {
@@ -425,16 +434,16 @@
     "regime": "bear",
     "label_fr": "BAISSIER",
     "reasons": [
-      "prix −27,8% vs MM200",
-      "MM50 −16,6% vs MM200",
-      "pente MM50 14j −13,9%"
+      "prix −27,6% vs MM200",
+      "MM50 −17,3% vs MM200",
+      "pente MM50 14j −13,8%"
     ],
-    "price_vs_ma200_pct": -27.8,
-    "ma50_vs_ma200_pct": -16.6,
-    "ma50_slope_14d_pct": -13.9,
+    "price_vs_ma200_pct": -27.6,
+    "ma50_vs_ma200_pct": -17.3,
+    "ma50_slope_14d_pct": -13.8,
     "since": "2026-12-19",
     "changed": false,
-    "days_in_regime": 6
+    "days_in_regime": 7
   },
-  "_saved_at": "2026-12-25T19:01:38.930636+00:00"
+  "_saved_at": "2026-12-26T19:01:26.929075+00:00"
 }
